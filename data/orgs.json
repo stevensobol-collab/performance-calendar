@@ -1,0 +1,756 @@
+{
+ "calendar_id": "c_99134d7d7e136a5b416ce4d3879bead5b71ec58edcd8a9197d4f95cf40bf8136@group.calendar.google.com",
+ "quarters": {
+  "Q1": "Q1 – Sept–Oct (due October)",
+  "Q2": "Q2 – Dec–Jan (due January)",
+  "Q3": "Q3 – Mar–Apr (due April)",
+  "Q4": "Q4 – June–July (due July)",
+  "Other": "Other – additional organizations"
+ },
+ "organizations": [
+  {
+   "name": "92nd Street Y",
+   "website": "https://www.92ny.org",
+   "quarter": "Q1",
+   "note": ""
+  },
+  {
+   "name": "Alliance of Resident Theatres",
+   "website": "https://www.art-newyork.org",
+   "quarter": "Q1",
+   "note": "A.R.T./New York (service organization)"
+  },
+  {
+   "name": "Ballet Hispanico",
+   "website": "https://www.ballethispanico.org",
+   "quarter": "Q1",
+   "note": ""
+  },
+  {
+   "name": "Danspace Project",
+   "website": "https://danspaceproject.org",
+   "quarter": "Q1",
+   "note": ""
+  },
+  {
+   "name": "Harlem Stage",
+   "website": "https://www.harlemstage.org",
+   "quarter": "Q1",
+   "note": ""
+  },
+  {
+   "name": "Japan Society",
+   "website": "https://www.japansociety.org",
+   "quarter": "Q1",
+   "note": ""
+  },
+  {
+   "name": "La Mama Experimental Theatre Club",
+   "website": "https://www.lamama.org",
+   "quarter": "Q1",
+   "note": ""
+  },
+  {
+   "name": "Les Ballets Trockadero",
+   "website": "https://trockadero.org",
+   "quarter": "Q1",
+   "note": ""
+  },
+  {
+   "name": "Manhattan School of Music",
+   "website": "https://www.msmnyc.edu",
+   "quarter": "Q1",
+   "note": ""
+  },
+  {
+   "name": "Mark Morris Dance Group - Discalced",
+   "website": "https://markmorrisdancegroup.org",
+   "quarter": "Q1",
+   "note": "Discalced, Inc. d/b/a Mark Morris Dance Group"
+  },
+  {
+   "name": "Metropolitan Museum of Art",
+   "website": "https://www.metmuseum.org",
+   "quarter": "Q1",
+   "note": ""
+  },
+  {
+   "name": "Metropolitan Opera",
+   "website": "https://www.metopera.org",
+   "quarter": "Q1",
+   "note": ""
+  },
+  {
+   "name": "Miller Theatre at Columbia University",
+   "website": "https://www.millertheatre.com",
+   "quarter": "Q1",
+   "note": ""
+  },
+  {
+   "name": "New York City Center",
+   "website": "https://www.nycitycenter.org",
+   "quarter": "Q1",
+   "note": ""
+  },
+  {
+   "name": "New York Live Arts",
+   "website": "https://newyorklivearts.org",
+   "quarter": "Q1",
+   "note": ""
+  },
+  {
+   "name": "New York Public Library for the Performing Arts",
+   "website": "https://www.nypl.org/locations/lpa",
+   "quarter": "Q1",
+   "note": ""
+  },
+  {
+   "name": "New York Theatre Workshop, Inc.",
+   "website": "https://www.nytw.org",
+   "quarter": "Q1",
+   "note": ""
+  },
+  {
+   "name": "New York Youth Symphony",
+   "website": "https://www.nyys.org",
+   "quarter": "Q1",
+   "note": ""
+  },
+  {
+   "name": "NYU Skirball Center for the Performing Arts",
+   "website": "https://nyuskirball.org",
+   "quarter": "Q1",
+   "note": ""
+  },
+  {
+   "name": "Paul Taylor Dance",
+   "website": "https://www.paultaylordance.org",
+   "quarter": "Q1",
+   "note": "Old domain ptamd.org no longer belongs to the company"
+  },
+  {
+   "name": "Playwrights Horizons, Inc.",
+   "website": "https://www.playwrightshorizons.org",
+   "quarter": "Q1",
+   "note": ""
+  },
+  {
+   "name": "Pregones Theater/PRTT",
+   "website": "https://pregonesprtt.org",
+   "quarter": "Q1",
+   "note": ""
+  },
+  {
+   "name": "St. Ann's Warehouse",
+   "website": "https://www.stannswarehouse.org",
+   "quarter": "Q1",
+   "note": ""
+  },
+  {
+   "name": "Streb Lab for Action Mechanics",
+   "website": "https://www.streb.org",
+   "quarter": "Q1",
+   "note": ""
+  },
+  {
+   "name": "Theatre for a New Audience",
+   "website": "https://www.tfana.org",
+   "quarter": "Q1",
+   "note": ""
+  },
+  {
+   "name": "Trisha Brown Dance Company",
+   "website": "https://trishabrowncompany.org",
+   "quarter": "Q1",
+   "note": ""
+  },
+  {
+   "name": "Afro Latin Jazz Alliance - Belongo",
+   "website": "https://www.afrolatinjazz.org",
+   "quarter": "Q2",
+   "note": "Belongó is ALJA's presenting series"
+  },
+  {
+   "name": "Alvin Ailey American Dance Theater",
+   "website": "https://www.ailey.org",
+   "quarter": "Q2",
+   "note": "alvinailey.org redirects here"
+  },
+  {
+   "name": "American Ballet Theatre",
+   "website": "https://www.abt.org",
+   "quarter": "Q2",
+   "note": ""
+  },
+  {
+   "name": "Beth Morrison Projects",
+   "website": "https://www.bethmorrisonprojects.org",
+   "quarter": "Q2",
+   "note": ""
+  },
+  {
+   "name": "Brooklyn Academy of Music",
+   "website": "https://www.bam.org",
+   "quarter": "Q2",
+   "note": ""
+  },
+  {
+   "name": "Chamber Music Society of Lincoln Center, Inc.",
+   "website": "https://www.chambermusicsociety.org",
+   "quarter": "Q2",
+   "note": ""
+  },
+  {
+   "name": "Dance Theatre of Harlem, Inc.",
+   "website": "https://www.dancetheatreofharlem.org",
+   "quarter": "Q2",
+   "note": ""
+  },
+  {
+   "name": "Doug Varone and Dancers",
+   "website": "https://dovadance.org",
+   "quarter": "Q2",
+   "note": "Company now goes by DOVA; old domain redirects"
+  },
+  {
+   "name": "Elevator Repair Service",
+   "website": "https://www.elevator.org",
+   "quarter": "Q2",
+   "note": ""
+  },
+  {
+   "name": "Flushing Town Hall",
+   "website": "https://www.flushingtownhall.org",
+   "quarter": "Q2",
+   "note": ""
+  },
+  {
+   "name": "Grantmakers in the Arts",
+   "website": "https://www.giarts.org",
+   "quarter": "Q2",
+   "note": ""
+  },
+  {
+   "name": "Haleakala - The Kitchen",
+   "website": "https://thekitchen.org",
+   "quarter": "Q2",
+   "note": "Haleakala, Inc. d/b/a The Kitchen"
+  },
+  {
+   "name": "International Contemporary Ensemble",
+   "website": "https://www.iceorg.org",
+   "quarter": "Q2",
+   "note": ""
+  },
+  {
+   "name": "Irish Arts Center",
+   "website": "https://irishartscenter.org",
+   "quarter": "Q2",
+   "note": ""
+  },
+  {
+   "name": "Jazz Gallery",
+   "website": "https://jazzgallery.org",
+   "quarter": "Q2",
+   "note": ""
+  },
+  {
+   "name": "Joyce Theater Foundation, Inc.",
+   "website": "https://www.joyce.org",
+   "quarter": "Q2",
+   "note": ""
+  },
+  {
+   "name": "Knights",
+   "website": "https://www.theknightsnyc.com",
+   "quarter": "Q2",
+   "note": ""
+  },
+  {
+   "name": "Krymov Lab NYC",
+   "website": "https://www.krymovlabnyc.com",
+   "quarter": "Q2",
+   "note": ""
+  },
+  {
+   "name": "Meredith Monk / House Foundation for the Arts",
+   "website": "https://www.meredithmonk.org",
+   "quarter": "Q2",
+   "note": ""
+  },
+  {
+   "name": "Music Before 1800",
+   "website": "https://www.mb1800.org",
+   "quarter": "Q2",
+   "note": ""
+  },
+  {
+   "name": "New York City Ballet",
+   "website": "https://www.nycballet.com",
+   "quarter": "Q2",
+   "note": ""
+  },
+  {
+   "name": "New York Festival of Song",
+   "website": "https://nyfos.org",
+   "quarter": "Q2",
+   "note": ""
+  },
+  {
+   "name": "New York Philharmonic",
+   "website": "https://www.nyphil.org",
+   "quarter": "Q2",
+   "note": ""
+  },
+  {
+   "name": "Noche Flamenca",
+   "website": "https://www.soledadbarrioandnocheflamenca.com",
+   "quarter": "Q2",
+   "note": "Old domain nocheflamenca.org gives a security error; upcoming shows at /touring"
+  },
+  {
+   "name": "Roulette Intermedium",
+   "website": "https://roulette.org",
+   "quarter": "Q2",
+   "note": ""
+  },
+  {
+   "name": "Sandbox Percussion",
+   "website": "https://www.sandboxpercussion.com",
+   "quarter": "Q2",
+   "note": ""
+  },
+  {
+   "name": "Talea Ensemble",
+   "website": "https://www.taleaensemble.org",
+   "quarter": "Q2",
+   "note": ""
+  },
+  {
+   "name": "Target Margin Theater",
+   "website": "https://targetmargin.org",
+   "quarter": "Q2",
+   "note": ""
+  },
+  {
+   "name": "Wooster Group",
+   "website": "https://thewoostergroup.org",
+   "quarter": "Q2",
+   "note": ""
+  },
+  {
+   "name": "World Music Institute",
+   "website": "https://worldmusicinstitute.org",
+   "quarter": "Q2",
+   "note": ""
+  },
+  {
+   "name": "A.I.M. by Kyle Abraham",
+   "website": "https://www.kyleabrahamdancevanguard.org",
+   "quarter": "Q3",
+   "note": "Now Kyle Abraham Dance Vanguard; aimbykyleabraham.org redirects"
+  },
+  {
+   "name": "American Composers Orchestra",
+   "website": "https://www.americancomposers.org",
+   "quarter": "Q3",
+   "note": ""
+  },
+  {
+   "name": "Apollo Theater Foundation, Inc.",
+   "website": "https://www.apollotheater.org",
+   "quarter": "Q3",
+   "note": ""
+  },
+  {
+   "name": "Billie Holiday Theatre / Bed Stuy Restoration",
+   "website": "https://thebillieholidaytheatre.org",
+   "quarter": "Q3",
+   "note": "thebillieholiday.org redirects here"
+  },
+  {
+   "name": "Carnegie Hall",
+   "website": "https://www.carnegiehall.org",
+   "quarter": "Q3",
+   "note": ""
+  },
+  {
+   "name": "Center for Traditional Music and Dance",
+   "website": "https://ctmd.org",
+   "quarter": "Q3",
+   "note": ""
+  },
+  {
+   "name": "Classical Theatre of Harlem, Inc.",
+   "website": "https://www.cthnyc.org",
+   "quarter": "Q3",
+   "note": ""
+  },
+  {
+   "name": "Concert Artists Guild",
+   "website": "https://www.concertartists.org",
+   "quarter": "Q3",
+   "note": ""
+  },
+  {
+   "name": "Ensemble Studio Theatre",
+   "website": "https://www.ensemblestudiotheatre.org",
+   "quarter": "Q3",
+   "note": ""
+  },
+  {
+   "name": "Gibney Dance",
+   "website": "https://gibneydance.org",
+   "quarter": "Q3",
+   "note": ""
+  },
+  {
+   "name": "Jazz at Lincoln Center",
+   "website": "https://www.jazz.org",
+   "quarter": "Q3",
+   "note": ""
+  },
+  {
+   "name": "Jose Limon Dance Foundation",
+   "website": "https://www.limon.nyc",
+   "quarter": "Q3",
+   "note": "limon.org redirects here"
+  },
+  {
+   "name": "Juilliard School",
+   "website": "https://www.juilliard.edu",
+   "quarter": "Q3",
+   "note": ""
+  },
+  {
+   "name": "Lincoln Center for the Performing Arts",
+   "website": "https://www.lincolncenter.org",
+   "quarter": "Q3",
+   "note": ""
+  },
+  {
+   "name": "Manhattan Theatre Club",
+   "website": "https://www.manhattantheatreclub.com",
+   "quarter": "Q3",
+   "note": ""
+  },
+  {
+   "name": "Martha Graham Dance Company",
+   "website": "https://marthagraham.org",
+   "quarter": "Q3",
+   "note": ""
+  },
+  {
+   "name": "Naumburg Orchestral Concerts",
+   "website": "https://naumburgconcerts.org",
+   "quarter": "Q3",
+   "note": ""
+  },
+  {
+   "name": "New 42nd Street",
+   "website": "https://www.new42.org",
+   "quarter": "Q3",
+   "note": "Operates the New Victory Theater (newvictory.org)"
+  },
+  {
+   "name": "Orchestra of St. Luke's",
+   "website": "https://oslmusic.org",
+   "quarter": "Q3",
+   "note": ""
+  },
+  {
+   "name": "Parsons Dance",
+   "website": "https://www.parsonsdance.org",
+   "quarter": "Q3",
+   "note": ""
+  },
+  {
+   "name": "Public Theater",
+   "website": "https://publictheater.org",
+   "quarter": "Q3",
+   "note": ""
+  },
+  {
+   "name": "Rattlestick Playwrights Theater",
+   "website": "https://www.rattlestick.org",
+   "quarter": "Q3",
+   "note": ""
+  },
+  {
+   "name": "Soho Repertory Theatre",
+   "website": "https://sohorep.org",
+   "quarter": "Q3",
+   "note": ""
+  },
+  {
+   "name": "Tenet Vocal Artists",
+   "website": "https://tenet.nyc",
+   "quarter": "Q3",
+   "note": "TENET"
+  },
+  {
+   "name": "Vineyard Theatre",
+   "website": "https://www.vineyardtheatre.org",
+   "quarter": "Q3",
+   "note": ""
+  },
+  {
+   "name": "Vivian Beaumont Theater, Inc.",
+   "website": "https://www.lct.org",
+   "quarter": "Q3",
+   "note": "Corporate name of Lincoln Center Theater"
+  },
+  {
+   "name": "Young Concert Artists",
+   "website": "https://www.yca.org",
+   "quarter": "Q3",
+   "note": ""
+  },
+  {
+   "name": "Alarm Will Sound",
+   "website": "https://www.alarmwillsound.com",
+   "quarter": "Q4",
+   "note": ""
+  },
+  {
+   "name": "Americas Society",
+   "website": "https://www.as-coa.org/americas-society",
+   "quarter": "Q4",
+   "note": ""
+  },
+  {
+   "name": "Asia Society",
+   "website": "https://asiasociety.org/new-york",
+   "quarter": "Q4",
+   "note": ""
+  },
+  {
+   "name": "Atlantic Theater Company",
+   "website": "https://atlantictheater.org",
+   "quarter": "Q4",
+   "note": ""
+  },
+  {
+   "name": "Bang on a Can",
+   "website": "https://bangonacan.org",
+   "quarter": "Q4",
+   "note": ""
+  },
+  {
+   "name": "Baryshnikov Arts Center",
+   "website": "https://baryshnikovarts.org",
+   "quarter": "Q4",
+   "note": "bacnyc.org redirects here"
+  },
+  {
+   "name": "Calpulli Mexican Dance Company",
+   "website": "https://calpullidance.org",
+   "quarter": "Q4",
+   "note": ""
+  },
+  {
+   "name": "Camille A. Brown Dancers",
+   "website": "https://www.camilleabrown.org",
+   "quarter": "Q4",
+   "note": ""
+  },
+  {
+   "name": "Dance/NYC",
+   "website": "https://www.dance.nyc",
+   "quarter": "Q4",
+   "note": ""
+  },
+  {
+   "name": "Elaine Kaufman Music Center",
+   "website": "https://www.kaufmanmusiccenter.org",
+   "quarter": "Q4",
+   "note": "Includes Merkin Hall"
+  },
+  {
+   "name": "Ethel's Foundation for the Arts",
+   "website": "https://ethelcentral.org",
+   "quarter": "Q4",
+   "note": "Home of the string quartet ETHEL"
+  },
+  {
+   "name": "Harlem Chamber Players",
+   "website": "https://www.harlemchamberplayers.org",
+   "quarter": "Q4",
+   "note": ""
+  },
+  {
+   "name": "Home for Contemporary Theatre (HERE)",
+   "website": "https://here.org",
+   "quarter": "Q4",
+   "note": "HERE Arts Center"
+  },
+  {
+   "name": "Irish Repertory Theatre",
+   "website": "https://irishrep.org",
+   "quarter": "Q4",
+   "note": ""
+  },
+  {
+   "name": "Jack Quartet",
+   "website": "https://www.jackquartet.com",
+   "quarter": "Q4",
+   "note": ""
+  },
+  {
+   "name": "National Black Theatre",
+   "website": "https://www.nationalblacktheatre.org",
+   "quarter": "Q4",
+   "note": ""
+  },
+  {
+   "name": "New Dramatists",
+   "website": "https://newdramatists.org",
+   "quarter": "Q4",
+   "note": ""
+  },
+  {
+   "name": "Orpheus Chamber Orchestra, Inc.",
+   "website": "https://orpheusnyc.org",
+   "quarter": "Q4",
+   "note": ""
+  },
+  {
+   "name": "Pan Asian Repertory Theatre",
+   "website": "https://www.panasianrep.org",
+   "quarter": "Q4",
+   "note": ""
+  },
+  {
+   "name": "Park Avenue Armory",
+   "website": "https://www.armoryonpark.org",
+   "quarter": "Q4",
+   "note": ""
+  },
+  {
+   "name": "Roundabout Theatre Company, Inc.",
+   "website": "https://www.roundabouttheatre.org",
+   "quarter": "Q4",
+   "note": ""
+  },
+  {
+   "name": "School of American Ballet",
+   "website": "https://www.sab.org",
+   "quarter": "Q4",
+   "note": ""
+  },
+  {
+   "name": "Second Stage Theatre",
+   "website": "https://www.2st.com",
+   "quarter": "Q4",
+   "note": ""
+  },
+  {
+   "name": "So Percussion",
+   "website": "https://www.sopercussion.com",
+   "quarter": "Q4",
+   "note": ""
+  },
+  {
+   "name": "Spanish Theatre Repertory Co., Ltd.",
+   "website": "https://repertorio.nyc",
+   "quarter": "Q4",
+   "note": "Repertorio Español"
+  },
+  {
+   "name": "Yarn/Wire",
+   "website": "https://www.yarnwire.org",
+   "quarter": "Q4",
+   "note": ""
+  },
+  {
+   "name": "Jalopy Theatre",
+   "website": "https://www.jalopytheatre.org",
+   "quarter": "Other",
+   "note": ""
+  },
+  {
+   "name": "Pioneer Works",
+   "website": "https://pioneerworks.org",
+   "quarter": "Other",
+   "note": ""
+  },
+  {
+   "name": "TRIBE (Shamel Pitts)",
+   "website": "https://www.itsatribe.org",
+   "quarter": "Other",
+   "note": "Shamel Pitts also at shamelpitts.com"
+  },
+  {
+   "name": "Snug Harbor Cultural Center",
+   "website": "https://snug-harbor.org",
+   "quarter": "Other",
+   "note": ""
+  },
+  {
+   "name": "BAAD! Bronx Academy of Arts and Dance",
+   "website": "https://www.baadbronx.org",
+   "quarter": "Other",
+   "note": ""
+  },
+  {
+   "name": "Death of Classical",
+   "website": "https://www.deathofclassical.com",
+   "quarter": "Other",
+   "note": "Classical music and opera in unusual spaces"
+  },
+  {
+   "name": "The Chocolate Factory Theater",
+   "website": "https://chocolatefactorytheater.org",
+   "quarter": "Other",
+   "note": ""
+  },
+  {
+   "name": "BMCC Tribeca Performing Arts Center",
+   "website": "https://www.tribecapac.org",
+   "quarter": "Other",
+   "note": ""
+  },
+  {
+   "name": "The Stone",
+   "website": "https://www.thestonenyc.com",
+   "quarter": "Other",
+   "note": "John Zorn's venue at The New School"
+  },
+  {
+   "name": "Barbès",
+   "website": "https://www.barbesbrooklyn.com",
+   "quarter": "Other",
+   "note": ""
+  },
+  {
+   "name": "New American Ensemble",
+   "website": "https://www.newamericanensemble.org",
+   "quarter": "Other",
+   "note": "Founder and artistic director Michael DeFilippis; .com redirects to .org"
+  },
+  {
+   "name": "The Tank",
+   "website": "https://thetanknyc.org",
+   "quarter": "Other",
+   "note": ""
+  },
+  {
+   "name": "Powerhouse Arts",
+   "website": "https://www.powerhousearts.org",
+   "quarter": "Other",
+   "note": ""
+  },
+  {
+   "name": "Music Mondays",
+   "website": "https://www.musicmondays.org",
+   "quarter": "Other",
+   "note": "Free monthly chamber concerts at Advent Lutheran Church (Upper West Side), plus noon Music Middays recitals; added Dec 3, 2026"
+  },
+  {
+   "name": "Anne-Marie McDermott",
+   "website": "https://www.annemariemcdermott.com/calendar",
+   "quarter": "Other",
+   "note": "Pianist; her full touring schedule (mostly outside NYC) is on the main Performance Calendar only (mo=1), not on the friends' page; added Dec 3, 2026"
+  }
+ ]
+}

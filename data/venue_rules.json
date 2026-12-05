@@ -1,0 +1,398 @@
+{
+ "rules": [
+  [
+   "Bad Honnef, Germany",
+   "Outside NYC"
+  ],
+  [
+   "Bentonville, AR",
+   "Outside NYC"
+  ],
+  [
+   "Berlin, Germany",
+   "Outside NYC"
+  ],
+  [
+   "Bridgehampton, NY",
+   "Outside NYC"
+  ],
+  [
+   "Brookville, NY",
+   "Outside NYC"
+  ],
+  [
+   "Charlotte, NC",
+   "Outside NYC"
+  ],
+  [
+   "Des Moines, IA",
+   "Outside NYC"
+  ],
+  [
+   "Key Largo, FL",
+   "Outside NYC"
+  ],
+  [
+   "Las Condes, Chile",
+   "Outside NYC"
+  ],
+  [
+   "Madison, NJ",
+   "Outside NYC"
+  ],
+  [
+   "Norwood, NJ",
+   "Outside NYC"
+  ],
+  [
+   "Phoenix, AZ",
+   "Outside NYC"
+  ],
+  [
+   "Rancho Santa Fe, CA",
+   "Outside NYC"
+  ],
+  [
+   "San Diego, CA",
+   "Outside NYC"
+  ],
+  [
+   "Santa Cruz, CA",
+   "Outside NYC"
+  ],
+  [
+   "Stillwater, OK",
+   "Outside NYC"
+  ],
+  [
+   "Vail, CO",
+   "Outside NYC"
+  ],
+  [
+   "Vero Beach, FL",
+   "Outside NYC"
+  ],
+  [
+   "Washington, DC",
+   "Outside NYC"
+  ],
+  [
+   "Playwrights Horizons",
+   "Playwrights Horizons"
+  ],
+  [
+   "Jerome Robbins Theater",
+   "Baryshnikov Arts Center"
+  ],
+  [
+   "Trinity Church",
+   "Trinity Church Wall Street"
+  ],
+  [
+   "Paul Hall",
+   "Juilliard"
+  ],
+  [
+   "Morse Hall",
+   "Juilliard"
+  ],
+  [
+   "Peter Jay Sharp Theater",
+   "Juilliard"
+  ],
+  [
+   "Willson Theater",
+   "Juilliard"
+  ],
+  [
+   "Bruno Walter",
+   "Juilliard"
+  ],
+  [
+   "Glorya Kaufman",
+   "Juilliard"
+  ],
+  [
+   "Greenfield Hall",
+   "Manhattan School of Music"
+  ],
+  [
+   "Neidorff-Karpati",
+   "Manhattan School of Music"
+  ],
+  [
+   "Ades Performance",
+   "Manhattan School of Music"
+  ],
+  [
+   "Miller Recital Hall",
+   "Manhattan School of Music"
+  ],
+  [
+   "Frederick P. Rose Hall",
+   "Jazz at Lincoln Center"
+  ],
+  [
+   "Kaplan Penthouse",
+   "Lincoln Center – other spaces"
+  ],
+  [
+   "Metropolitan Museum of Art",
+   "The Met Fifth Avenue"
+  ],
+  [
+   "DiMenna",
+   "DiMenna Center for Classical Music"
+  ],
+  [
+   "Irish Arts Center",
+   "Irish Arts Center"
+  ],
+  [
+   "BRIC",
+   "BRIC"
+  ],
+  [
+   "Church of St. Mary the Virgin",
+   "Church of St. Mary the Virgin (Smoky Mary's)"
+  ],
+  [
+   "Hayes Theater",
+   "Hayes Theater (Broadway)"
+  ],
+  [
+   "Pershing Square Signature",
+   "Pershing Square Signature Center"
+  ],
+  [
+   "Doxsee",
+   "The Doxsee"
+  ],
+  [
+   "Miller Theatre",
+   "Miller Theatre"
+  ],
+  [
+   "92NY",
+   "92NY"
+  ],
+  [
+   "92nd Street Y",
+   "92NY"
+  ],
+  [
+   "Buttenwieser",
+   "92NY"
+  ],
+  [
+   "Carnegie Hall",
+   "Carnegie Hall"
+  ],
+  [
+   "Zankel",
+   "Carnegie Hall"
+  ],
+  [
+   "Weill Recital",
+   "Carnegie Hall"
+  ],
+  [
+   "Stern Auditorium",
+   "Carnegie Hall"
+  ],
+  [
+   "BAM",
+   "BAM"
+  ],
+  [
+   "Apollo",
+   "Apollo Theater"
+  ],
+  [
+   "Americas Society",
+   "Americas Society"
+  ],
+  [
+   "Geffen",
+   "David Geffen Hall"
+  ],
+  [
+   "Wu Tsai",
+   "David Geffen Hall"
+  ],
+  [
+   "Koch Theater",
+   "David H. Koch Theater"
+  ],
+  [
+   "Rose Theater",
+   "Jazz at Lincoln Center"
+  ],
+  [
+   "Appel Room",
+   "Jazz at Lincoln Center"
+  ],
+  [
+   "Dizzy's",
+   "Jazz at Lincoln Center"
+  ],
+  [
+   "Ertegun",
+   "Jazz at Lincoln Center"
+  ],
+  [
+   "Jazz at Lincoln Center",
+   "Jazz at Lincoln Center"
+  ],
+  [
+   "Rose Studio",
+   "Chamber Music Society – Rose Studio"
+  ],
+  [
+   "Vivian Beaumont",
+   "Lincoln Center Theater"
+  ],
+  [
+   "Mitzi",
+   "Lincoln Center Theater"
+  ],
+  [
+   "Claire Tow",
+   "Lincoln Center Theater"
+  ],
+  [
+   "Juilliard",
+   "Juilliard"
+  ],
+  [
+   "Adler Hall",
+   "Juilliard"
+  ],
+  [
+   "Stephanie P. McClelland",
+   "Juilliard"
+  ],
+  [
+   "W. Scott McLucas",
+   "Irish Repertory Theatre"
+  ],
+  [
+   "Clark Studio",
+   "Lincoln Center – Clark Studio Theater"
+  ],
+  [
+   "Josie Robertson",
+   "Lincoln Center – Josie Robertson Plaza"
+  ],
+  [
+   "Lincoln Center",
+   "Lincoln Center – other spaces"
+  ],
+  [
+   "City Center",
+   "New York City Center"
+  ],
+  [
+   "Merkin",
+   "Merkin Hall (Kaufman Music Center)"
+  ],
+  [
+   "Public Theater",
+   "The Public Theater"
+  ],
+  [
+   "Martinson",
+   "The Public Theater"
+  ],
+  [
+   "LuEsther",
+   "The Public Theater"
+  ],
+  [
+   "Joe's Pub",
+   "The Public Theater – Joe's Pub"
+  ],
+  [
+   "Park Avenue Armory",
+   "Park Avenue Armory"
+  ],
+  [
+   "Board of Officers",
+   "Park Avenue Armory"
+  ],
+  [
+   "Veterans Room",
+   "Park Avenue Armory"
+  ],
+  [
+   "Wade Thompson",
+   "Park Avenue Armory"
+  ],
+  [
+   "Repertorio",
+   "Repertorio Español"
+  ],
+  [
+   "Roulette",
+   "Roulette"
+  ],
+  [
+   "Pregones",
+   "Pregones/PRTT"
+  ],
+  [
+   "Laura Pels",
+   "Roundabout Theatre"
+  ],
+  [
+   "Todd Haimes",
+   "Roundabout Theatre"
+  ],
+  [
+   "Roundabout",
+   "Roundabout Theatre"
+  ],
+  [
+   "Met Cloisters",
+   "The Met Cloisters"
+  ],
+  [
+   "Met Fifth",
+   "The Met Fifth Avenue"
+  ],
+  [
+   "Metropolitan Opera",
+   "Metropolitan Opera House"
+  ],
+  [
+   "Greenburger",
+   "Irish Repertory Theatre"
+  ],
+  [
+   "NYU Skirball",
+   "NYU Skirball"
+  ],
+  [
+   "Atlantic Stage",
+   "Atlantic Theater Company"
+  ],
+  [
+   "Linda Gross",
+   "Atlantic Theater Company"
+  ]
+ ],
+ "lincoln_center_campus": [
+  "Alice Tully Hall",
+  "Chamber Music Society – Rose Studio",
+  "David Geffen Hall",
+  "David H. Koch Theater",
+  "David Rubenstein Atrium",
+  "Jazz at Lincoln Center",
+  "Juilliard",
+  "Lincoln Center Theater",
+  "Lincoln Center – Clark Studio Theater",
+  "Lincoln Center – Josie Robertson Plaza",
+  "Lincoln Center – other spaces",
+  "Metropolitan Opera House"
+ ]
+}
