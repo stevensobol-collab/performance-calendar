@@ -10755,6 +10755,12 @@
 "g": "New York City Center",
 "a": [
 {
+"k": "Review",
+"o": "The New York Times",
+"h": "Review: At Ailey, Both Sides of Luther Vandross’s Book of Love",
+"u": "https://www.nytimes.com/2026/12/03/arts/dance/review-ailey-luther-vandross-jamar-roberts-power-of-love.html"
+},
+{
 "k": "Interview",
 "o": "Conversations on Dance (podcast)",
 "h": "Alicia Graf Mack on Leading Ailey, Lessons from Juilliard, and Curating a Bold City Center Season - Episode 517",
@@ -13589,7 +13595,15 @@
 "n": "see ticket page",
 "c": "T",
 "q": "Q4",
-"g": "Roundabout Theatre"
+"g": "Roundabout Theatre",
+"a": [
+{
+"k": "Feature",
+"o": "BroadwayWorld",
+"h": "Photos: Ruben Santiago-Hudson & Kara Young Are Getting Ready to Bring MIX AND MASTER to Broadway",
+"u": "https://www.broadwayworld.com/article/Photos-Ruben-Santiago-Hudson-Kara-Young-Are-Getting-Ready-to-Bring-MIX-AND-MASTER-to-Broadway-20261203"
+}
+]
 },
 {
 "k": "t",
