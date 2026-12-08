@@ -10898,6 +10898,12 @@
 "g": "St. Ann's Warehouse",
 "a": [
 {
+"k": "Review",
+"o": "New York Theatre Guide",
+"h": "'Saigon' Off-Broadway review — this exhilarating restaurant-set epic examines the desire to be understood and remembered",
+"u": "https://www.newyorktheatreguide.com/reviews/saigon-off-broadway-review"
+},
+{
 "k": "Review (earlier run)",
 "o": "The Theatre Times (Avignon)",
 "h": "Avignon: Symphonies of Pain Part 4 – Caroline Guiela Nguyen’s “Saigon”",
@@ -11246,7 +11252,15 @@
 "n": "",
 "c": "M",
 "q": "Q4",
-"g": "Merkin Hall (Kaufman Music Center)"
+"g": "Merkin Hall (Kaufman Music Center)",
+"a": [
+{
+"k": "Review",
+"o": "New York Classical Review",
+"h": "Parlando rides the range of nationalism with Revueltas, Ginastera and Schulhoff",
+"u": "https://newyorkclassicalreview.com/2026/12/parlando-rides-the-open-range-of-nationalism-with-revueltas-ginastera-and-schulhoff/"
+}
+]
 },
 {
 "k": "t",
@@ -11645,7 +11659,15 @@
 "n": "",
 "c": "M",
 "q": "Q1",
-"g": "92NY"
+"g": "92NY",
+"a": [
+{
+"k": "Review",
+"o": "New York Classical Review",
+"h": "Goode, a pianist of the old school, brings rich illumination to Brahms and Schumann",
+"u": "https://newyorkclassicalreview.com/2026/12/goode-a-pianist-of-the-old-school-brings-rich-illumination-to-brahms-and-schumann/"
+}
+]
 },
 {
 "k": "t",
@@ -11699,6 +11721,12 @@
 "q": "Q1",
 "g": "Metropolitan Opera House",
 "a": [
+{
+"k": "Review",
+"o": "New York Classical Review",
+"h": "Vocal sparks fly at Met in a rare “Maria Stuarda” revival",
+"u": "https://newyorkclassicalreview.com/2026/12/vocal-sparks-fly-at-met-in-a-rare-maria-stuarda-revival/"
+},
 {
 "k": "Feature",
 "o": "Parterre Box",
@@ -11938,7 +11966,15 @@
 "n": "",
 "c": "M",
 "q": "Q2",
-"g": "David Geffen Hall"
+"g": "David Geffen Hall",
+"a": [
+{
+"k": "Feature",
+"o": "Playbill",
+"h": "New York Philharmonic to Celebrate Composer Steve Reich",
+"u": "https://playbill.com/article/new-york-philharmonic-to-celebrate-composer-steve-reich"
+}
+]
 },
 {
 "k": "t",
@@ -12064,6 +12100,12 @@
 "q": "Q1",
 "g": "Metropolitan Opera House",
 "a": [
+{
+"k": "Review",
+"o": "New York Classical Review",
+"h": "Vocal sparks fly at Met in a rare “Maria Stuarda” revival",
+"u": "https://newyorkclassicalreview.com/2026/12/vocal-sparks-fly-at-met-in-a-rare-maria-stuarda-revival/"
+},
 {
 "k": "Feature",
 "o": "Parterre Box",
@@ -12488,6 +12530,12 @@
 "q": "Q1",
 "g": "Metropolitan Opera House",
 "a": [
+{
+"k": "Review",
+"o": "New York Classical Review",
+"h": "Vocal sparks fly at Met in a rare “Maria Stuarda” revival",
+"u": "https://newyorkclassicalreview.com/2026/12/vocal-sparks-fly-at-met-in-a-rare-maria-stuarda-revival/"
+},
 {
 "k": "Feature",
 "o": "Parterre Box",
@@ -12931,6 +12979,12 @@
 "g": "Metropolitan Opera House",
 "a": [
 {
+"k": "Review",
+"o": "New York Classical Review",
+"h": "Vocal sparks fly at Met in a rare “Maria Stuarda” revival",
+"u": "https://newyorkclassicalreview.com/2026/12/vocal-sparks-fly-at-met-in-a-rare-maria-stuarda-revival/"
+},
+{
 "k": "Feature",
 "o": "Parterre Box",
 "h": "English accents",
@@ -13225,6 +13279,12 @@
 "g": "Metropolitan Opera House",
 "a": [
 {
+"k": "Review",
+"o": "New York Classical Review",
+"h": "Vocal sparks fly at Met in a rare “Maria Stuarda” revival",
+"u": "https://newyorkclassicalreview.com/2026/12/vocal-sparks-fly-at-met-in-a-rare-maria-stuarda-revival/"
+},
+{
 "k": "Feature",
 "o": "Parterre Box",
 "h": "English accents",
@@ -13329,6 +13389,12 @@
 "q": "Q1",
 "g": "Metropolitan Opera House",
 "a": [
+{
+"k": "Review",
+"o": "New York Classical Review",
+"h": "Vocal sparks fly at Met in a rare “Maria Stuarda” revival",
+"u": "https://newyorkclassicalreview.com/2026/12/vocal-sparks-fly-at-met-in-a-rare-maria-stuarda-revival/"
+},
 {
 "k": "Feature",
 "o": "Parterre Box",
@@ -13602,6 +13668,12 @@
 "o": "American Theatre",
 "h": "Offscript: Ruben Santiago-Hudson Has Found His Song",
 "u": "https://www.americantheatre.org/2026/11/23/offscript-ruben-santiago-hudson-has-found-his-song/"
+},
+{
+"k": "Interview",
+"o": "Playbill",
+"h": "At 70 Years Old, Ruben Santiago-Hudson Is 'Leading by Example'",
+"u": "https://playbill.com/article/at-70-years-old-ruben-santiago-hudson-is-leading-by-example"
 },
 {
 "k": "Feature",
