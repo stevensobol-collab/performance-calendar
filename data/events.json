@@ -9647,7 +9647,15 @@
 "n": "see ticket page",
 "c": "T",
 "q": "Q4",
-"g": "American Irish Historical Society"
+"g": "American Irish Historical Society",
+"a": [
+{
+"k": "Feature",
+"o": "Playbill",
+"h": "Photos: Step Inside the Return of The Dead, 1904 Off-Broadway",
+"u": "https://playbill.com/article/photos-step-inside-the-return-of-the-dead-1904-off-broadway"
+}
+]
 },
 {
 "k": "r",
@@ -10399,6 +10407,18 @@
 "g": "Playwrights Horizons",
 "a": [
 {
+"k": "Review",
+"o": "New York Theater",
+"h": "Hole Review",
+"u": "https://newyorktheater.me/2026/12/08/hole-review/"
+},
+{
+"k": "Review",
+"o": "Washington Square News",
+"h": "Review: ‘Hole!’ might just be our only hope",
+"u": "https://nyunews.com/2026/12/08/review-hole-might-just-be-our-only-hope/"
+},
+{
 "k": "Review (earlier run)",
 "o": "Time Out (Edinburgh)",
 "h": "Hole, Underbelly Bristo Square review: Kind of like ‘The Road’ with a lot more buttplugs, this preposterous dystopian queer musical two-hander is a joy",
@@ -10902,6 +10922,12 @@
 "o": "New York Theatre Guide",
 "h": "'Saigon' Off-Broadway review — this exhilarating restaurant-set epic examines the desire to be understood and remembered",
 "u": "https://www.newyorktheatreguide.com/reviews/saigon-off-broadway-review"
+},
+{
+"k": "Review",
+"o": "TheaterMania",
+"h": "Review: Saigon, a Vietnamese-French Melodrama at St. Ann’s Warehouse",
+"u": "https://www.theatermania.com/news/review-saigon-a-vietnamese-french-melodrama-at-st-anns-warehouse_1861537/"
 },
 {
 "k": "Review (earlier run)",
