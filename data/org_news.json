@@ -1,5 +1,95 @@
 [
 {
+"d": "2026-12-10",
+"g": [
+"Alvin Ailey American Dance Theater"
+],
+"k": "Feature",
+"o": "New York Amsterdam News",
+"h": "Alvin Ailey American Dance Theater’s got the ‘Power Of Love’",
+"u": "https://amsterdamnews.com/news/2026/12/10/alvin-ailey-american-dance-theater-got-the-power-of-love"
+},
+{
+"d": "2026-12-09",
+"g": [
+"Playwrights Horizons, Inc."
+],
+"k": "Review",
+"o": "The New York Times",
+"h": "‘Hole!’ Review: Hold on to Your Seats",
+"u": "https://www.nytimes.com/2026/12/09/theater/hole-review-playwrights-horizons.html"
+},
+{
+"d": "2026-12-09",
+"g": [
+"Park Avenue Armory"
+],
+"k": "Review",
+"o": "TheaterMania",
+"h": "Review: Balkan Erotic Epic, Marina Abramović’s Grand Fertility Rite",
+"u": "https://www.theatermania.com/news/review-balkan-erotic-epic-marina-abramovics-grand-fertility-rite_1861614/"
+},
+{
+"d": "2026-12-09",
+"g": [
+"Metropolitan Opera"
+],
+"k": "News",
+"o": "OperaWire",
+"h": "Peter Gelb Hires Controversial Baritone Vladislav Sulimsky for ‘Otello’",
+"u": "https://operawire.com/peter-gelb-hires-controversial-baritone-vladislav-sulimsky-for-otello/"
+},
+{
+"d": "2026-12-09",
+"g": [
+"National Black Theatre"
+],
+"k": "Review",
+"o": "New York Stage Review",
+"h": "Imitation of Life: Musical Melodrama Suffers from Excess",
+"u": "https://nystagereview.com/2026/12/09/imitation-of-life-musical-melodrama-suffers-from-excess/"
+},
+{
+"d": "2026-12-09",
+"g": [
+"National Black Theatre"
+],
+"k": "Review",
+"o": "New York Stage Review",
+"h": "Imitation of Life: Mothers and Daughters and Waffles and Music",
+"u": "https://nystagereview.com/2026/12/09/imitation-of-life-mothers-and-daughters-and-waffles-and-music/"
+},
+{
+"d": "2026-12-09",
+"g": [
+"Playwrights Horizons, Inc."
+],
+"k": "Review",
+"o": "New York Stage Review",
+"h": "Hole!: Musical With Questionable Subject Matter Far From Whole",
+"u": "https://nystagereview.com/2026/12/09/hole-musical-with-questionable-subject-matter-far-from-whole/"
+},
+{
+"d": "2026-12-09",
+"g": [
+"National Black Theatre"
+],
+"k": "Review",
+"o": "New York Theatre Guide",
+"h": "'Imitation of Life' Off-Broadway review — John Legend and Lynn Nottage musicalize a classic story",
+"u": "https://www.newyorktheatreguide.com/reviews/imitation-of-life-off-broadway-review-john-legend-lynn-nottage"
+},
+{
+"d": "2026-12-08",
+"g": [
+"Pioneer Works"
+],
+"k": "News",
+"o": "Artnet News",
+"h": "‘We’re Very, Very, Very Sorry’: Pioneer Works Will Give Away Palantir Party Money",
+"u": "https://news.artnet.com/art-world/pioneer-works-palantir-2847131"
+},
+{
 "d": "2026-12-08",
 "g": [
 "Alvin Ailey American Dance Theater"
@@ -22,6 +112,16 @@
 {
 "d": "2026-12-08",
 "g": [
+"Metropolitan Opera"
+],
+"k": "Review",
+"o": "Parterre Box",
+"h": "For queen and cunty",
+"u": "https://parterre.com/2026/12/08/for-queen-and-cunty/"
+},
+{
+"d": "2026-12-08",
+"g": [
 "Pioneer Works"
 ],
 "k": "News",
@@ -38,6 +138,27 @@
 "o": "The Washington Post",
 "h": "A Brooklyn arts center hosted a party for Palantir. What were they thinking?",
 "u": "https://www.washingtonpost.com/style/2026/12/08/brooklyn-arts-center-hosted-party-palantir-what-were-they-thinking"
+},
+{
+"d": "2026-12-08",
+"g": [
+"Playwrights Horizons, Inc."
+],
+"k": "Review",
+"o": "New York Theatre Guide",
+"h": "'Hole!' Off-Broadway review — this 'Hole!' is greater than the sum of its parts",
+"u": "https://www.newyorktheatreguide.com/reviews/hole-off-broadway-review"
+},
+{
+"d": "2026-12-07",
+"g": [
+"New York City Ballet",
+"American Ballet Theatre"
+],
+"k": "News",
+"o": "Pointe",
+"h": "Your December 2026 Roster Roundup: Dancers and Directors on the Move",
+"u": "https://pointemagazine.com/december-2026-ballet-roster-roundup/"
 },
 {
 "d": "2026-12-07",
@@ -72,12 +193,42 @@
 {
 "d": "2026-12-07",
 "g": [
+"Carnegie Hall"
+],
+"k": "Review",
+"o": "Parterre Box",
+"h": "Karim of the crop",
+"u": "https://parterre.com/2026/12/07/karim-of-the-crop/"
+},
+{
+"d": "2026-12-07",
+"g": [
+"Irish Repertory Theatre"
+],
+"k": "Review",
+"o": "This Week in New York",
+"h": "IT ALL BEGAN WITH AN INCIDENT: CHRISTOPHER FITZGERALD IN THE GOOD THIEF",
+"u": "https://twi-ny.com/2026/12/07/the-good-thief-irish-rep-two-river/"
+},
+{
+"d": "2026-12-07",
+"g": [
 "Apollo Theater Foundation, Inc."
 ],
 "k": "News",
 "o": "AllHipHop",
 "h": "Apollo Theater Gives Harlem A First Look Inside With DJ Battles Outside",
 "u": "https://allhiphop.com/news/apollo-theater-gives-harlem-a-first-look-inside-with-dj-battles-outside"
+},
+{
+"d": "2026-12-06",
+"g": [
+"National Black Theatre"
+],
+"k": "Feature",
+"o": "The New York Times",
+"h": "John Legend and Lynn Nottage’s ‘Rescue Mission’: ‘Imitation of Life’",
+"u": "https://www.nytimes.com/2026/12/06/theater/imitation-of-life-legend-nottage-shed.html"
 },
 {
 "d": "2026-12-05",
@@ -2615,15 +2766,5 @@
 "o": "Bachtrack (Paris)",
 "h": "L'étonnante Cinquième de Mahler de Gustavo Dudamel avec le New York Philharmonic",
 "u": "https://bachtrack.com/critique-dudamel-new-york-philharmonic-tania-leon-gustav-mahler-philharmonie-paris-octobre-2026"
-},
-{
-"d": "2026-10-10",
-"g": [
-"New York Philharmonic"
-],
-"k": "Review",
-"o": "Bachtrack (Paris)",
-"h": "De douleur et d'espoir, avec Gustavo Dudamel et le New York Philharmonic",
-"u": "https://bachtrack.com/critique-dudamel-new-york-philharmonic-di-castri-adams-prokofiev-philharmonie-paris-octobre-2026"
 }
 ]

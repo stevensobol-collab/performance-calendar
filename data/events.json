@@ -9671,6 +9671,18 @@
 "g": "National Black Theatre",
 "a": [
 {
+"k": "Review",
+"o": "The New York Times",
+"h": "Melodrama Without Pathos: John Legend and Lynn Nottage Take On ‘Imitation of Life’",
+"u": "https://www.nytimes.com/2026/12/10/theater/imitation-of-life-review-legend-nottage-warren.html"
+},
+{
+"k": "Review",
+"o": "TheWrap",
+"h": "‘Imitation of Life’ Off Broadway Review: John Legend Delivers the Real Thing, This Year’s Best New Musical by Far",
+"u": "https://www.thewrap.com/creative-content/theater/imitation-of-life-review-john-legend-musical-off-broadway/"
+},
+{
 "k": "Feature",
 "o": "AmNews Curtain Raiser (New York Amsterdam News)",
 "h": "‘Imitation of Life’ Moves Uptown: John Legend and Lynn Nottage Rewire a Hollywood Melodrama",
@@ -10285,7 +10297,21 @@
 "n": "Tue–Thu 7:00 PM; Fri–Sat 8:00 PM; Sat 2:00 PM; Sun 1:00 & 5:00 PM; added holiday-week matinees",
 "c": "D",
 "q": "Q2",
-"g": "David H. Koch Theater"
+"g": "David H. Koch Theater",
+"a": [
+{
+"k": "Feature",
+"o": "The New York Times",
+"h": "Victor Abreu’s Princely Rise at New York City Ballet",
+"u": "https://www.nytimes.com/2026/12/09/arts/dance/victor-abreu-new-york-city-ballet-nutcracker.html"
+},
+{
+"k": "Feature",
+"o": "The New York Times",
+"h": "In ‘The Nutcracker,’ Magic and Math Make Angels",
+"u": "https://www.nytimes.com/2026/11/26/arts/dance/new-york-city-ballet-the-nutcracker-angels-choreography.html"
+}
+]
 },
 {
 "o": "La Mama Experimental Theatre Club",
