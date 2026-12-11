@@ -9650,6 +9650,12 @@
 "g": "American Irish Historical Society",
 "a": [
 {
+"k": "Review",
+"o": "The New York Sun",
+"h": "‘The Dead, 1904’ Is a Feast for the Senses",
+"u": "https://www.nysun.com/article/the-dead-1904-is-a-feast-for-all-the-senses"
+},
+{
 "k": "Feature",
 "o": "Playbill",
 "h": "Photos: Step Inside the Return of The Dead, 1904 Off-Broadway",
@@ -11133,7 +11139,21 @@
 "s": "2026-12-04",
 "e": "2026-12-21",
 "n": "see ticket page",
-"g": "La MaMa"
+"g": "La MaMa",
+"a": [
+{
+"k": "Review",
+"o": "Columbia Daily Spectator",
+"h": "Review: ‘To The Playground,’ starring Mia Katigbak, BC ’76, plays with radical politics just to discard them",
+"u": "https://www.columbiaspectator.com/arts-and-culture/2026/12/09/review-to-the-playground-starring-mia-katigbak-bc-76-plays-with-radical-politics-just-to-discard-them/"
+},
+{
+"k": "Feature",
+"o": "EV Grieve",
+"h": "From Tompkins Square Park to the stage at La MaMa",
+"u": "https://evgrieve.com/2026/12/from-tompkins-square-park-to-stage-at.html"
+}
+]
 },
 {
 "o": "Brooklyn Academy of Music",
@@ -11364,7 +11384,15 @@
 "n": "see ticket page",
 "c": "T",
 "q": "Q3",
-"g": "New Victory Theater"
+"g": "New Victory Theater",
+"a": [
+{
+"k": "Review",
+"o": "New York Stage Review",
+"h": "Tilt! An ‘80s Circus Thrill Ride: A Bright Blast From the Past",
+"u": "https://nystagereview.com/2026/12/10/tilt-an-80s-circus-thrill-ride-a-bright-blast-from-the-past/"
+}
+]
 },
 {
 "k": "r",
@@ -12098,7 +12126,15 @@
 "s": "2026-12-09T19:00:00",
 "e": "2026-12-09T21:00:00",
 "t": "Handel's Messiah",
-"n": ""
+"n": "",
+"a": [
+{
+"k": "Review",
+"o": "New York Classical Review",
+"h": "Sorrell leads a warm and glowing “Messiah” with the Philharmonic",
+"u": "https://newyorkclassicalreview.com/2026/12/sorrell-leads-a-warm-and-glowing-messiah-with-the-philharmonic/"
+}
+]
 },
 {
 "k": "t",
@@ -12248,7 +12284,15 @@
 "s": "2026-12-10T19:00:00",
 "e": "2026-12-10T21:00:00",
 "t": "Handel's Messiah",
-"n": ""
+"n": "",
+"a": [
+{
+"k": "Review",
+"o": "New York Classical Review",
+"h": "Sorrell leads a warm and glowing “Messiah” with the Philharmonic",
+"u": "https://newyorkclassicalreview.com/2026/12/sorrell-leads-a-warm-and-glowing-messiah-with-the-philharmonic/"
+}
+]
 },
 {
 "k": "t",
@@ -12541,7 +12585,15 @@
 "n": "",
 "c": "M",
 "q": "Q2",
-"g": "Roulette"
+"g": "Roulette",
+"a": [
+{
+"k": "Preview",
+"o": "Steve Smith (Substack)",
+"h": "Thunder all through the night.",
+"u": "https://nightafternight.substack.com/p/thunder-all-through-the-night"
+}
+]
 },
 {
 "k": "r",
@@ -12647,7 +12699,15 @@
 "s": "2026-12-12T19:00:00",
 "e": "2026-12-12T21:00:00",
 "t": "Handel's Messiah",
-"n": ""
+"n": "",
+"a": [
+{
+"k": "Review",
+"o": "New York Classical Review",
+"h": "Sorrell leads a warm and glowing “Messiah” with the Philharmonic",
+"u": "https://newyorkclassicalreview.com/2026/12/sorrell-leads-a-warm-and-glowing-messiah-with-the-philharmonic/"
+}
+]
 },
 {
 "o": "Baryshnikov Arts Center",
@@ -12771,7 +12831,15 @@
 "s": "2026-12-13T14:00:00",
 "e": "2026-12-13T16:00:00",
 "t": "Handel's Messiah",
-"n": ""
+"n": "",
+"a": [
+{
+"k": "Review",
+"o": "New York Classical Review",
+"h": "Sorrell leads a warm and glowing “Messiah” with the Philharmonic",
+"u": "https://newyorkclassicalreview.com/2026/12/sorrell-leads-a-warm-and-glowing-messiah-with-the-philharmonic/"
+}
+]
 },
 {
 "o": "Metropolitan Museum of Art",
@@ -13969,7 +14037,15 @@
 "n": "",
 "c": "D",
 "q": "Q3",
-"g": "Alice Tully Hall"
+"g": "Alice Tully Hall",
+"a": [
+{
+"k": "Preview",
+"o": "Surface",
+"h": "Heidi Latsky Dance To Premiere “Days of Awe” at Lincoln Center",
+"u": "https://www.surfacemag.com/articles/heidi-latsky-dance-premiere-days-of-awe-at-lincoln-center/"
+}
+]
 },
 {
 "o": "New York Philharmonic",
@@ -14047,7 +14123,15 @@
 "n": "",
 "c": "D",
 "q": "Q3",
-"g": "Alice Tully Hall"
+"g": "Alice Tully Hall",
+"a": [
+{
+"k": "Preview",
+"o": "Surface",
+"h": "Heidi Latsky Dance To Premiere “Days of Awe” at Lincoln Center",
+"u": "https://www.surfacemag.com/articles/heidi-latsky-dance-premiere-days-of-awe-at-lincoln-center/"
+}
+]
 },
 {
 "k": "t",

@@ -2,6 +2,36 @@
 {
 "d": "2026-12-10",
 "g": [
+"New York Philharmonic"
+],
+"k": "News",
+"o": "Fast Company",
+"h": "The New York Philharmonic gets a very Big Apple-coded rebrand",
+"u": "https://fastcompany.com/91655588/the-new-york-philharmonic-gets-a-very-big-apple-coded-rebrand"
+},
+{
+"d": "2026-12-10",
+"g": [
+"Metropolitan Museum of Art"
+],
+"k": "News",
+"o": "Cultured",
+"h": "The Met's 28th Art & Artists Gala Raised a Record $5.3 Million in One Night",
+"u": "https://culturedmag.com/article/2026/12/10/parties-metropolitan-museum-of-art-artists-gala-2026/"
+},
+{
+"d": "2026-12-10",
+"g": [
+"Park Avenue Armory"
+],
+"k": "Review",
+"o": "Artnet News",
+"h": "Balkan? Erotic? Epic? The Meaning of Marina Abramović's Sexual Magnum Opus at the Park Avenue Armory",
+"u": "https://news.artnet.com/art-world/balkan-erotic-epic-review-2847613"
+},
+{
+"d": "2026-12-10",
+"g": [
 "Alvin Ailey American Dance Theater"
 ],
 "k": "Feature",
@@ -88,6 +118,16 @@
 "o": "Artnet News",
 "h": "‘We’re Very, Very, Very Sorry’: Pioneer Works Will Give Away Palantir Party Money",
 "u": "https://news.artnet.com/art-world/pioneer-works-palantir-2847131"
+},
+{
+"d": "2026-12-08",
+"g": [
+"New York Philharmonic"
+],
+"k": "News",
+"o": "Slippedisc",
+"h": "Steven Spielberg joins the New York Philharmonic",
+"u": "https://slippedisc.com/2026/12/stephen-spielberg-joins-the-new-york-philharmonic/"
 },
 {
 "d": "2026-12-08",
@@ -243,12 +283,32 @@
 {
 "d": "2026-12-05",
 "g": [
+"Pioneer Works"
+],
+"k": "News",
+"o": "Resident Advisor",
+"h": "New York's Pioneer Works apologises for Palantir event amid condemnation",
+"u": "https://ra.co/news/86538"
+},
+{
+"d": "2026-12-05",
+"g": [
 "Brooklyn Academy of Music"
 ],
 "k": "Interview",
 "o": "Cultured",
 "h": "How ‘Minor Music at the End of the World’ Imagines Blackness in End Times—and Beyond",
 "u": "https://culturedmag.com/article/2026/12/05/art-entertainment-minor-music-at-the-end-of-the-world-bam/"
+},
+{
+"d": "2026-12-05",
+"g": [
+"Alvin Ailey American Dance Theater"
+],
+"k": "Feature",
+"o": "MadameNoire",
+"h": "Alvin Ailey's Opening Night Gala Unites Dance & Star Power",
+"u": "https://madamenoire.com/1699216/alvin-ailey-opening-night-gala-2026/"
 },
 {
 "d": "2026-12-04",
@@ -1217,6 +1277,16 @@
 "o": "BBC Music Magazine",
 "h": "Young Concert Artists winners announced: meet classical music’s rising stars",
 "u": "https://www.classical-music.com/awards/2026-awards/young-concert-artists-winners-announced-meet-classical-musics-rising-stars"
+},
+{
+"d": "2026-11-09",
+"g": [
+"Young Concert Artists"
+],
+"k": "News",
+"o": "The Violin Channel",
+"h": "Young Concert Artists Announces Winners of the 2026 Susan Wadsworth International Auditions",
+"u": "https://theviolinchannel.com/young-concert-artists-announces-winners-of-the-2026-susan-wadsworth-international-auditions/"
 },
 {
 "d": "2026-11-09",
@@ -2736,35 +2806,5 @@
 "o": "NY1",
 "h": "Arturo O'Farrill brings Afro Latin jazz to Harlem",
 "u": "https://ny1.com/nyc/all-boroughs/news/2026/10/12/arturo-o-farrill-brings-afro-latin-jazz-to-harlem"
-},
-{
-"d": "2026-10-11",
-"g": [
-"Public Theater"
-],
-"k": "Review",
-"o": "New York Theater",
-"h": "Triumph by Caryl Churchill at the Public",
-"u": "https://newyorktheater.me/2026/10/11/triumph-by-caryl-churchill-at-the-public/"
-},
-{
-"d": "2026-10-11",
-"g": [
-"New York City Ballet"
-],
-"k": "Review",
-"o": "Bachtrack",
-"h": "New York City Ballet: Pithoprakta makes a long-awaited Earth landing",
-"u": "https://bachtrack.com/review-nycb-all-balanchine-i-la-sonnambula-pithoprakta-the-unanswered-question-theme-and-variations-lincoln-center-new-york-october-2026"
-},
-{
-"d": "2026-10-11",
-"g": [
-"New York Philharmonic"
-],
-"k": "Review",
-"o": "Bachtrack (Paris)",
-"h": "L'étonnante Cinquième de Mahler de Gustavo Dudamel avec le New York Philharmonic",
-"u": "https://bachtrack.com/critique-dudamel-new-york-philharmonic-tania-leon-gustav-mahler-philharmonie-paris-octobre-2026"
 }
 ]
