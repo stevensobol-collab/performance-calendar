@@ -12225,7 +12225,15 @@
 "s": "2026-12-10",
 "e": "2026-12-21",
 "n": "see ticket page",
-"g": "La MaMa"
+"g": "La MaMa",
+"a": [
+{
+"k": "Review",
+"o": "Slippedisc",
+"h": "An adversarial new opera where the audience become lawyers",
+"u": "https://slippedisc.com/2026/12/an-adversarial-new-opera-where-the-audience-become-lawyers/"
+}
+]
 },
 {
 "o": "Brooklyn Academy of Music",
