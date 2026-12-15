@@ -10167,6 +10167,18 @@
 "g": "New York Theatre Workshop",
 "a": [
 {
+"k": "Review",
+"o": "New York Theatre Guide",
+"h": "'Wild Rose' Off-Broadway review — Madeline Brewer swaggers through this Scottish country musical",
+"u": "https://www.newyorktheatreguide.com/reviews/wild-rose-off-broadway-review-madeline-brewer"
+},
+{
+"k": "Review",
+"o": "New York Stage Review",
+"h": "Wild Rose: She Dreams a Dream",
+"u": "https://nystagereview.com/2026/12/14/wild-rose-she-dreams-a-dream/"
+},
+{
 "k": "Feature",
 "o": "The Hat",
 "h": "The New Musical Is Thriving. Just Look Off-Broadway",
@@ -10962,6 +10974,12 @@
 "u": "https://www.theatermania.com/news/review-saigon-a-vietnamese-french-melodrama-at-st-anns-warehouse_1861537/"
 },
 {
+"k": "Review",
+"o": "The New York Times",
+"h": "‘Saigon’ Review: Feasts of Sorrows, Served 40 Years Apart",
+"u": "https://www.nytimes.com/2026/12/08/theater/saigon-review-caroline-guiela-nguyen.html"
+},
+{
 "k": "Review (earlier run)",
 "o": "The Theatre Times (Avignon)",
 "h": "Avignon: Symphonies of Pain Part 4 – Caroline Guiela Nguyen’s “Saigon”",
@@ -11231,7 +11249,21 @@
 "n": "Dec 4–6: Fri & Sat 7:00 PM, Sun 3:00 PM; Dec 9–13 and Dec 16–20: Wed–Sat 7:00 PM, Sat & Sun 3:00 PM",
 "c": "T",
 "q": "Q1",
-"g": "Puerto Rican Traveling Theater"
+"g": "Puerto Rican Traveling Theater",
+"a": [
+{
+"k": "Review",
+"o": "Blogcritics",
+"h": "Theater Review: ‘Maybe Next Time’ by Caitlin George, from the SuperGeographics and Pregones/Puerto Rican Traveling Theater",
+"u": "https://blogcritics.org/theater-review-maybe-next-time-by-caitlin-george-from-the-supergeographics-and-pregones-puerto-rican-traveling-theater/"
+},
+{
+"k": "Review",
+"o": "Culturebot",
+"h": "The SuperGeographics: Theatrical Collision",
+"u": "https://www.culturebot.org/2026/12/104658/the-supergeographics-theatrical-collision/"
+}
+]
 },
 {
 "o": "New York Philharmonic",
@@ -12636,7 +12668,21 @@
 "n": "see ticket page",
 "c": "T",
 "q": "Q4",
-"g": "Atlantic Theater Company"
+"g": "Atlantic Theater Company",
+"a": [
+{
+"k": "Interview",
+"o": "BroadwayWorld",
+"h": "Video: The Creators of FINN on Finding Your People and Your Purpose",
+"u": "https://www.broadwayworld.com/article/Video-The-Creators-of-FINN-on-Finding-Your-People-and-Your-Purpose-20261211"
+},
+{
+"k": "News",
+"o": "Playbill",
+"h": "Finn Musical, After Kennedy Center Cancellation, Will Swim Off-Broadway",
+"u": "https://playbill.com/article/finn-musical-after-kennedy-center-cancellation-will-re-surface-off-broadway"
+}
+]
 },
 {
 "o": "Juilliard School / Tenet Vocal Artists",
