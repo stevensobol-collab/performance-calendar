@@ -17280,10 +17280,10 @@
 "k": "t",
 "s": "2027-01-17T19:30:00",
 "e": "2027-01-17T21:30:00",
-"t": "SongStudio: Young Artists Recital",
+"t": "SongStudio: Golden Orbit – Songs in Search of a Listener",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Zankel Hall",
-"u": "https://www.carnegiehall.org/calendar/2027/01/17/songstudio-young-artists-recital-0730pm",
+"u": "https://www.carnegiehall.org/calendar/2027/01/17/songstudio-golden-orbit-0730pm",
 "n": "",
 "c": "M",
 "q": "Q3",
@@ -17486,14 +17486,14 @@
 "g": "The Doxsee"
 },
 {
-"k": "r",
-"s": "2027-01-20",
-"e": "2027-01-21",
+"k": "t",
+"s": "2027-01-20T20:00:00",
+"e": "2027-01-20T22:00:00",
 "t": "The Cleveland Orchestra",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Stern Auditorium / Perelman Stage",
 "u": "https://www.carnegiehall.org/Events/Cleveland-Orchestra",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
@@ -17707,14 +17707,14 @@
 "g": "HERE Arts Center – Dorothy B. Williams Theater"
 },
 {
-"k": "r",
-"s": "2027-01-21",
-"e": "2027-01-22",
+"k": "t",
+"s": "2027-01-21T19:30:00",
+"e": "2027-01-21T21:30:00",
 "t": "The Met Orchestra Chamber Ensemble",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Weill Recital Hall",
 "u": "https://www.carnegiehall.org/Events/Met-Orchestra-Chamber-Ensemble",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
@@ -18721,19 +18721,6 @@
 "c": "O",
 "q": "Q1",
 "g": "Metropolitan Opera House"
-},
-{
-"k": "t",
-"s": "2027-01-27T19:30:00",
-"e": "2027-01-27T21:30:00",
-"t": "Lukas Sternath, Piano",
-"o": "Carnegie Hall",
-"v": "Carnegie Hall",
-"u": "https://www.carnegiehall.org/Calendar/2027/01/27/Lukas-Sternath-Piano-0730PM",
-"n": "",
-"c": "M",
-"q": "Q3",
-"g": "Carnegie Hall"
 },
 {
 "o": "National Black Theatre",
@@ -19845,14 +19832,14 @@
 "g": "Park Avenue Armory"
 },
 {
-"k": "r",
-"s": "2027-02-04",
-"e": "2027-02-05",
+"k": "t",
+"s": "2027-02-04T20:00:00",
+"e": "2027-02-04T22:00:00",
 "t": "The Met Orchestra (Sir Simon Rattle)",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Stern Auditorium / Perelman Stage",
 "u": "https://www.carnegiehall.org/Events/Met-Orchestra",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
@@ -20262,14 +20249,14 @@
 "g": "David Geffen Hall"
 },
 {
-"k": "r",
-"s": "2027-02-06",
-"e": "2027-02-07",
+"k": "t",
+"s": "2027-02-06T20:00:00",
+"e": "2027-02-06T22:00:00",
 "t": "Mitsuko Uchida, Piano",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Stern Auditorium / Perelman Stage",
 "u": "https://www.carnegiehall.org/Calendar",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
@@ -20912,14 +20899,14 @@
 "g": "Merkin Hall (Kaufman Music Center)"
 },
 {
-"k": "r",
-"s": "2027-02-11",
-"e": "2027-02-12",
+"k": "t",
+"s": "2027-02-11T19:30:00",
+"e": "2027-02-11T21:30:00",
 "t": "Danish String Quartet",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Zankel Hall",
 "u": "https://www.carnegiehall.org/Calendar",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
@@ -20949,19 +20936,6 @@
 "s": "2027-02-11",
 "e": "2027-02-14",
 "n": "7:30 PM each performance"
-},
-{
-"k": "r",
-"s": "2027-02-11",
-"e": "2027-02-12",
-"t": "Orchestra of St. Luke's (Christophe Rousset)",
-"o": "Carnegie Hall",
-"v": "Carnegie Hall – Stern Auditorium / Perelman Stage",
-"u": "https://www.carnegiehall.org/Events/Orchestra-of-St-Lukes",
-"n": "see ticket page",
-"c": "M",
-"q": "Q3",
-"g": "Carnegie Hall"
 },
 {
 "k": "t",
@@ -21086,8 +21060,8 @@
 "s": "2027-02-11T20:00:00",
 "e": "2027-02-11T22:00:00",
 "t": "Mozart's Requiem",
-"o": "Orchestra of St. Luke's",
-"v": "Carnegie Hall",
+"o": "Orchestra of St. Luke's / Carnegie Hall",
+"v": "Carnegie Hall – Stern Auditorium / Perelman Stage",
 "u": "https://www.carnegiehall.org/Cart/Event-Seating?itemNumber=52523",
 "n": "",
 "c": "M",
@@ -21683,14 +21657,14 @@
 "g": "Harlem Stage Gatehouse"
 },
 {
-"k": "r",
-"s": "2027-02-17",
-"e": "2027-02-18",
+"k": "t",
+"s": "2027-02-17T19:30:00",
+"e": "2027-02-17T21:30:00",
 "t": "Standard Time with Michael Feinstein",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Zankel Hall",
 "u": "https://www.carnegiehall.org/Events/Michael-Feinstein",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
@@ -22127,14 +22101,14 @@
 "g": "Playwrights Horizons"
 },
 {
-"k": "r",
-"s": "2027-02-20",
-"e": "2027-02-21",
+"k": "t",
+"s": "2027-02-20T20:00:00",
+"e": "2027-02-20T22:00:00",
 "t": "Munich Philharmonic",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Stern Auditorium / Perelman Stage",
 "u": "https://www.carnegiehall.org/Events/Munich-Philharmonic",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
@@ -22545,14 +22519,14 @@
 "g": "Juilliard"
 },
 {
-"k": "r",
-"s": "2027-02-23",
-"e": "2027-02-24",
+"k": "t",
+"s": "2027-02-23T19:30:00",
+"e": "2027-02-23T21:30:00",
 "t": "Ensemble Connect",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Weill Recital Hall",
 "u": "https://www.carnegiehall.org/Events/Ensemble-Connect",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
@@ -22871,12 +22845,12 @@
 },
 {
 "k": "t",
-"s": "2027-02-25T19:30:00",
-"e": "2027-02-25T21:30:00",
-"t": "Kronos Quartet",
+"s": "2027-06-23T19:30:00",
+"e": "2027-06-23T21:30:00",
+"t": "Kronos Quartet: A Hard Rain",
 "o": "Carnegie Hall",
-"v": "Carnegie Hall",
-"u": "https://www.carnegiehall.org/calendar/2027/02/25/kronos-quartet-0730pm",
+"v": "Carnegie Hall – Zankel Hall",
+"u": "https://www.carnegiehall.org/calendar/2027/06/23/kronos-quartet-0730pm",
 "n": "",
 "c": "M",
 "q": "Q3",
@@ -23559,27 +23533,27 @@
 "g": "Jazz at Lincoln Center"
 },
 {
-"k": "r",
-"s": "2027-03-02",
-"e": "2027-03-03",
+"k": "t",
+"s": "2027-03-02T19:30:00",
+"e": "2027-03-02T21:30:00",
 "t": "The Met Orchestra Chamber Ensemble",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Weill Recital Hall",
 "u": "https://www.carnegiehall.org/Events/Met-Orchestra-Chamber-Ensemble",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
 },
 {
-"k": "r",
-"s": "2027-03-02",
-"e": "2027-03-03",
+"k": "t",
+"s": "2027-03-02T20:00:00",
+"e": "2027-03-02T22:00:00",
 "t": "Víkingur Ólafsson, Piano",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Stern Auditorium / Perelman Stage",
 "u": "https://www.carnegiehall.org/Events/Vikingur-Olafsson",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
@@ -23923,14 +23897,14 @@
 "n": "Fri Mar 5 7:00 PM & 9:00 PM; Sat Mar 6 4:30 PM & 7:00 PM"
 },
 {
-"k": "r",
-"s": "2027-03-05",
-"e": "2027-03-06",
+"k": "t",
+"s": "2027-03-05T20:00:00",
+"e": "2027-03-05T22:00:00",
 "t": "The New York Pops",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Stern Auditorium / Perelman Stage",
 "u": "https://www.carnegiehall.org/Events/New-York-Pops",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
@@ -24691,14 +24665,14 @@
 "g": "Carnegie Hall"
 },
 {
-"k": "r",
-"s": "2027-03-13",
-"e": "2027-03-14",
+"k": "t",
+"s": "2027-03-13T20:00:00",
+"e": "2027-03-13T22:00:00",
 "t": "London Symphony Orchestra",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Stern Auditorium / Perelman Stage",
 "u": "https://www.carnegiehall.org/Events/London-Symphony-Orchestra",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
@@ -25238,14 +25212,14 @@
 "n": "7:30 PM each performance"
 },
 {
-"k": "r",
-"s": "2027-03-18",
-"e": "2027-03-19",
+"k": "t",
+"s": "2027-03-18T19:30:00",
+"e": "2027-03-18T21:30:00",
 "t": "Anna Geniushene, Piano",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Weill Recital Hall",
 "u": "https://www.carnegiehall.org/Calendar",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
@@ -26032,14 +26006,14 @@
 "g": "Roulette"
 },
 {
-"k": "r",
-"s": "2027-03-24",
-"e": "2027-03-25",
+"k": "t",
+"s": "2027-03-24T19:30:00",
+"e": "2027-03-24T21:30:00",
 "t": "Masabane Cecilia Rangwanasha, Soprano",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Weill Recital Hall",
 "u": "https://www.carnegiehall.org/Calendar",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
@@ -26201,27 +26175,27 @@
 "g": "Carnegie Hall"
 },
 {
-"k": "r",
-"s": "2027-03-25",
-"e": "2027-03-26",
+"k": "t",
+"s": "2027-03-25T19:30:00",
+"e": "2027-03-25T21:30:00",
 "t": "Quatuor Ébène",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Zankel Hall",
 "u": "https://www.carnegiehall.org/Events/Quatuor-Ebene",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
 },
 {
-"k": "r",
-"s": "2027-03-25",
-"e": "2027-03-26",
+"k": "t",
+"s": "2027-03-25T19:30:00",
+"e": "2027-03-25T21:30:00",
 "t": "Théotime Langlois de Swarte, Violin",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Weill Recital Hall",
 "u": "https://www.carnegiehall.org/Calendar",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
@@ -27086,14 +27060,14 @@
 "n": "Fri Apr 2 7:30 PM; Sat Apr 3 7:30 PM; Sun Apr 4 2:00 PM & 7:30 PM"
 },
 {
-"k": "r",
-"s": "2027-04-02",
-"e": "2027-04-03",
+"k": "t",
+"s": "2027-04-02T19:00:00",
+"e": "2027-04-02T21:00:00",
 "t": "Quatuor Ébène",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Zankel Hall",
 "u": "https://www.carnegiehall.org/Events/Quatuor-Ebene",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
@@ -27269,14 +27243,14 @@
 "g": "Juilliard"
 },
 {
-"k": "r",
-"s": "2027-04-03",
-"e": "2027-04-04",
+"k": "t",
+"s": "2027-04-03T19:30:00",
+"e": "2027-04-03T21:30:00",
 "t": "Quatuor Ébène",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Zankel Hall",
 "u": "https://www.carnegiehall.org/Events/Quatuor-Ebene",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
@@ -27582,14 +27556,14 @@
 "g": "Corpus Christi Church"
 },
 {
-"k": "r",
-"s": "2027-04-04",
-"e": "2027-04-05",
+"k": "t",
+"s": "2027-04-04T15:00:00",
+"e": "2027-04-04T17:00:00",
 "t": "Quatuor Ébène",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Zankel Hall",
 "u": "https://www.carnegiehall.org/Events/Quatuor-Ebene",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
@@ -28064,27 +28038,27 @@
 "n": "Thu Apr 8 6:30 PM; Fri Apr 9 7:30 PM; Sat Apr 10 2:00 PM & 7:30 PM; Sun Apr 11 2:00 PM"
 },
 {
-"k": "r",
-"s": "2027-04-08",
-"e": "2027-04-09",
+"k": "t",
+"s": "2027-04-08T20:00:00",
+"e": "2027-04-08T22:00:00",
 "t": "Igor Levit, Piano (Beethoven sonatas)",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Stern Auditorium / Perelman Stage",
 "u": "https://www.carnegiehall.org/Events/Igor-Levit",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
 },
 {
-"k": "r",
-"s": "2027-04-08",
-"e": "2027-04-09",
+"k": "t",
+"s": "2027-04-08T19:30:00",
+"e": "2027-04-08T21:30:00",
 "t": "Il Pomo d'Oro with Michael Spyres",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Zankel Hall",
 "u": "https://www.carnegiehall.org/Calendar",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
@@ -28286,14 +28260,14 @@
 "g": "The Billie Holiday Theatre"
 },
 {
-"k": "r",
-"s": "2027-04-09",
-"e": "2027-04-10",
-"t": "Bang on a Can All-Stars",
+"k": "t",
+"s": "2027-04-09T19:30:00",
+"e": "2027-04-09T21:30:00",
+"t": "David Lang: before and after nature",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Zankel Hall",
-"u": "https://www.carnegiehall.org/Calendar",
-"n": "see ticket page",
+"u": "https://www.carnegiehall.org/calendar/2027/04/09/david-lang-before-and-after-nature-0730pm",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
@@ -28312,14 +28286,14 @@
 "g": "Roulette"
 },
 {
-"k": "r",
-"s": "2027-04-09",
-"e": "2027-04-10",
+"k": "t",
+"s": "2027-04-09T20:00:00",
+"e": "2027-04-09T22:00:00",
 "t": "Igor Levit, Piano (Beethoven sonatas)",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Stern Auditorium / Perelman Stage",
 "u": "https://www.carnegiehall.org/Events/Igor-Levit",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
@@ -28508,14 +28482,14 @@
 "g": "Juilliard"
 },
 {
-"k": "r",
-"s": "2027-04-10",
-"e": "2027-04-11",
+"k": "t",
+"s": "2027-04-10T20:00:00",
+"e": "2027-04-10T22:00:00",
 "t": "Igor Levit, Piano (Beethoven sonatas)",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Stern Auditorium / Perelman Stage",
 "u": "https://www.carnegiehall.org/Events/Igor-Levit",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
@@ -28808,14 +28782,14 @@
 "g": "Juilliard"
 },
 {
-"k": "r",
-"s": "2027-04-11",
-"e": "2027-04-12",
+"k": "t",
+"s": "2027-04-11T14:00:00",
+"e": "2027-04-11T16:00:00",
 "t": "Igor Levit, Piano (Beethoven sonatas)",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Stern Auditorium / Perelman Stage",
 "u": "https://www.carnegiehall.org/Events/Igor-Levit",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
@@ -28965,14 +28939,14 @@
 "g": "Juilliard"
 },
 {
-"k": "r",
-"s": "2027-04-12",
-"e": "2027-04-13",
+"k": "t",
+"s": "2027-04-12T19:30:00",
+"e": "2027-04-12T21:30:00",
 "t": "Ensemble Connect",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Weill Recital Hall",
 "u": "https://www.carnegiehall.org/Events/Ensemble-Connect",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
@@ -30266,14 +30240,14 @@
 "g": "David H. Koch Theater"
 },
 {
-"k": "r",
-"s": "2027-04-20",
-"e": "2027-04-21",
+"k": "t",
+"s": "2027-04-20T19:30:00",
+"e": "2027-04-20T21:30:00",
 "t": "Marmen Quartet",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Weill Recital Hall",
 "u": "https://www.carnegiehall.org/Calendar",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
@@ -30715,14 +30689,14 @@
 "n": "Fri Apr 23 7:30 PM; Sat Apr 24 7:30 PM; Sun Apr 25 2:00 PM"
 },
 {
-"k": "r",
-"s": "2027-04-23",
-"e": "2027-04-24",
+"k": "t",
+"s": "2027-04-23T20:00:00",
+"e": "2027-04-23T22:00:00",
 "t": "Maxim Vengerov, Violin; Martha Argerich, Piano",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Stern Auditorium / Perelman Stage",
 "u": "https://www.carnegiehall.org/Events/Highlights/Perspectives/Maxim-Vengerov",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
@@ -31627,14 +31601,14 @@
 "g": "The Joyce Theater"
 },
 {
-"k": "r",
-"s": "2027-04-28",
-"e": "2027-04-29",
+"k": "t",
+"s": "2027-04-28T20:00:00",
+"e": "2027-04-28T22:00:00",
 "t": "Sheku Kanneh-Mason, Cello, with Benjamin Grosvenor and Hilary Hahn",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Stern Auditorium / Perelman Stage",
 "u": "https://www.carnegiehall.org/Calendar",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
@@ -32353,14 +32327,14 @@
 "g": "Juilliard"
 },
 {
-"k": "r",
-"s": "2027-05-02",
-"e": "2027-05-03",
+"k": "t",
+"s": "2027-05-02T14:00:00",
+"e": "2027-05-02T16:00:00",
 "t": "The Met Orchestra Chamber Ensemble",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Weill Recital Hall",
 "u": "https://www.carnegiehall.org/Events/Met-Orchestra-Chamber-Ensemble",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
@@ -32746,14 +32720,14 @@
 ]
 },
 {
-"k": "r",
-"s": "2027-05-05",
-"e": "2027-05-06",
+"k": "t",
+"s": "2027-05-05T20:00:00",
+"e": "2027-05-05T22:00:00",
 "t": "Evgeny Kissin, Piano",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Stern Auditorium / Perelman Stage",
 "u": "https://www.carnegiehall.org/Events/Evgeny-Kissin",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
@@ -32863,14 +32837,14 @@
 "n": "7:30 PM each performance"
 },
 {
-"k": "r",
-"s": "2027-05-06",
-"e": "2027-05-07",
+"k": "t",
+"s": "2027-05-06T20:00:00",
+"e": "2027-05-06T22:00:00",
 "t": "esperanza spalding",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Stern Auditorium / Perelman Stage",
 "u": "https://www.carnegiehall.org/Events/Highlights/Perspectives/esperanza-spalding",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
@@ -33411,14 +33385,14 @@
 "g": "BAM"
 },
 {
-"k": "r",
-"s": "2027-05-11",
-"e": "2027-05-12",
+"k": "t",
+"s": "2027-05-11T20:00:00",
+"e": "2027-05-11T22:00:00",
 "t": "Yunchan Lim, Piano",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Stern Auditorium / Perelman Stage",
 "u": "https://www.carnegiehall.org/Events/Yunchan-Lim",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
@@ -34835,14 +34809,14 @@
 "n": ""
 },
 {
-"k": "r",
-"s": "2027-06-03",
-"e": "2027-06-04",
+"k": "t",
+"s": "2027-06-03T19:30:00",
+"e": "2027-06-03T21:30:00",
 "t": "The Met Orchestra Chamber Ensemble",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Weill Recital Hall",
 "u": "https://www.carnegiehall.org/Events/Met-Orchestra-Chamber-Ensemble",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
@@ -34926,14 +34900,14 @@
 "g": "Carnegie Hall"
 },
 {
-"k": "r",
-"s": "2027-06-05",
-"e": "2027-06-06",
+"k": "t",
+"s": "2027-06-05T15:00:00",
+"e": "2027-06-05T17:00:00",
 "t": "Lullaby Project Celebration Concert",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Zankel Hall",
 "u": "https://www.carnegiehall.org/Calendar",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
