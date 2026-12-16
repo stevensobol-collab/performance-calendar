@@ -508,12 +508,12 @@
 {
 "k": "r",
 "s": "2026-10-01",
-"e": "2027-01-01",
+"e": "2027-04-12",
 "t": "TOC TOC (previews Oct 1, opens Oct 2; in repertory)",
 "o": "Spanish Theatre Repertory Co., Ltd.",
 "v": "Repertorio Español, 138 E. 27th St.",
 "u": "https://repertorio.nyc",
-"n": "see ticket page",
+"n": "in repertory through Apr 11; see ticket page",
 "c": "T",
 "q": "Q4",
 "g": "Repertorio Español",
@@ -10364,6 +10364,51 @@
 {
 "k": "r",
 "s": "2026-11-24",
+"e": "2027-01-18",
+"t": "HOLE! by American Sing-Song (Jake Brasch & Nadja Leonhard-Hooper)",
+"o": "Playwrights Horizons, Inc.",
+"v": "Playwrights Horizons (Peter Jay Sharp Theater)",
+"u": "https://www.playwrightshorizons.org/shows/production-history/2020s/2627/hole",
+"n": "extended through Jan 17; see ticket page",
+"c": "T",
+"q": "Q1",
+"g": "Playwrights Horizons",
+"a": [
+{
+"k": "Review",
+"o": "New York Theater",
+"h": "Hole Review",
+"u": "https://newyorktheater.me/2026/12/08/hole-review/"
+},
+{
+"k": "Review",
+"o": "Washington Square News",
+"h": "Review: ‘Hole!’ might just be our only hope",
+"u": "https://nyunews.com/2026/12/08/review-hole-might-just-be-our-only-hope/"
+},
+{
+"k": "Review (earlier run)",
+"o": "Time Out (Edinburgh)",
+"h": "Hole, Underbelly Bristo Square review: Kind of like ‘The Road’ with a lot more buttplugs, this preposterous dystopian queer musical two-hander is a joy",
+"u": "https://www.timeout.com/edinburgh/theatre/hole-review"
+},
+{
+"k": "Feature",
+"o": "The Hat",
+"h": "The New Musical Is Thriving. Just Look Off-Broadway",
+"u": "https://www.readthehat.com/articles/off-broadway-musicals-fall-theater"
+},
+{
+"k": "News",
+"o": "Playbill",
+"h": "American Sing-Song's Hole! Will Bow Off-Broadway at Playwrights Horizons",
+"u": "https://playbill.com/article/american-sing-songs-hole-will-bow-off-broadway-at-playwrights-horizons"
+}
+]
+},
+{
+"k": "r",
+"s": "2026-11-24",
 "e": "2027-01-11",
 "t": "Wild Rose",
 "o": "New York Theatre Workshop, Inc.",
@@ -10650,51 +10695,6 @@
 "s": "2026-11-27T19:30:00",
 "e": "2026-11-27T21:30:00",
 "n": ""
-},
-{
-"k": "r",
-"s": "2026-11-28",
-"e": "2027-01-11",
-"t": "HOLE! by American Sing-Song (Jake Brasch & Nadja Leonhard-Hooper)",
-"o": "Playwrights Horizons, Inc.",
-"v": "Playwrights Horizons (Peter Jay Sharp Theater)",
-"u": "https://www.playwrightshorizons.org/shows/production-history/2020s/2627/hole",
-"n": "see ticket page",
-"c": "T",
-"q": "Q1",
-"g": "Playwrights Horizons",
-"a": [
-{
-"k": "Review",
-"o": "New York Theater",
-"h": "Hole Review",
-"u": "https://newyorktheater.me/2026/12/08/hole-review/"
-},
-{
-"k": "Review",
-"o": "Washington Square News",
-"h": "Review: ‘Hole!’ might just be our only hope",
-"u": "https://nyunews.com/2026/12/08/review-hole-might-just-be-our-only-hope/"
-},
-{
-"k": "Review (earlier run)",
-"o": "Time Out (Edinburgh)",
-"h": "Hole, Underbelly Bristo Square review: Kind of like ‘The Road’ with a lot more buttplugs, this preposterous dystopian queer musical two-hander is a joy",
-"u": "https://www.timeout.com/edinburgh/theatre/hole-review"
-},
-{
-"k": "Feature",
-"o": "The Hat",
-"h": "The New Musical Is Thriving. Just Look Off-Broadway",
-"u": "https://www.readthehat.com/articles/off-broadway-musicals-fall-theater"
-},
-{
-"k": "News",
-"o": "Playbill",
-"h": "American Sing-Song's Hole! Will Bow Off-Broadway at Playwrights Horizons",
-"u": "https://playbill.com/article/american-sing-songs-hole-will-bow-off-broadway-at-playwrights-horizons"
-}
-]
 },
 {
 "k": "t",
@@ -14427,19 +14427,6 @@
 {
 "k": "r",
 "s": "2026-12-18",
-"e": "2026-12-19",
-"t": "AACM: Celebrating 61 Years of Creative Music",
-"o": "Roulette Intermedium",
-"v": "Roulette, Brooklyn",
-"u": "https://www.theatermania.com/shows/brooklyn/2026-12-18-aacm-celebrating-61-years-of-creative-music_1853018/",
-"n": "time not shown on TheaterMania listing; see ticket page",
-"c": "M",
-"q": "Q2",
-"g": "Roulette"
-},
-{
-"k": "r",
-"s": "2026-12-18",
 "e": "2026-12-21",
 "t": "Saulo García: Parejas Disparejas",
 "o": "Spanish Theatre Repertory Co., Ltd.",
@@ -14539,6 +14526,19 @@
 "k": "t",
 "s": "2026-12-18T20:00:00",
 "e": "2026-12-18T22:00:00",
+"t": "AACM: Celebrating 61 Years of Creative Music",
+"o": "Roulette Intermedium",
+"v": "Roulette, Brooklyn",
+"u": "https://www.theatermania.com/shows/brooklyn/2026-12-18-aacm-celebrating-61-years-of-creative-music_1853018/",
+"n": "",
+"c": "M",
+"q": "Q2",
+"g": "Roulette"
+},
+{
+"k": "t",
+"s": "2026-12-18T20:00:00",
+"e": "2026-12-18T22:00:00",
 "t": "New York Pops holiday concert with Derek Klena & Lindsay Mendez",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Stern Auditorium",
@@ -14547,19 +14547,6 @@
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
-},
-{
-"o": "Pioneer Works",
-"v": "Pioneer Works Main Hall, Red Hook, Brooklyn",
-"u": "https://pioneerworks.org/programs/son-lux",
-"c": "M",
-"q": "Other",
-"t": "Son Lux with Samora Pinderhughes, Holland Andrews, mmeadows, Vines",
-"k": "t",
-"s": "2026-12-18T20:00:00",
-"e": "2026-12-18T22:00:00",
-"n": "",
-"g": "Pioneer Works Main Hall"
 },
 {
 "k": "t",
@@ -14731,19 +14718,6 @@
 "u": "https://operawire.com/lisette-oropesa-leads-metropolitan-operas-maria-stuarda/"
 }
 ]
-},
-{
-"o": "Pioneer Works",
-"v": "Pioneer Works Main Hall, Red Hook, Brooklyn",
-"u": "https://pioneerworks.org/programs/son-lux",
-"c": "M",
-"q": "Other",
-"t": "Son Lux with Samora Pinderhughes, Holland Andrews, mmeadows, Vines",
-"k": "t",
-"s": "2026-12-19T20:00:00",
-"e": "2026-12-19T22:00:00",
-"n": "",
-"g": "Pioneer Works Main Hall"
 },
 {
 "k": "t",
@@ -15512,12 +15486,12 @@
 {
 "k": "r",
 "s": "2027-01-08",
-"e": "2027-01-09",
-"t": "Full Gallop (Patti LuPone; 12-week limited run begins; opens Jan 17; closing date not announced)",
+"e": "2027-03-08",
+"t": "Full Gallop (Patti LuPone)",
 "o": "Manhattan Theatre Club",
 "v": "New York City Center – Stage II",
 "u": "https://www.manhattantheatreclub.com/shows/2026-27-season/full-gallop/",
-"n": "see ticket page",
+"n": "opens Jan 17; performances through Mar 7",
 "c": "T",
 "q": "Q3",
 "g": "New York City Center"
@@ -15760,6 +15734,19 @@
 },
 {
 "k": "t",
+"s": "2027-01-10T12:00:00",
+"e": "2027-01-10T14:00:00",
+"t": "Robert Mann String Quartet Institute Final Concert",
+"o": "Manhattan School of Music",
+"v": "Greenfield Hall",
+"u": "https://www.msmnyc.edu/performances/robert-mann-string-quartet-institute-final-concert-01-10-2027/",
+"n": "",
+"c": "M",
+"q": "Q1",
+"g": "Manhattan School of Music"
+},
+{
+"k": "t",
 "s": "2027-01-10T13:00:00",
 "e": "2027-01-10T15:00:00",
 "t": "A Memorial for Mignon Dunn (1928–2026)",
@@ -15823,19 +15810,6 @@
 "u": "https://www.timeout.com/newyork/news/this-massive-lincoln-center-dance-festival-returns-next-month-and-you-can-snag-tickets-for-just-5-121526"
 }
 ]
-},
-{
-"k": "t",
-"s": "2027-01-10T14:00:00",
-"e": "2027-01-10T16:00:00",
-"t": "Robert Mann String Quartet Institute Final Concert",
-"o": "Manhattan School of Music",
-"v": "Greenfield Hall",
-"u": "https://www.msmnyc.edu/performances/robert-mann-string-quartet-institute-final-concert-01-10-2027/",
-"n": "",
-"c": "M",
-"q": "Q1",
-"g": "Manhattan School of Music"
 },
 {
 "k": "t",
@@ -16160,11 +16134,11 @@
 "k": "r",
 "s": "2027-01-13",
 "e": "2027-02-01",
-"t": "Honor, An Artist Lecture by Suzanne Bocanegra Starring Lili Taylor (with Under the Radar 2027)",
+"t": "Honor, An Artist Lecture by Suzanne Bocanegra, with Lili Taylor / Maggie Siff (with Under the Radar 2027)",
 "o": "Theatre for a New Audience",
 "v": "Polonsky Shakespeare Center",
 "u": "https://www.tdf.org/shows/23380/honor-an-artist-lecture/",
-"n": "see ticket page",
+"n": "Maggie Siff weekdays (Jan 13–15, 19–22, 26–29); Lili Taylor weekends (Jan 16–17, 23–24, 30–31); evenings 7:30 PM, weekend matinees 2:00 PM",
 "c": "T",
 "q": "Q1",
 "g": "Polonsky Shakespeare Center"
@@ -16414,19 +16388,6 @@
 {
 "k": "r",
 "s": "2027-01-14",
-"e": "2027-02-16",
-"t": "LSD (...Just the High Points...) Renovation",
-"o": "Wooster Group / St. Ann's Warehouse",
-"v": "St. Ann's Warehouse",
-"u": "https://thewoostergroup.org/work/lsd-just-the-high-points-2026",
-"n": "see ticket page (tickets on sale Nov 16); show page says Jan 15–Feb 14, calendar says Jan 14–Feb 15",
-"c": "T",
-"q": "Q2",
-"g": "St. Ann's Warehouse"
-},
-{
-"k": "r",
-"s": "2027-01-14",
 "e": "2027-01-24",
 "t": "Malcolm-x Betts: fly baby fly",
 "o": "Danspace Project",
@@ -16621,6 +16582,19 @@
 "s": "2027-01-15",
 "e": "2027-01-18",
 "n": "Fri Jan 15 7:00 PM; Sat Jan 16 7:00 PM; Sun Jan 17 3:00 PM"
+},
+{
+"k": "r",
+"s": "2027-01-15",
+"e": "2027-02-15",
+"t": "LSD (...Just the High Points...) Renovation",
+"o": "Wooster Group / St. Ann's Warehouse",
+"v": "St. Ann's Warehouse",
+"u": "https://thewoostergroup.org/work/lsd-just-the-high-points-2026",
+"n": "Jan 15 – Feb 14; see ticket page",
+"c": "T",
+"q": "Q2",
+"g": "St. Ann's Warehouse"
 },
 {
 "k": "r",
@@ -16859,19 +16833,6 @@
 "g": "Roulette"
 },
 {
-"k": "r",
-"s": "2027-01-16",
-"e": "2027-01-17",
-"t": "Young People's Concert: The Adventures of The Firebird",
-"o": "New York Philharmonic",
-"v": "Wu Tsai Theater, David Geffen Hall",
-"u": "https://www.nyphil.org/concerts-tickets/2627/ypc-jan/",
-"n": "see ticket page",
-"c": "M",
-"q": "Q2",
-"g": "David Geffen Hall"
-},
-{
 "k": "t",
 "s": "2027-01-16T12:00:00",
 "e": "2027-01-16T14:00:00",
@@ -16951,6 +16912,19 @@
 },
 {
 "k": "t",
+"s": "2027-01-16T14:00:00",
+"e": "2027-01-16T16:00:00",
+"t": "Young People's Concert: The Adventures of The Firebird",
+"o": "New York Philharmonic",
+"v": "Wu Tsai Theater, David Geffen Hall",
+"u": "https://www.nyphil.org/concerts-tickets/2627/ypc-jan/",
+"n": "",
+"c": "M",
+"q": "Q2",
+"g": "David Geffen Hall"
+},
+{
+"k": "t",
 "s": "2027-01-16T15:00:00",
 "e": "2027-01-16T17:00:00",
 "t": "Musical Explorers Family Concert",
@@ -17018,19 +16992,6 @@
 "k": "t",
 "s": "2027-01-16T18:00:00",
 "e": "2027-01-16T20:00:00",
-"t": "Arturo O'Farrill and the Afro Latin Jazz Orchestra – Unity Jazz Festival (world premiere honoring Wynton Marsalis)",
-"o": "Afro Latin Jazz Alliance - Belongo / Jazz at Lincoln Center",
-"v": "Jazz at Lincoln Center – The Appel Room",
-"u": "https://ticketing.jazz.org/20690/20691",
-"n": "",
-"c": "M",
-"q": "Q2",
-"g": "Jazz at Lincoln Center"
-},
-{
-"k": "t",
-"s": "2027-01-16T18:00:00",
-"e": "2027-01-16T20:00:00",
 "t": "Pre-College Chamber Music",
 "o": "Juilliard School",
 "v": "Morse Hall",
@@ -17039,19 +17000,6 @@
 "c": "M",
 "q": "Q3",
 "g": "Juilliard"
-},
-{
-"k": "t",
-"s": "2027-01-16T18:00:00",
-"e": "2027-01-16T20:00:00",
-"t": "Unity Jazz Festival",
-"o": "Jazz at Lincoln Center",
-"v": "Frederick P. Rose Hall",
-"u": "https://jazz.org/concert/unity-jazz-festival/",
-"n": "",
-"c": "M",
-"q": "Q3",
-"g": "Jazz at Lincoln Center"
 },
 {
 "k": "t",
@@ -17065,6 +17013,19 @@
 "c": "M",
 "q": "Q2",
 "g": "The Jazz Gallery"
+},
+{
+"k": "t",
+"s": "2027-01-16T19:00:00",
+"e": "2027-01-16T21:00:00",
+"t": "Arturo O'Farrill and the Afro Latin Jazz Orchestra – Unity Jazz Festival (world premiere honoring Wynton Marsalis)",
+"o": "Afro Latin Jazz Alliance - Belongo / Jazz at Lincoln Center",
+"v": "Jazz at Lincoln Center – The Appel Room",
+"u": "https://ticketing.jazz.org/20690/20691",
+"n": "",
+"c": "M",
+"q": "Q2",
+"g": "Jazz at Lincoln Center"
 },
 {
 "k": "t",
@@ -17241,19 +17202,6 @@
 "k": "t",
 "s": "2027-01-17T19:00:00",
 "e": "2027-01-17T21:00:00",
-"t": "PROTOTYPE 2027: Tanyaradzwa Tawengwa – MUTUPO/BLOODLINE (at globalFEST)",
-"o": "Beth Morrison Projects",
-"v": "David Geffen Hall, Lincoln Center",
-"u": "https://lincolncenter.org/series/lincoln-center-presents/globalfest-320",
-"n": "Co-presented by GlobalFest and PROTOTYPE; one-hour set within globalFEST (choose-what-you-pay)",
-"c": "M",
-"q": "Q2",
-"g": "David Geffen Hall"
-},
-{
-"k": "t",
-"s": "2027-01-17T19:00:00",
-"e": "2027-01-17T21:00:00",
 "t": "globalFEST",
 "o": "Lincoln Center for the Performing Arts",
 "v": "David Geffen Hall",
@@ -17314,6 +17262,19 @@
 "c": "D",
 "q": "Q1",
 "g": "New York Live Arts – Live Arts Studio"
+},
+{
+"k": "t",
+"s": "2027-01-17T21:00:00",
+"e": "2027-01-17T23:00:00",
+"t": "PROTOTYPE 2027: Tanyaradzwa Tawengwa – MUTUPO/BLOODLINE (at globalFEST)",
+"o": "Beth Morrison Projects",
+"v": "David Geffen Hall, Lincoln Center",
+"u": "https://lincolncenter.org/series/lincoln-center-presents/globalfest-320",
+"n": "Co-presented by GlobalFest and PROTOTYPE; one-hour set within globalFEST (choose-what-you-pay)",
+"c": "M",
+"q": "Q2",
+"g": "David Geffen Hall"
 },
 {
 "k": "t",
@@ -18658,19 +18619,6 @@
 "g": "The Joyce Theater"
 },
 {
-"k": "r",
-"s": "2027-01-27",
-"e": "2027-01-28",
-"t": "Randy Coleman Memorial Concert",
-"o": "Roulette Intermedium",
-"v": "Roulette, Brooklyn",
-"u": "https://www.theatermania.com/shows/brooklyn/2027-01-27-randy-coleman-memorial-concert_1856395/",
-"n": "time not shown on TheaterMania listing; see ticket page",
-"c": "M",
-"q": "Q2",
-"g": "Roulette"
-},
-{
 "k": "t",
 "s": "2027-01-27T13:00:00",
 "e": "2027-01-27T15:00:00",
@@ -18762,6 +18710,19 @@
 "g": "Metropolitan Opera House"
 },
 {
+"k": "t",
+"s": "2027-01-27T20:00:00",
+"e": "2027-01-27T22:00:00",
+"t": "Randy Coleman Memorial Concert",
+"o": "Roulette Intermedium",
+"v": "Roulette, Brooklyn",
+"u": "https://www.theatermania.com/shows/brooklyn/2027-01-27-randy-coleman-memorial-concert_1856395/",
+"n": "",
+"c": "M",
+"q": "Q2",
+"g": "Roulette"
+},
+{
 "o": "National Black Theatre",
 "v": "National Black Theatre",
 "u": "https://nationalblacktheatre.org/production/egg-or-anything-dipped-in-egg-gone-soften/",
@@ -18773,19 +18734,6 @@
 "s": "2027-01-28",
 "e": "2027-02-01",
 "n": "see ticket page"
-},
-{
-"k": "r",
-"s": "2027-01-28",
-"e": "2027-01-29",
-"t": "Improv Nights (Night 1)",
-"o": "Roulette Intermedium",
-"v": "Roulette, Brooklyn",
-"u": "https://www.theatermania.com/shows/brooklyn/2027-01-28-improv-nights-night-1_1855537/",
-"n": "time not shown on TheaterMania listing; see ticket page",
-"c": "M",
-"q": "Q2",
-"g": "Roulette"
 },
 {
 "k": "r",
@@ -18947,6 +18895,19 @@
 "k": "t",
 "s": "2027-01-28T20:00:00",
 "e": "2027-01-28T22:00:00",
+"t": "Improv Nights 2027: A Tribute to Derek Bailey (Night 1)",
+"o": "Roulette Intermedium",
+"v": "Roulette, Brooklyn",
+"u": "https://www.theatermania.com/shows/brooklyn/2027-01-28-improv-nights-night-1_1855537/",
+"n": "",
+"c": "M",
+"q": "Q2",
+"g": "Roulette"
+},
+{
+"k": "t",
+"s": "2027-01-28T20:00:00",
+"e": "2027-01-28T22:00:00",
 "t": "Peace Through Music: Tribute to Ustad Sabri Khan by Kamal Sabri",
 "o": "World Music Institute / Elaine Kaufman Music Center",
 "v": "Merkin Hall at Kaufman Music Center",
@@ -18981,19 +18942,6 @@
 "s": "2027-01-29",
 "e": "2027-01-31",
 "n": "Fri Jan 29 7:00 PM & 9:00 PM; Sat Jan 30 4:30 PM & 7:00 PM"
-},
-{
-"k": "r",
-"s": "2027-01-29",
-"e": "2027-01-30",
-"t": "Improv Nights (Night 2)",
-"o": "Roulette Intermedium",
-"v": "Roulette, Brooklyn",
-"u": "https://www.theatermania.com/shows/brooklyn/2027-01-29-improv-nights-night-2_1855539/",
-"n": "time not shown on TheaterMania listing; see ticket page",
-"c": "M",
-"q": "Q2",
-"g": "Roulette"
 },
 {
 "o": "Lincoln Center for the Performing Arts",
@@ -19209,6 +19157,19 @@
 "k": "t",
 "s": "2027-01-29T20:00:00",
 "e": "2027-01-29T22:00:00",
+"t": "Improv Nights 2027: A Tribute to Derek Bailey (Night 2)",
+"o": "Roulette Intermedium",
+"v": "Roulette, Brooklyn",
+"u": "https://www.theatermania.com/shows/brooklyn/2027-01-29-improv-nights-night-2_1855539/",
+"n": "",
+"c": "M",
+"q": "Q2",
+"g": "Roulette"
+},
+{
+"k": "t",
+"s": "2027-01-29T20:00:00",
+"e": "2027-01-29T22:00:00",
 "t": "Nabeel Hayek, Piano",
 "o": "Juilliard School",
 "v": "Paul Hall",
@@ -19230,19 +19191,6 @@
 "c": "M",
 "q": "Other",
 "g": "Christ Chapel at Riverside Church"
-},
-{
-"k": "r",
-"s": "2027-01-30",
-"e": "2027-01-31",
-"t": "Improv Nights (Night 3)",
-"o": "Roulette Intermedium",
-"v": "Roulette, Brooklyn",
-"u": "https://www.theatermania.com/shows/brooklyn/2027-01-30-improv-nights-night-3_1855541/",
-"n": "time not shown on TheaterMania listing; see ticket page",
-"c": "M",
-"q": "Q2",
-"g": "Roulette"
 },
 {
 "k": "r",
@@ -19444,6 +19392,19 @@
 "k": "t",
 "s": "2027-01-30T20:00:00",
 "e": "2027-01-30T22:00:00",
+"t": "Improv Nights 2027: A Tribute to Derek Bailey (Night 3)",
+"o": "Roulette Intermedium",
+"v": "Roulette, Brooklyn",
+"u": "https://www.theatermania.com/shows/brooklyn/2027-01-30-improv-nights-night-3_1855541/",
+"n": "",
+"c": "M",
+"q": "Q2",
+"g": "Roulette"
+},
+{
+"k": "t",
+"s": "2027-01-30T20:00:00",
+"e": "2027-01-30T22:00:00",
 "t": "La Fanciulla del West",
 "o": "Metropolitan Opera",
 "v": "Metropolitan Opera House",
@@ -19465,19 +19426,6 @@
 "c": "M",
 "q": "Q3",
 "g": "Juilliard"
-},
-{
-"k": "r",
-"s": "2027-01-31",
-"e": "2027-02-01",
-"t": "Mahler, Brahms, and Schumann",
-"o": "Chamber Music Society of Lincoln Center, Inc.",
-"v": "Alice Tully Hall",
-"u": "https://www.chambermusicsociety.org/our-concerts/at-lincoln-center/events/26-27/mahler-brahms-and-schumann",
-"n": "see ticket page",
-"c": "M",
-"q": "Q2",
-"g": "Alice Tully Hall"
 },
 {
 "k": "t",
@@ -19557,6 +19505,19 @@
 "q": "Other",
 "mo": 1,
 "g": "Outside NYC"
+},
+{
+"k": "t",
+"s": "2027-01-31T17:00:00",
+"e": "2027-01-31T19:00:00",
+"t": "Mahler, Brahms, and Schumann",
+"o": "Chamber Music Society of Lincoln Center, Inc.",
+"v": "Alice Tully Hall",
+"u": "https://www.chambermusicsociety.org/our-concerts/at-lincoln-center/events/26-27/mahler-brahms-and-schumann",
+"n": "",
+"c": "M",
+"q": "Q2",
+"g": "Alice Tully Hall"
 },
 {
 "k": "t",
@@ -19665,12 +19626,12 @@
 {
 "k": "r",
 "s": "2027-02-02",
-"e": "2027-02-03",
-"t": "Faydra (Sarah Ruhl; Julianne Moore; run begins; opens Feb 25; closing date not announced)",
+"e": "2027-03-29",
+"t": "Faydra (Sarah Ruhl; Julianne Moore)",
 "o": "Manhattan Theatre Club",
 "v": "New York City Center – Stage I",
 "u": "https://www.manhattantheatreclub.com/shows/2026-27-season/faydra/",
-"n": "see ticket page",
+"n": "opens Feb 25; performances through Mar 28",
 "c": "T",
 "q": "Q3",
 "g": "New York City Center"
@@ -19689,19 +19650,6 @@
 "g": "Theatre Row"
 },
 {
-"k": "r",
-"s": "2027-02-02",
-"e": "2027-02-03",
-"t": "Mahler, Brahms, and Schumann",
-"o": "Chamber Music Society of Lincoln Center, Inc.",
-"v": "Alice Tully Hall",
-"u": "https://www.chambermusicsociety.org/our-concerts/at-lincoln-center/events/26-27/mahler-brahms-and-schumann",
-"n": "see ticket page",
-"c": "M",
-"q": "Q2",
-"g": "Alice Tully Hall"
-},
-{
 "k": "t",
 "s": "2027-02-02T19:00:00",
 "e": "2027-02-02T21:00:00",
@@ -19713,6 +19661,19 @@
 "c": "M",
 "q": "Q1",
 "g": "The Met Fifth Avenue"
+},
+{
+"k": "t",
+"s": "2027-02-02T19:30:00",
+"e": "2027-02-02T21:30:00",
+"t": "Mahler, Brahms, and Schumann",
+"o": "Chamber Music Society of Lincoln Center, Inc.",
+"v": "Alice Tully Hall",
+"u": "https://www.chambermusicsociety.org/our-concerts/at-lincoln-center/events/26-27/mahler-brahms-and-schumann",
+"n": "",
+"c": "M",
+"q": "Q2",
+"g": "Alice Tully Hall"
 },
 {
 "k": "t",
@@ -19756,19 +19717,6 @@
 {
 "k": "r",
 "s": "2027-02-03",
-"e": "2027-02-04",
-"t": "Inside Chamber Music: Grieg",
-"o": "Chamber Music Society of Lincoln Center, Inc.",
-"v": "Daniel and Joanna S. Rose Studio at CMS",
-"u": "https://www.chambermusicsociety.org/about-us/media-room/press-releases/cms-announces-2026-2027-season",
-"n": "time not yet posted (fall sessions were 6:30 PM)",
-"c": "M",
-"q": "Q2",
-"g": "Chamber Music Society – Rose Studio"
-},
-{
-"k": "r",
-"s": "2027-02-03",
 "e": "2027-03-29",
 "t": "The Gap Year",
 "o": "Irish Repertory Theatre",
@@ -19782,15 +19730,28 @@
 {
 "k": "r",
 "s": "2027-02-03",
-"e": "2027-02-04",
-"t": "Work of Devotion (Miranda Rose Hall; previews begin; opens Feb 22; closing date not announced)",
+"e": "2027-03-15",
+"t": "Work of Devotion (Miranda Rose Hall)",
 "o": "Second Stage Theatre",
 "v": "The Pershing Square Signature Center – Irene Diamond Stage",
 "u": "https://2st.com/shows/work-of-devotion",
-"n": "see ticket page",
+"n": "previews from Feb 3; opens Feb 22; through Mar 14",
 "c": "T",
 "q": "Q4",
 "g": "Pershing Square Signature Center"
+},
+{
+"k": "t",
+"s": "2027-02-03T18:30:00",
+"e": "2027-02-03T20:30:00",
+"t": "Inside Chamber Music: Grieg",
+"o": "Chamber Music Society of Lincoln Center, Inc.",
+"v": "Daniel and Joanna S. Rose Studio at CMS",
+"u": "https://www.chambermusicsociety.org/our-concerts/at-lincoln-center/2026-2027-season",
+"n": "",
+"c": "M",
+"q": "Q2",
+"g": "Chamber Music Society – Rose Studio"
 },
 {
 "k": "t",
@@ -20079,19 +20040,6 @@
 "g": "Chamber Music Society – Rose Studio"
 },
 {
-"k": "r",
-"s": "2027-02-05",
-"e": "2027-02-07",
-"t": "Annea Lockwood and Nate Wooley: Sound Map of the Columbia River (3 concerts)",
-"o": "Roulette Intermedium",
-"v": "Roulette, Brooklyn",
-"u": "https://www.theatermania.com/shows/brooklyn/2027-02-05-annea-lockwood-and-nate-wooley-sound-map-of-the-columbia-river-concert-1_1855550/",
-"n": "Concert 1 Fri Feb 5; Concerts 2 & 3 Sat Feb 6; times not shown, see ticket page",
-"c": "M",
-"q": "Q2",
-"g": "Roulette"
-},
-{
 "o": "Manhattan School of Music",
 "v": "Miller Recital Hall",
 "u": "https://tickets.msmnyc.edu/msmnyc/website/EventDetails.aspx?EventId=55601",
@@ -20252,6 +20200,19 @@
 "k": "t",
 "s": "2027-02-05T20:00:00",
 "e": "2027-02-05T22:00:00",
+"t": "Annea Lockwood and Nate Wooley: Sound Map of the Columbia River (Night 1)",
+"o": "Roulette Intermedium",
+"v": "Roulette, Brooklyn",
+"u": "https://www.theatermania.com/shows/brooklyn/2027-02-05-annea-lockwood-and-nate-wooley-sound-map-of-the-columbia-river-concert-1_1855550/",
+"n": "",
+"c": "M",
+"q": "Q2",
+"g": "Roulette"
+},
+{
+"k": "t",
+"s": "2027-02-05T20:00:00",
+"e": "2027-02-05T22:00:00",
 "t": "The New York Pops",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Stern Auditorium / Perelman Stage",
@@ -20273,19 +20234,6 @@
 "c": "D",
 "q": "Q2",
 "g": "David H. Koch Theater"
-},
-{
-"k": "r",
-"s": "2027-02-06",
-"e": "2027-02-07",
-"t": "Kravis Nightcap: John Adams",
-"o": "New York Philharmonic",
-"v": "David Geffen Hall",
-"u": "https://www.nyphil.org/concerts-tickets/2627/nightcap-john-adams/",
-"n": "see ticket page",
-"c": "M",
-"q": "Q2",
-"g": "David Geffen Hall"
 },
 {
 "k": "r",
@@ -20314,19 +20262,6 @@
 "g": "New Victory Theater"
 },
 {
-"k": "r",
-"s": "2027-02-06",
-"e": "2027-02-07",
-"t": "Very Young People's Concerts: Games and Toys",
-"o": "New York Philharmonic",
-"v": "Venue: see ticket page",
-"u": "https://www.nyphil.org/concerts-tickets/2627/vypc-feb",
-"n": "see ticket page",
-"c": "M",
-"q": "Q2",
-"g": "Venue: see ticket page"
-},
-{
 "k": "t",
 "s": "2027-02-06T10:00:00",
 "e": "2027-02-06T12:00:00",
@@ -20351,6 +20286,19 @@
 "c": "M",
 "q": "Q2",
 "g": "Irish Arts Center"
+},
+{
+"k": "t",
+"s": "2027-02-06T12:00:00",
+"e": "2027-02-06T14:00:00",
+"t": "Very Young People's Concerts: Games and Toys",
+"o": "New York Philharmonic",
+"v": "Merkin Hall, Kaufman Music Center",
+"u": "https://www.nyphil.org/concerts-tickets/2627/vypc-feb",
+"n": "",
+"c": "M",
+"q": "Q2",
+"g": "Merkin Hall (Kaufman Music Center)"
 },
 {
 "k": "t",
@@ -20390,6 +20338,19 @@
 "c": "M",
 "q": "Q3",
 "g": "Juilliard"
+},
+{
+"k": "t",
+"s": "2027-02-06T15:00:00",
+"e": "2027-02-06T17:00:00",
+"t": "Very Young People's Concerts: Games and Toys",
+"o": "New York Philharmonic",
+"v": "Merkin Hall, Kaufman Music Center",
+"u": "https://www.nyphil.org/concerts-tickets/2627/vypc-feb",
+"n": "",
+"c": "M",
+"q": "Q2",
+"g": "Merkin Hall (Kaufman Music Center)"
 },
 {
 "k": "t",
@@ -20512,6 +20473,19 @@
 "k": "t",
 "s": "2027-02-06T20:00:00",
 "e": "2027-02-06T22:00:00",
+"t": "Annea Lockwood and Nate Wooley: Sound Map of the Columbia River (Night 2)",
+"o": "Roulette Intermedium",
+"v": "Roulette, Brooklyn",
+"u": "https://www.theatermania.com/shows/brooklyn/2027-02-05-annea-lockwood-and-nate-wooley-sound-map-of-the-columbia-river-concert-1_1855550/",
+"n": "",
+"c": "M",
+"q": "Q2",
+"g": "Roulette"
+},
+{
+"k": "t",
+"s": "2027-02-06T20:00:00",
+"e": "2027-02-06T22:00:00",
 "t": "Mitsuko Uchida, Piano",
 "o": "Carnegie Hall",
 "v": "Carnegie Hall – Stern Auditorium / Perelman Stage",
@@ -20546,6 +20520,19 @@
 "c": "M",
 "q": "Q3",
 "g": "Juilliard"
+},
+{
+"k": "t",
+"s": "2027-02-06T22:00:00",
+"e": "2027-02-07T00:00:00",
+"t": "Kravis Nightcap: John Adams",
+"o": "New York Philharmonic",
+"v": "Wu Tsai Theater, David Geffen Hall",
+"u": "https://www.nyphil.org/concerts-tickets/2627/nightcap-john-adams/",
+"n": "",
+"c": "M",
+"q": "Q2",
+"g": "David Geffen Hall"
 },
 {
 "k": "r",
@@ -20665,6 +20652,19 @@
 "g": "Roulette"
 },
 {
+"k": "r",
+"s": "2027-02-08",
+"e": "2027-03-08",
+"t": "Beyond Words by Laura Maria Censabella",
+"o": "Ensemble Studio Theatre",
+"v": "Ensemble Studio Theatre, 545 W 52nd St",
+"u": "https://www.ensemblestudiotheatre.org/show-details/beyond-words-by-laura-maria-censabella",
+"n": "previews from Feb 8; opens Feb 18; closes Mar 7",
+"c": "T",
+"q": "Q3",
+"g": "Ensemble Studio Theatre"
+},
+{
 "k": "t",
 "s": "2027-02-08T17:00:00",
 "e": "2027-02-08T19:00:00",
@@ -20676,19 +20676,6 @@
 "c": "M",
 "q": "Q3",
 "g": "Juilliard"
-},
-{
-"k": "t",
-"s": "2027-02-08T19:00:00",
-"e": "2027-02-08T21:00:00",
-"t": "Beyond Words by Laura Maria Censabella",
-"o": "Ensemble Studio Theatre",
-"v": "Ensemble Studio Theatre, 545 W 52nd St",
-"u": "https://www.ensemblestudiotheatre.org/show-details/beyond-words-by-laura-maria-censabella",
-"n": "",
-"c": "T",
-"q": "Q3",
-"g": "Ensemble Studio Theatre"
 },
 {
 "k": "t",
@@ -20834,19 +20821,6 @@
 "g": "Juilliard"
 },
 {
-"k": "r",
-"s": "2027-02-10",
-"e": "2027-02-11",
-"t": "Inside Chamber Music: Mozart",
-"o": "Chamber Music Society of Lincoln Center, Inc.",
-"v": "Daniel and Joanna S. Rose Studio at CMS",
-"u": "https://www.chambermusicsociety.org/about-us/media-room/press-releases/cms-announces-2026-2027-season",
-"n": "time not yet posted (fall sessions were 6:30 PM)",
-"c": "M",
-"q": "Q2",
-"g": "Chamber Music Society – Rose Studio"
-},
-{
 "k": "t",
 "s": "2027-02-10T12:00:00",
 "e": "2027-02-10T14:00:00",
@@ -20884,6 +20858,19 @@
 "c": "M",
 "q": "Q3",
 "g": "David Rubenstein Atrium"
+},
+{
+"k": "t",
+"s": "2027-02-10T18:30:00",
+"e": "2027-02-10T20:30:00",
+"t": "Inside Chamber Music: Mozart",
+"o": "Chamber Music Society of Lincoln Center, Inc.",
+"v": "Daniel and Joanna S. Rose Studio at CMS",
+"u": "https://www.chambermusicsociety.org/our-concerts/at-lincoln-center/2026-2027-season",
+"n": "",
+"c": "M",
+"q": "Q2",
+"g": "Chamber Music Society – Rose Studio"
 },
 {
 "k": "t",
@@ -21672,19 +21659,6 @@
 {
 "k": "r",
 "s": "2027-02-17",
-"e": "2027-02-18",
-"t": "Inside Chamber Music: Mozart",
-"o": "Chamber Music Society of Lincoln Center, Inc.",
-"v": "Daniel and Joanna S. Rose Studio at CMS",
-"u": "https://www.chambermusicsociety.org/about-us/media-room/press-releases/cms-announces-2026-2027-season",
-"n": "time not yet posted (fall sessions were 6:30 PM)",
-"c": "M",
-"q": "Q2",
-"g": "Chamber Music Society – Rose Studio"
-},
-{
-"k": "r",
-"s": "2027-02-17",
 "e": "2027-03-14",
 "t": "Reparations",
 "o": "Harlem Stage / Billie Holiday Theatre / Bed Stuy Restoration",
@@ -21733,6 +21707,19 @@
 "c": "M",
 "q": "Q3",
 "g": "Juilliard"
+},
+{
+"k": "t",
+"s": "2027-02-17T18:30:00",
+"e": "2027-02-17T20:30:00",
+"t": "Inside Chamber Music: Mozart",
+"o": "Chamber Music Society of Lincoln Center, Inc.",
+"v": "Daniel and Joanna S. Rose Studio at CMS",
+"u": "https://www.chambermusicsociety.org/our-concerts/at-lincoln-center/2026-2027-season",
+"n": "",
+"c": "M",
+"q": "Q2",
+"g": "Chamber Music Society – Rose Studio"
 },
 {
 "k": "t",
@@ -21903,6 +21890,19 @@
 "q": "Q2",
 "g": "Chamber Music Society – Rose Studio",
 "xo": "Anne-Marie McDermott"
+},
+{
+"k": "t",
+"s": "2027-02-18T19:30:00",
+"e": "2027-02-18T21:30:00",
+"t": "Burnt Sugar The Arkestra Chamber: The Flyboy Conductions",
+"o": "Lincoln Center for the Performing Arts",
+"v": "David Rubenstein Atrium",
+"u": "https://www.lincolncenter.org/series/lincoln-center-presents/v/calendar",
+"n": "",
+"c": "M",
+"q": "Q3",
+"g": "David Rubenstein Atrium"
 },
 {
 "k": "t",
@@ -22256,19 +22256,6 @@
 "c": "M",
 "q": "Q1",
 "g": "The Met Fifth Avenue"
-},
-{
-"k": "t",
-"s": "2027-02-20T19:30:00",
-"e": "2027-02-20T21:30:00",
-"t": "Burnt Sugar The Arkestra Chamber: J. Dilla's Donuts Reimagined",
-"o": "Lincoln Center for the Performing Arts",
-"v": "David Rubenstein Atrium",
-"u": "https://www.lincolncenter.org/series/lincoln-center-presents/v/calendar",
-"n": "",
-"c": "M",
-"q": "Q3",
-"g": "David Rubenstein Atrium"
 },
 {
 "k": "t",
@@ -22649,19 +22636,6 @@
 "g": "Juilliard"
 },
 {
-"k": "r",
-"s": "2027-02-24",
-"e": "2027-02-25",
-"t": "Inside Chamber Music: Mozart",
-"o": "Chamber Music Society of Lincoln Center, Inc.",
-"v": "Daniel and Joanna S. Rose Studio at CMS",
-"u": "https://www.chambermusicsociety.org/about-us/media-room/press-releases/cms-announces-2026-2027-season",
-"n": "time not yet posted (fall sessions were 6:30 PM)",
-"c": "M",
-"q": "Q2",
-"g": "Chamber Music Society – Rose Studio"
-},
-{
 "k": "t",
 "s": "2027-02-24T13:00:00",
 "e": "2027-02-24T15:00:00",
@@ -22712,6 +22686,19 @@
 "c": "M",
 "q": "Q3",
 "g": "Juilliard"
+},
+{
+"k": "t",
+"s": "2027-02-24T18:30:00",
+"e": "2027-02-24T20:30:00",
+"t": "Inside Chamber Music: Mozart",
+"o": "Chamber Music Society of Lincoln Center, Inc.",
+"v": "Daniel and Joanna S. Rose Studio at CMS",
+"u": "https://www.chambermusicsociety.org/our-concerts/at-lincoln-center/2026-2027-season",
+"n": "",
+"c": "M",
+"q": "Q2",
+"g": "Chamber Music Society – Rose Studio"
 },
 {
 "k": "t",
@@ -24027,19 +24014,6 @@
 "g": "New Victory Theater"
 },
 {
-"k": "r",
-"s": "2027-03-06",
-"e": "2027-03-07",
-"t": "Simon Shaheen Ensemble: Music of the Arab World (Robert Browning Associates)",
-"o": "Roulette Intermedium",
-"v": "Roulette, Brooklyn",
-"u": "https://www.theatermania.com/shows/brooklyn/2027-03-06-simon-shaheen-ensemble-music-of-the-arab-world-rba_1855738/",
-"n": "time not shown on TheaterMania listing; see ticket page",
-"c": "M",
-"q": "Q2",
-"g": "Roulette"
-},
-{
 "k": "t",
 "s": "2027-03-06T11:00:00",
 "e": "2027-03-06T13:00:00",
@@ -24116,6 +24090,19 @@
 "c": "M",
 "q": "Q3",
 "g": "David Rubenstein Atrium"
+},
+{
+"k": "t",
+"s": "2027-03-06T20:00:00",
+"e": "2027-03-06T22:00:00",
+"t": "Simon Shaheen Ensemble: Music of the Arab World (Robert Browning Associates)",
+"o": "Roulette Intermedium",
+"v": "Roulette, Brooklyn",
+"u": "https://www.theatermania.com/shows/brooklyn/2027-03-06-simon-shaheen-ensemble-music-of-the-arab-world-rba_1855738/",
+"n": "",
+"c": "M",
+"q": "Q2",
+"g": "Roulette"
 },
 {
 "k": "t",
@@ -24238,19 +24225,6 @@
 "k": "r",
 "s": "2027-03-09",
 "e": "2027-03-10",
-"t": "Free Concert at the Cathedral of St. John the Divine",
-"o": "New York Philharmonic",
-"v": "Cathedral Church of Saint John the Divine",
-"u": "https://www.nyphil.org/concerts-tickets",
-"n": "see ticket page",
-"c": "M",
-"q": "Q2",
-"g": "Cathedral Church of Saint John the Divine"
-},
-{
-"k": "r",
-"s": "2027-03-09",
-"e": "2027-03-10",
 "t": "McKnight Center for the Performing Arts: Gala Soirée",
 "o": "Anne-Marie McDermott",
 "v": "Stillwater, OK",
@@ -24286,6 +24260,19 @@
 "c": "M",
 "q": "Q4",
 "g": "Merkin Hall (Kaufman Music Center)"
+},
+{
+"k": "t",
+"s": "2027-03-09T19:30:00",
+"e": "2027-03-09T21:30:00",
+"t": "Free Concert at the Cathedral of St. John the Divine",
+"o": "New York Philharmonic",
+"v": "Cathedral Church of Saint John the Divine",
+"u": "https://www.nyphil.org/concerts-tickets",
+"n": "",
+"c": "M",
+"q": "Q2",
+"g": "Cathedral Church of Saint John the Divine"
 },
 {
 "k": "t",
@@ -24701,20 +24688,7 @@
 "k": "r",
 "s": "2027-03-13",
 "e": "2027-03-16",
-"n": "see ticket page"
-},
-{
-"k": "r",
-"s": "2027-03-13",
-"e": "2027-03-14",
-"t": "Young People's Concert: Music & Screen",
-"o": "New York Philharmonic",
-"v": "David Geffen Hall",
-"u": "https://www.nyphil.org/concerts-tickets/2627/ypc-mar/",
-"n": "see ticket page",
-"c": "M",
-"q": "Q2",
-"g": "David Geffen Hall"
+"n": "Sat Mar 13 5:00 PM; Sun Mar 14 2:00 PM; Mon Mar 15 7:30 PM"
 },
 {
 "k": "t",
@@ -24780,6 +24754,19 @@
 "c": "M",
 "q": "Q3",
 "g": "Juilliard"
+},
+{
+"k": "t",
+"s": "2027-03-13T14:00:00",
+"e": "2027-03-13T16:00:00",
+"t": "Young People's Concert: Music & Screen",
+"o": "New York Philharmonic",
+"v": "David Geffen Hall",
+"u": "https://www.nyphil.org/concerts-tickets/2627/ypc-mar/",
+"n": "",
+"c": "M",
+"q": "Q2",
+"g": "David Geffen Hall"
 },
 {
 "k": "t",
@@ -25043,19 +25030,6 @@
 "g": "Jazz at Lincoln Center"
 },
 {
-"k": "r",
-"s": "2027-03-16",
-"e": "2027-03-17",
-"t": "Artist Spotlight: Leif Ove Andsnes",
-"o": "New York Philharmonic",
-"v": "David Geffen Hall",
-"u": "https://www.nyphil.org/concerts-tickets/2627/artist-spotlight-leif-ove-andsnes/",
-"n": "see ticket page",
-"c": "M",
-"q": "Q2",
-"g": "David Geffen Hall"
-},
-{
 "k": "t",
 "s": "2027-03-16T18:30:00",
 "e": "2027-03-16T20:30:00",
@@ -25067,6 +25041,19 @@
 "c": "M",
 "q": "Q2",
 "g": "Chamber Music Society – Rose Studio"
+},
+{
+"k": "t",
+"s": "2027-03-16T19:30:00",
+"e": "2027-03-16T21:30:00",
+"t": "Artist Spotlight: Leif Ove Andsnes",
+"o": "New York Philharmonic",
+"v": "Wu Tsai Theater, David Geffen Hall",
+"u": "https://www.nyphil.org/concerts-tickets/2627/artist-spotlight-leif-ove-andsnes/",
+"n": "",
+"c": "M",
+"q": "Q2",
+"g": "David Geffen Hall"
 },
 {
 "k": "t",
@@ -25620,12 +25607,12 @@
 "e": "2027-03-20T17:00:00",
 "t": "The Music of Paquito D'Rivera",
 "o": "Orchestra of St. Luke's",
-"v": "Snug Harbor Cultural Center",
+"v": "Staten Island Museum (Snug Harbor), 1000 Richmond Terrace, Building A",
 "u": "https://oslmusic.org/calendar/2027/03/20/the-music-of-paquito-drivera-3-3pm/",
 "n": "",
 "c": "M",
 "q": "Q3",
-"g": "Snug Harbor Cultural Center"
+"g": "Staten Island Museum (Snug Harbor)"
 },
 {
 "k": "t",
@@ -26710,12 +26697,12 @@
 {
 "k": "r",
 "s": "2027-03-30",
-"e": "2027-03-31",
-"t": "Montauk (David Hare; Laura Linney; world premiere; previews begin; opening and closing dates not announced)",
+"e": "2027-05-24",
+"t": "Montauk (David Hare; Laura Linney; world premiere)",
 "o": "Manhattan Theatre Club",
 "v": "Samuel J. Friedman Theatre",
 "u": "https://playbill.com/article/laura-linney-will-return-to-broadway-in-2027-in-david-hares-montauk",
-"n": "see ticket page",
+"n": "performances Mar 30 – May 23",
 "c": "T",
 "q": "Q3",
 "g": "Samuel J. Friedman Theatre"
@@ -27060,19 +27047,6 @@
 "n": "Fri Apr 2 7:00 PM & 9:00 PM; Sat Apr 3 4:30 PM & 7:00 PM"
 },
 {
-"k": "r",
-"s": "2027-04-02",
-"e": "2027-04-03",
-"t": "Le Vent du Nord: Music of Quebec – 25th Anniversary (Robert Browning Associates)",
-"o": "Roulette Intermedium",
-"v": "Roulette, Brooklyn",
-"u": "https://www.theatermania.com/shows/brooklyn/2027-04-02-le-vent-du-nord-music-of-quebec-25th-anniversary-rba_1855741/",
-"n": "time not shown on TheaterMania listing; see ticket page",
-"c": "M",
-"q": "Q2",
-"g": "Roulette"
-},
-{
 "o": "Manhattan School of Music",
 "v": "Neidorff-Karpati Hall",
 "u": "https://tickets.msmnyc.edu/msmnyc/website/EventDetails.aspx?EventId=56001",
@@ -27259,6 +27233,19 @@
 "k": "t",
 "s": "2027-04-02T20:00:00",
 "e": "2027-04-02T22:00:00",
+"t": "Le Vent du Nord: Music of Quebec – 25th Anniversary (Robert Browning Associates)",
+"o": "Roulette Intermedium",
+"v": "Roulette, Brooklyn",
+"u": "https://www.theatermania.com/shows/brooklyn/2027-04-02-le-vent-du-nord-music-of-quebec-25th-anniversary-rba_1855741/",
+"n": "",
+"c": "M",
+"q": "Q2",
+"g": "Roulette"
+},
+{
+"k": "t",
+"s": "2027-04-02T20:00:00",
+"e": "2027-04-02T22:00:00",
 "t": "Viola Studio Recital",
 "o": "Juilliard School",
 "v": "Morse Hall",
@@ -27267,19 +27254,6 @@
 "c": "M",
 "q": "Q3",
 "g": "Juilliard"
-},
-{
-"k": "r",
-"s": "2027-04-03",
-"e": "2027-04-04",
-"t": "Young People's Concert: Preludes & Poetry",
-"o": "New York Philharmonic",
-"v": "David Geffen Hall",
-"u": "https://www.nyphil.org/concerts-tickets/2627/ypc-apr/",
-"n": "see ticket page",
-"c": "M",
-"q": "Q2",
-"g": "David Geffen Hall"
 },
 {
 "k": "t",
@@ -27384,6 +27358,19 @@
 "c": "M",
 "q": "Q3",
 "g": "Juilliard"
+},
+{
+"k": "t",
+"s": "2027-04-03T14:00:00",
+"e": "2027-04-03T16:00:00",
+"t": "Young People's Concert: Preludes & Poetry",
+"o": "New York Philharmonic",
+"v": "David Geffen Hall",
+"u": "https://www.nyphil.org/concerts-tickets/2627/ypc-apr/",
+"n": "",
+"c": "M",
+"q": "Q2",
+"g": "David Geffen Hall"
 },
 {
 "k": "t",
@@ -27934,6 +27921,19 @@
 "g": "Juilliard"
 },
 {
+"o": "Ballet Hispanico / New York City Center",
+"v": "New York City Center",
+"u": "https://www.nycitycenter.org/events/2026-2027-ballet-hispanico",
+"c": "D",
+"q": "Q1",
+"g": "New York City Center",
+"t": "Ballet Hispánico 2027 Spring Season: Don Q: In Pursuit of the Impossible",
+"k": "r",
+"s": "2027-04-07",
+"e": "2027-04-12",
+"n": "Wed Apr 7 6:30 PM (gala); Thu Apr 8 & Fri Apr 9 7:30 PM; Sat Apr 10 2:00 PM (En Familia) & 7:30 PM; Sun Apr 11 2:00 PM"
+},
+{
 "k": "r",
 "s": "2027-04-07",
 "e": "2027-06-14",
@@ -28049,19 +28049,6 @@
 "c": "M",
 "q": "Q3",
 "g": "Juilliard"
-},
-{
-"o": "Ballet Hispanico / New York City Center",
-"v": "New York City Center",
-"u": "https://www.nycitycenter.org/events/2026-2027-ballet-hispanico",
-"c": "D",
-"q": "Q1",
-"g": "New York City Center",
-"t": "Ballet Hispánico 2027 Spring Season: Don Q: In Pursuit of the Impossible",
-"k": "r",
-"s": "2027-04-08",
-"e": "2027-04-12",
-"n": "Thu Apr 8 6:30 PM; Fri Apr 9 7:30 PM; Sat Apr 10 2:00 PM & 7:30 PM; Sun Apr 11 2:00 PM"
 },
 {
 "k": "r",
@@ -28289,19 +28276,6 @@
 "k": "r",
 "s": "2027-04-09",
 "e": "2027-04-10",
-"t": "Fuad Al-Kibsi: Music of Yemen (Robert Browning Associates)",
-"o": "Roulette Intermedium",
-"v": "Roulette, Brooklyn",
-"u": "https://www.theatermania.com/shows/brooklyn/2027-04-09-fuad-al-kibsi-music-of-yemenrba_1855749/",
-"n": "time not shown on TheaterMania listing; see ticket page",
-"c": "M",
-"q": "Q2",
-"g": "Roulette"
-},
-{
-"k": "r",
-"s": "2027-04-09",
-"e": "2027-04-10",
 "t": "Phoenix Chamber Music Festival",
 "o": "Anne-Marie McDermott",
 "v": "Phoenix, AZ",
@@ -28324,19 +28298,6 @@
 "c": "T",
 "q": "Q4",
 "g": "HERE Arts Center"
-},
-{
-"k": "r",
-"s": "2027-04-09",
-"e": "2027-04-10",
-"t": "Respighi and Brahms",
-"o": "Chamber Music Society of Lincoln Center, Inc.",
-"v": "Alice Tully Hall",
-"u": "https://www.chambermusicsociety.org/our-concerts/at-lincoln-center/events/26-27/respighi-and-brahms",
-"n": "see ticket page",
-"c": "M",
-"q": "Q2",
-"g": "Alice Tully Hall"
 },
 {
 "k": "r",
@@ -28472,6 +28433,19 @@
 "k": "t",
 "s": "2027-04-09T19:30:00",
 "e": "2027-04-09T21:30:00",
+"t": "Respighi and Brahms",
+"o": "Chamber Music Society of Lincoln Center, Inc.",
+"v": "Alice Tully Hall",
+"u": "https://www.chambermusicsociety.org/our-concerts/at-lincoln-center/events/26-27/respighi-and-brahms",
+"n": "",
+"c": "M",
+"q": "Q2",
+"g": "Alice Tully Hall"
+},
+{
+"k": "t",
+"s": "2027-04-09T19:30:00",
+"e": "2027-04-09T21:30:00",
 "t": "Terence Blanchard",
 "o": "Elaine Kaufman Music Center",
 "v": "Merkin Hall",
@@ -28493,6 +28467,19 @@
 "c": "M",
 "q": "Q3",
 "g": "Juilliard"
+},
+{
+"k": "t",
+"s": "2027-04-09T20:00:00",
+"e": "2027-04-09T22:00:00",
+"t": "Fuad Al-Kibsi: Music of Yemen (Robert Browning Associates)",
+"o": "Roulette Intermedium",
+"v": "Roulette, Brooklyn",
+"u": "https://www.theatermania.com/shows/brooklyn/2027-04-09-fuad-al-kibsi-music-of-yemenrba_1855749/",
+"n": "",
+"c": "M",
+"q": "Q2",
+"g": "Roulette"
 },
 {
 "k": "t",
@@ -28808,19 +28795,6 @@
 "g": "Juilliard"
 },
 {
-"k": "r",
-"s": "2027-04-11",
-"e": "2027-04-12",
-"t": "Respighi and Brahms",
-"o": "Chamber Music Society of Lincoln Center, Inc.",
-"v": "Alice Tully Hall",
-"u": "https://www.chambermusicsociety.org/our-concerts/at-lincoln-center/events/26-27/respighi-and-brahms",
-"n": "see ticket page",
-"c": "M",
-"q": "Q2",
-"g": "Alice Tully Hall"
-},
-{
 "k": "t",
 "s": "2027-04-11T12:00:00",
 "e": "2027-04-11T14:00:00",
@@ -28911,6 +28885,19 @@
 "c": "M",
 "q": "Q3",
 "g": "Juilliard"
+},
+{
+"k": "t",
+"s": "2027-04-11T17:00:00",
+"e": "2027-04-11T19:00:00",
+"t": "Respighi and Brahms",
+"o": "Chamber Music Society of Lincoln Center, Inc.",
+"v": "Alice Tully Hall",
+"u": "https://www.chambermusicsociety.org/our-concerts/at-lincoln-center/events/26-27/respighi-and-brahms",
+"n": "",
+"c": "M",
+"q": "Q2",
+"g": "Alice Tully Hall"
 },
 {
 "k": "t",
@@ -29663,19 +29650,6 @@
 {
 "k": "r",
 "s": "2027-04-17",
-"e": "2027-04-18",
-"t": "Nibal Malshi: Songs of the Arab World (Robert Browning Associates)",
-"o": "Roulette Intermedium",
-"v": "Roulette, Brooklyn",
-"u": "https://www.theatermania.com/shows/brooklyn/2027-04-17-nibal-malshi-songs-of-the-arab-world-rba_1855751/",
-"n": "time not shown on TheaterMania listing; see ticket page",
-"c": "M",
-"q": "Q2",
-"g": "Roulette"
-},
-{
-"k": "r",
-"s": "2027-04-17",
 "e": "2027-05-17",
 "t": "The Shaughraun (Druid, dir. Garry Hynes)",
 "o": "St. Ann's Warehouse",
@@ -29913,6 +29887,19 @@
 "e": "2027-04-17T21:30:00",
 "t": "Zubin Mehta Conducts Sibelius and Dvořák",
 "n": ""
+},
+{
+"k": "t",
+"s": "2027-04-17T20:00:00",
+"e": "2027-04-17T22:00:00",
+"t": "Nibal Malshi: Songs of the Arab World (Robert Browning Associates)",
+"o": "Roulette Intermedium",
+"v": "Roulette, Brooklyn",
+"u": "https://www.theatermania.com/shows/brooklyn/2027-04-17-nibal-malshi-songs-of-the-arab-world-rba_1855751/",
+"n": "",
+"c": "M",
+"q": "Q2",
+"g": "Roulette"
 },
 {
 "k": "t",
@@ -30887,19 +30874,6 @@
 "k": "r",
 "s": "2027-04-24",
 "e": "2027-04-25",
-"t": "Akiho: Pentalateral (New York Premiere)",
-"o": "Sandbox Percussion",
-"v": "92nd St Y – Buttenwieser Hall at The Arnhold Center",
-"u": "https://www.sandboxpercussion.com/events",
-"n": "see ticket page",
-"c": "M",
-"q": "Q2",
-"g": "92NY"
-},
-{
-"k": "r",
-"s": "2027-04-24",
-"e": "2027-04-25",
 "t": "Bridgehampton Chamber Music Festival",
 "o": "Anne-Marie McDermott",
 "v": "Bridgehampton, NY",
@@ -31106,6 +31080,19 @@
 "g": "Juilliard"
 },
 {
+"k": "t",
+"s": "2027-04-24T19:30:00",
+"e": "2027-04-24T21:30:00",
+"t": "Akiho: Pentalateral (New York Premiere)",
+"o": "Sandbox Percussion",
+"v": "92nd St Y – Buttenwieser Hall at The Arnhold Center",
+"u": "https://www.sandboxpercussion.com/events",
+"n": "",
+"c": "M",
+"q": "Q2",
+"g": "92NY"
+},
+{
 "o": "New York Philharmonic",
 "v": "Wu Tsai Theater, David Geffen Hall",
 "u": "https://www.nyphil.org/concerts-tickets/2627/rana-plays-prokofiev/",
@@ -31235,7 +31222,7 @@
 "e": "2027-04-25T13:00:00",
 "t": "Come & Sing: The Sound of Music",
 "o": "Lincoln Center for the Performing Arts",
-"v": "Lincoln Center",
+"v": "Lincoln Center Theater",
 "u": "https://www.lincolncenter.org/series/lincoln-center-presents/v/calendar",
 "n": "",
 "c": "M",
@@ -33842,14 +33829,14 @@
 "g": "Alice Tully Hall"
 },
 {
-"k": "t",
-"s": "2027-05-17T19:00:00",
-"e": "2027-05-17T21:00:00",
+"k": "r",
+"s": "2027-05-17",
+"e": "2027-06-14",
 "t": "lucky/bird by Audley Puglisi",
 "o": "Ensemble Studio Theatre",
 "v": "Ensemble Studio Theatre, 545 W 52nd St",
 "u": "https://www.ensemblestudiotheatre.org/show-details/luckybird-by-audley-puglisi",
-"n": "",
+"n": "previews from May 17; opens May 27; closes Jun 13",
 "c": "T",
 "q": "Q3",
 "g": "Ensemble Studio Theatre"
@@ -33905,19 +33892,6 @@
 "c": "T",
 "q": "Q1",
 "g": "The Public Theater – Joe's Pub"
-},
-{
-"k": "t",
-"s": "2027-05-18T19:00:00",
-"e": "2027-05-18T21:00:00",
-"t": "Young Concert Artists 2027 Season Finale",
-"o": "Carnegie Hall / Young Concert Artists",
-"v": "Carnegie Hall – Zankel Hall",
-"u": "https://www.carnegiehall.org/calendar/2027/05/18/young-concert-artists-2027-season-finale-0700pm",
-"n": "",
-"c": "M",
-"q": "Q3",
-"g": "Carnegie Hall"
 },
 {
 "k": "t",
@@ -34952,19 +34926,6 @@
 "g": "Carnegie Hall"
 },
 {
-"k": "r",
-"s": "2027-06-05",
-"e": "2027-06-06",
-"t": "Very Young People's Concerts: Around Town",
-"o": "New York Philharmonic",
-"v": "Venue: see ticket page",
-"u": "https://www.nyphil.org/concerts-tickets/2627/vypc-june/",
-"n": "see ticket page",
-"c": "M",
-"q": "Q2",
-"g": "Venue: see ticket page"
-},
-{
 "k": "t",
 "s": "2027-06-05T12:00:00",
 "e": "2027-06-05T14:00:00",
@@ -34979,6 +34940,19 @@
 },
 {
 "k": "t",
+"s": "2027-06-05T12:00:00",
+"e": "2027-06-05T14:00:00",
+"t": "Very Young People's Concerts: Around Town",
+"o": "New York Philharmonic",
+"v": "Merkin Hall, Kaufman Music Center",
+"u": "https://www.nyphil.org/concerts-tickets/2627/vypc-june/",
+"n": "",
+"c": "M",
+"q": "Q2",
+"g": "Merkin Hall (Kaufman Music Center)"
+},
+{
+"k": "t",
 "s": "2027-06-05T15:00:00",
 "e": "2027-06-05T17:00:00",
 "t": "Lullaby Project Celebration Concert",
@@ -34989,6 +34963,19 @@
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
+},
+{
+"k": "t",
+"s": "2027-06-05T15:00:00",
+"e": "2027-06-05T17:00:00",
+"t": "Very Young People's Concerts: Around Town",
+"o": "New York Philharmonic",
+"v": "Merkin Hall, Kaufman Music Center",
+"u": "https://www.nyphil.org/concerts-tickets/2627/vypc-june/",
+"n": "",
+"c": "M",
+"q": "Q2",
+"g": "Merkin Hall (Kaufman Music Center)"
 },
 {
 "o": "New York Philharmonic",
@@ -35258,11 +35245,11 @@
 "c": "M",
 "q": "Q1",
 "g": "92NY",
-"t": "American Songbook: Stephen Schwartz Celebration",
+"t": "Lyrics & Lyricists: Stephen Schwartz",
 "k": "r",
 "s": "2027-06-12",
 "e": "2027-06-15",
-"n": "see ticket page"
+"n": "Sat Jun 12 5:00 PM; Sun Jun 13 2:00 PM; Mon Jun 14 7:30 PM"
 },
 {
 "k": "t",
@@ -35499,27 +35486,14 @@
 "g": "Carnegie Hall"
 },
 {
-"k": "r",
-"s": "2027-06-24",
-"e": "2027-06-25",
+"k": "t",
+"s": "2027-06-24T19:30:00",
+"e": "2027-06-24T21:30:00",
 "t": "Amadeus in Concert",
 "o": "New York Philharmonic",
 "v": "Wu Tsai Theater, David Geffen Hall",
 "u": "https://www.nyphil.org/concerts-tickets/2627/aots-amadeus",
-"n": "see ticket page",
-"c": "M",
-"q": "Q2",
-"g": "David Geffen Hall"
-},
-{
-"k": "r",
-"s": "2027-06-25",
-"e": "2027-06-26",
-"t": "Amadeus in Concert",
-"o": "New York Philharmonic",
-"v": "Wu Tsai Theater, David Geffen Hall",
-"u": "https://www.nyphil.org/concerts-tickets/2627/aots-amadeus",
-"n": "see ticket page",
+"n": "",
 "c": "M",
 "q": "Q2",
 "g": "David Geffen Hall"
@@ -35537,6 +35511,19 @@
 "q": "Other",
 "mo": 1,
 "g": "Outside NYC"
+},
+{
+"k": "t",
+"s": "2027-06-25T19:30:00",
+"e": "2027-06-25T21:30:00",
+"t": "Amadeus in Concert",
+"o": "New York Philharmonic",
+"v": "Wu Tsai Theater, David Geffen Hall",
+"u": "https://www.nyphil.org/concerts-tickets/2627/aots-amadeus",
+"n": "",
+"c": "M",
+"q": "Q2",
+"g": "David Geffen Hall"
 },
 {
 "k": "t",
@@ -35565,19 +35552,6 @@
 "g": "David Geffen Hall"
 },
 {
-"k": "r",
-"s": "2027-06-27",
-"e": "2027-06-28",
-"t": "Amadeus in Concert",
-"o": "New York Philharmonic",
-"v": "Wu Tsai Theater, David Geffen Hall",
-"u": "https://www.nyphil.org/concerts-tickets/2627/aots-amadeus",
-"n": "see ticket page",
-"c": "M",
-"q": "Q2",
-"g": "David Geffen Hall"
-},
-{
 "k": "t",
 "s": "2027-06-27T13:00:00",
 "e": "2027-06-27T15:00:00",
@@ -35589,6 +35563,19 @@
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
+},
+{
+"k": "t",
+"s": "2027-06-27T14:00:00",
+"e": "2027-06-27T16:00:00",
+"t": "Amadeus in Concert",
+"o": "New York Philharmonic",
+"v": "Wu Tsai Theater, David Geffen Hall",
+"u": "https://www.nyphil.org/concerts-tickets/2627/aots-amadeus",
+"n": "",
+"c": "M",
+"q": "Q2",
+"g": "David Geffen Hall"
 },
 {
 "k": "t",
