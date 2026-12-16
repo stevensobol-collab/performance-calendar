@@ -1,5 +1,15 @@
 [
 {
+"d": "2026-12-15",
+"g": [
+"Carnegie Hall"
+],
+"k": "Review",
+"o": "New York Classical Review",
+"h": "Lim’s Mozart series hits its belated stride at Carnegie Hall",
+"u": "https://newyorkclassicalreview.com/2026/12/lims-mozart-series-hits-its-belated-stride-at-carnegie-hall/"
+},
+{
 "d": "2026-12-14",
 "g": [
 "Carnegie Hall"
@@ -102,6 +112,16 @@
 {
 "d": "2026-12-10",
 "g": [
+"Park Avenue Armory"
+],
+"k": "Review",
+"o": "Hyperallergic",
+"h": "Witnessing the Love Marina Abramović Never Had",
+"u": "https://hyperallergic.com/witnessing-the-love-marina-abramovic-never-had/"
+},
+{
+"d": "2026-12-10",
+"g": [
 "New York Philharmonic"
 ],
 "k": "News",
@@ -128,6 +148,16 @@
 "o": "OperaWire",
 "h": "Peter Gelb Terminates Vladislav Sulimsky One Day After Hiring Him for 'Otello'",
 "u": "https://operawire.com/peter-gelb-terminates-vladislav-sulimsky-one-day-after-hiring-him-for-otello/"
+},
+{
+"d": "2026-12-10",
+"g": [
+"New 42nd Street"
+],
+"k": "News",
+"o": "Broadway News",
+"h": "New 42 names six new members to its board of directors",
+"u": "https://www.broadwaynews.com/new-42-names-six-new-members-to-its-board-of-directors/"
 },
 {
 "d": "2026-12-10",
@@ -509,6 +539,16 @@
 "o": "Resident Advisor",
 "h": "Palantir party at New York venue Pioneer Works prompts staff resignation",
 "u": "https://ra.co/news/86532"
+},
+{
+"d": "2026-12-03",
+"g": [
+"Theatre for a New Audience"
+],
+"k": "Review",
+"o": "OperaWire",
+"h": "Theatre for a New Audience 2026-27 Review: Elektra",
+"u": "https://operawire.com/theatre-for-a-new-audience-2026-27-review-elektra/"
 },
 {
 "d": "2026-12-03",
@@ -2706,55 +2746,5 @@
 "o": "Parterre Box",
 "h": "JK, just OK",
 "u": "https://parterre.com/2026/10/17/jk-just-ok/"
-},
-{
-"d": "2026-10-16",
-"g": [
-"Carnegie Hall"
-],
-"k": "Review",
-"o": "Classical Voice America",
-"h": "Supercharged Mahler 5 Kicks Off Nézet-Séguin Cycle At Carnegie Hall",
-"u": "https://classicalvoiceamerica.org/2026/10/16/supercharged-mahler-5-launches-nezet-seguins-cycle-at-carnegie-hall/"
-},
-{
-"d": "2026-10-16",
-"g": [
-"Irish Repertory Theatre"
-],
-"k": "Review",
-"o": "Exeunt NYC",
-"h": "Review: The Hairy Ape at Irish Repertory Theatre",
-"u": "https://exeuntnyc.com/reviews/review-the-hairy-ape-at-irish-repertory-theatre/"
-},
-{
-"d": "2026-10-16",
-"g": [
-"Metropolitan Opera"
-],
-"k": "Profile",
-"o": "The New York Times",
-"h": "Quinn Kelsey: A Verdi Baritone Reigning at the Met Opera",
-"u": "https://www.nytimes.com/2026/10/16/arts/music/quinn-kelsey-macbeth-met-opera.html"
-},
-{
-"d": "2026-10-16",
-"g": [
-"Metropolitan Opera"
-],
-"k": "News",
-"o": "OperaWire",
-"h": "Peter Gelb Orders Performance of Ukrainian National Anthem During 'Macbeth' Performance",
-"u": "https://operawire.com/peter-gelb-orders-performance-of-ukrainian-national-anthem-during-macbeth-performance/"
-},
-{
-"d": "2026-10-16",
-"g": [
-"Carnegie Hall"
-],
-"k": "Review",
-"o": "New York Classical Review",
-"h": "Greek National Opera Orchestra brings varied gifts to Carnegie Hall",
-"u": "https://newyorkclassicalreview.com/2026/10/greek-national-opera-orchestra-brings-varied-gifts-to-carnegie-hall/"
 }
 ]

@@ -10318,6 +10318,12 @@
 "g": "David H. Koch Theater",
 "a": [
 {
+"k": "Review",
+"o": "Washington Examiner",
+"h": "New York City Ballet's feast of dancing candy",
+"u": "https://www.washingtonexaminer.com/premium/4820581/on-culture-new-york-city-ballet-feast-of-dancing-candy-lost-world-soviet-union/"
+},
+{
 "k": "Feature",
 "o": "The New York Times",
 "h": "Victor Abreu’s Princely Rise at New York City Ballet",
@@ -13048,7 +13054,15 @@
 "n": "See Joyce calendar",
 "c": "D",
 "q": "Q1",
-"g": "The Joyce Theater"
+"g": "The Joyce Theater",
+"a": [
+{
+"k": "Feature",
+"o": "Dance Magazine",
+"h": "After a History-Making 31 Years, Robert Carter Bids Farewell to the Trocks",
+"u": "https://dancemagazine.com/robert-carter-trocks-farewell/"
+}
+]
 },
 {
 "k": "r",
@@ -14007,7 +14021,21 @@
 "n": "",
 "c": "D",
 "q": "Q3",
-"g": "Alice Tully Hall"
+"g": "Alice Tully Hall",
+"a": [
+{
+"k": "Review (earlier run)",
+"o": "The Dance Enthusiast (NYU Skirball 2024)",
+"h": "IMPRESSIONS: Netta Yerushalmy's \"MOVEMENT\" at NYU Skirball",
+"u": "https://www.dance-enthusiast.com/features/view/Netta-Yersushalmy-MOVEMENT-NYU-Skirball"
+},
+{
+"k": "Preview",
+"o": "Time Out New York",
+"h": "This massive Lincoln Center dance festival returns next month and you can snag tickets for just $5",
+"u": "https://www.timeout.com/newyork/news/this-massive-lincoln-center-dance-festival-returns-next-month-and-you-can-snag-tickets-for-just-5-121526"
+}
+]
 },
 {
 "k": "t",
@@ -14060,7 +14088,21 @@
 "n": "",
 "c": "D",
 "q": "Q3",
-"g": "Alice Tully Hall"
+"g": "Alice Tully Hall",
+"a": [
+{
+"k": "Review (earlier run)",
+"o": "The Dance Enthusiast (NYU Skirball 2024)",
+"h": "IMPRESSIONS: Netta Yerushalmy's \"MOVEMENT\" at NYU Skirball",
+"u": "https://www.dance-enthusiast.com/features/view/Netta-Yersushalmy-MOVEMENT-NYU-Skirball"
+},
+{
+"k": "Preview",
+"o": "Time Out New York",
+"h": "This massive Lincoln Center dance festival returns next month and you can snag tickets for just $5",
+"u": "https://www.timeout.com/newyork/news/this-massive-lincoln-center-dance-festival-returns-next-month-and-you-can-snag-tickets-for-just-5-121526"
+}
+]
 },
 {
 "k": "r",
@@ -14224,6 +14266,12 @@
 "o": "Surface",
 "h": "Heidi Latsky Dance To Premiere “Days of Awe” at Lincoln Center",
 "u": "https://www.surfacemag.com/articles/heidi-latsky-dance-premiere-days-of-awe-at-lincoln-center/"
+},
+{
+"k": "Preview",
+"o": "Time Out New York",
+"h": "This massive Lincoln Center dance festival returns next month and you can snag tickets for just $5",
+"u": "https://www.timeout.com/newyork/news/this-massive-lincoln-center-dance-festival-returns-next-month-and-you-can-snag-tickets-for-just-5-121526"
 }
 ]
 },
@@ -14310,6 +14358,12 @@
 "o": "Surface",
 "h": "Heidi Latsky Dance To Premiere “Days of Awe” at Lincoln Center",
 "u": "https://www.surfacemag.com/articles/heidi-latsky-dance-premiere-days-of-awe-at-lincoln-center/"
+},
+{
+"k": "Preview",
+"o": "Time Out New York",
+"h": "This massive Lincoln Center dance festival returns next month and you can snag tickets for just $5",
+"u": "https://www.timeout.com/newyork/news/this-massive-lincoln-center-dance-festival-returns-next-month-and-you-can-snag-tickets-for-just-5-121526"
 }
 ]
 },
@@ -14410,7 +14464,15 @@
 "n": "Tue–Fri 7:30 PM; Sat–Sun 2:00 PM (see ticket page)",
 "c": "D",
 "q": "Q2",
-"g": "The Joyce Theater"
+"g": "The Joyce Theater",
+"a": [
+{
+"k": "Review (earlier run)",
+"o": "Stir (Vancouver)",
+"h": "Review: Circa's Wolf kicks acrobatics into artful hyperspeed",
+"u": "https://www.createastir.ca/articles/wolf-review-the-cultch-york-theatre"
+}
+]
 },
 {
 "k": "r",
@@ -14510,7 +14572,15 @@
 "n": "",
 "c": "D",
 "q": "Q3",
-"g": "Alice Tully Hall"
+"g": "Alice Tully Hall",
+"a": [
+{
+"k": "Preview",
+"o": "Time Out New York",
+"h": "This massive Lincoln Center dance festival returns next month and you can snag tickets for just $5",
+"u": "https://www.timeout.com/newyork/news/this-massive-lincoln-center-dance-festival-returns-next-month-and-you-can-snag-tickets-for-just-5-121526"
+}
+]
 },
 {
 "k": "r",
@@ -14679,7 +14749,15 @@
 "n": "",
 "c": "D",
 "q": "Q3",
-"g": "Alice Tully Hall"
+"g": "Alice Tully Hall",
+"a": [
+{
+"k": "Preview",
+"o": "Time Out New York",
+"h": "This massive Lincoln Center dance festival returns next month and you can snag tickets for just $5",
+"u": "https://www.timeout.com/newyork/news/this-massive-lincoln-center-dance-festival-returns-next-month-and-you-can-snag-tickets-for-just-5-121526"
+}
+]
 },
 {
 "k": "r",
@@ -14757,7 +14835,15 @@
 "n": "see ticket page",
 "c": "D",
 "q": "Q2",
-"g": "BAM"
+"g": "BAM",
+"a": [
+{
+"k": "Review (earlier run)",
+"o": "Oregon ArtsWatch (Portland)",
+"h": "Urban Bush Women take a challenging risk",
+"u": "https://www.orartswatch.org/urban-bush-women-take-a-challenging-risk/"
+}
+]
 },
 {
 "k": "t",
@@ -14809,7 +14895,15 @@
 "n": "",
 "c": "D",
 "q": "Q3",
-"g": "Alice Tully Hall"
+"g": "Alice Tully Hall",
+"a": [
+{
+"k": "Preview",
+"o": "Time Out New York",
+"h": "This massive Lincoln Center dance festival returns next month and you can snag tickets for just $5",
+"u": "https://www.timeout.com/newyork/news/this-massive-lincoln-center-dance-festival-returns-next-month-and-you-can-snag-tickets-for-just-5-121526"
+}
+]
 },
 {
 "k": "t",
