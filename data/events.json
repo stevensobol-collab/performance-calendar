@@ -14451,6 +14451,19 @@
 "g": "Repertorio Español"
 },
 {
+"k": "t",
+"s": "2026-12-18T15:00:00",
+"e": "2026-12-18T17:00:00",
+"t": "Open Working Rehearsal: The New York Pops – Sleigh Bells Ring",
+"o": "Carnegie Hall",
+"v": "Carnegie Hall – Stern Auditorium",
+"u": "https://www.carnegiehall.org/calendar/2026/12/18/open-working-rehearsal-the-new-york-pops-0300pm",
+"n": "",
+"c": "M",
+"q": "Q3",
+"g": "Carnegie Hall"
+},
+{
 "o": "New York Philharmonic",
 "v": "David Geffen Hall – Wu Tsai Theater",
 "u": "https://www.nyphil.org/concerts-tickets/2627/aots-harry-potter",
@@ -20946,6 +20959,19 @@
 "v": "Carnegie Hall – Stern Auditorium / Perelman Stage",
 "u": "https://www.carnegiehall.org/Events/Orchestra-of-St-Lukes",
 "n": "see ticket page",
+"c": "M",
+"q": "Q3",
+"g": "Carnegie Hall"
+},
+{
+"k": "t",
+"s": "2027-02-11T14:00:00",
+"e": "2027-02-11T16:00:00",
+"t": "Open Working Rehearsal: Orchestra of St. Luke's",
+"o": "Carnegie Hall",
+"v": "Carnegie Hall – Stern Auditorium / Perelman Stage",
+"u": "https://www.carnegiehall.org/calendar/2027/02/11/open-working-rehearsal-orchestra-of-st-lukes-0200pm",
+"n": "",
 "c": "M",
 "q": "Q3",
 "g": "Carnegie Hall"
@@ -28548,6 +28574,19 @@
 },
 {
 "k": "t",
+"s": "2027-04-10T12:00:00",
+"e": "2027-04-10T14:00:00",
+"t": "Family Weekend: Spring Fest",
+"o": "Carnegie Hall",
+"v": "Resnick Education Wing, Carnegie Hall",
+"u": "https://www.carnegiehall.org/calendar/2027/04/10/family-weekend-spring-fest-1200pm",
+"n": "",
+"c": "M",
+"q": "Q3",
+"g": "Carnegie Hall"
+},
+{
+"k": "t",
 "s": "2027-04-10T13:00:00",
 "e": "2027-04-10T15:00:00",
 "t": "MAP Cello Studio Recital",
@@ -28793,6 +28832,19 @@
 "c": "M",
 "q": "Q2",
 "g": "Alice Tully Hall"
+},
+{
+"k": "t",
+"s": "2027-04-11T12:00:00",
+"e": "2027-04-11T14:00:00",
+"t": "Family Weekend: Spring Fest",
+"o": "Carnegie Hall",
+"v": "Resnick Education Wing, Carnegie Hall",
+"u": "https://www.carnegiehall.org/calendar/2027/04/11/family-weekend-spring-fest-1200pm",
+"n": "",
+"c": "M",
+"q": "Q3",
+"g": "Carnegie Hall"
 },
 {
 "k": "t",
