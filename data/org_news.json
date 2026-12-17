@@ -1912,6 +1912,16 @@
 {
 "d": "2026-11-02",
 "g": [
+"Irish Arts Center"
+],
+"k": "News",
+"o": "Patch",
+"h": "Irish Arts Center Gets $2M To Redevelop Its Original Hell's Kitchen Home",
+"u": "https://patch.com/new-york/midtown-nyc/irish-arts-center-gets-2m-redevelop-its-original-hell-s-kitchen-home"
+},
+{
+"d": "2026-11-02",
+"g": [
 "Playwrights Horizons, Inc."
 ],
 "k": "News",
@@ -2694,57 +2704,5 @@
 "o": "Bachtrack",
 "h": "18 Musicians x 3: Steve Reich at the Park Avenue Armory",
 "u": "https://bachtrack.com/review-reich-music-18-musicians-staged-variations-park-avenue-armory-new-york-october-2026"
-},
-{
-"d": "2026-10-17",
-"g": [
-"Playwrights Horizons, Inc."
-],
-"k": "Review",
-"o": "Time Out New York",
-"h": "Theater review: Degenerates (★★★★★) at Playwrights Horizons",
-"u": "https://www.timeout.com/newyork/news/theater-review-degenerates-at-playwrights-horizons-101726"
-},
-{
-"d": "2026-10-17",
-"g": [
-"Metropolitan Opera"
-],
-"k": "Feature",
-"o": "Air Mail",
-"h": "The Book Really Wanted to Sing All Along",
-"u": "https://airmail.news/issues/2026-10-17/the-book-really-wanted-to-sing-all-along"
-},
-{
-"d": "2026-10-17",
-"g": [
-"NYU Skirball Center for the Performing Arts"
-],
-"k": "Review",
-"o": "Exeunt NYC",
-"h": "Review: The 4th Witch at NYU Skirball Center",
-"u": "https://exeuntnyc.com/reviews/review-the-4th-witch-at-nyu-skirball-center/"
-},
-{
-"d": "2026-10-17",
-"g": [
-"Park Avenue Armory",
-"Manhattan School of Music",
-"Alarm Will Sound"
-],
-"k": "Review",
-"o": "Sequenza21",
-"h": "Review: Steve Reich’s “Music for 18 Musicians”: Staged Variations at the Park Avenue Armory",
-"u": "https://sequenza21.com/2026/10/review-steve-reichs-music-for-18-musicians-staged-variations-at-the-park-avenue-armory"
-},
-{
-"d": "2026-10-17",
-"g": [
-"Carnegie Hall"
-],
-"k": "Review",
-"o": "Parterre Box",
-"h": "JK, just OK",
-"u": "https://parterre.com/2026/10/17/jk-just-ok/"
 }
 ]

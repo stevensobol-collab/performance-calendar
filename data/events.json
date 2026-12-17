@@ -15348,7 +15348,27 @@
 "n": "see ticket page",
 "c": "T",
 "q": "Q3",
-"g": "The Public Theater"
+"g": "The Public Theater",
+"a": [
+{
+"k": "Review (earlier run)",
+"o": "New York Stage Review",
+"h": "America, Who Hurt You?: The Mental State of the United States",
+"u": "https://nystagereview.com/2026/09/17/america-who-hurt-you-mental-state/"
+},
+{
+"k": "Review (earlier run)",
+"o": "New York Theater",
+"h": "America, Who Hurt You? Review",
+"u": "https://newyorktheater.me/2026/09/17/america-who-hurt-you-review/"
+},
+{
+"k": "News",
+"o": "Playbill",
+"h": "Sarah Jones' America, Who Hurt You? to Get Encore Engagement at Public Theater",
+"u": "https://playbill.com/article/sarah-jones-america-who-hurt-you-to-get-encore-engagement-at-public-theater"
+}
+]
 },
 {
 "k": "r",
@@ -15507,7 +15527,15 @@
 "n": "see ticket page",
 "c": "T",
 "q": "Q1",
-"g": "La MaMa"
+"g": "La MaMa",
+"a": [
+{
+"k": "Review (earlier run)",
+"o": "Culturebot",
+"h": "TOTALLY GROSS",
+"u": "https://www.culturebot.org/2026/04/103929/totally-gross/"
+}
+]
 },
 {
 "k": "r",
@@ -16659,7 +16687,21 @@
 "n": "see ticket page",
 "c": "T",
 "q": "Q3",
-"g": "New Victory Theater"
+"g": "New Victory Theater",
+"a": [
+{
+"k": "Review (earlier run)",
+"o": "British Theatre Guide (Belfast)",
+"h": "The Sorcerer’s Apprentice",
+"u": "https://www.britishtheatreguide.info/reviews/the-sorcerer-s-cityside-retail-26109"
+},
+{
+"k": "Review (earlier run)",
+"o": "Buxton Advertiser (Buxton, UK)",
+"h": "Magic in the air as visually stunning The Sorcerer's Apprentice wows at Buxton Opera House",
+"u": "https://www.buxtonadvertiser.co.uk/news/people/magic-in-the-air-as-visually-stunning-the-sorcerers-apprentice-wows-at-buxton-opera-house-8661108"
+}
+]
 },
 {
 "k": "t",
