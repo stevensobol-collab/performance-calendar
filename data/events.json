@@ -463,6 +463,12 @@
 "o": "Stage and Cinema",
 "h": "Broadway Review: THE ROCKY HORROR SHOW (Roundabout Theatre Company / Studio 54)",
 "u": "https://stageandcinema.com/2026/05/06/rocky-horror-show-review-roundabout/"
+},
+{
+"k": "Review",
+"o": "The New York Times",
+"h": "Review: ‘The Rocky Horror Show’ Rewards Your Sense of Antici…pation",
+"u": "https://www.nytimes.com/2026/04/23/theater/rocky-horror-show-review.html"
 }
 ]
 },
@@ -9909,6 +9915,12 @@
 "u": "https://www.nysun.com/article/the-dead-1904-is-a-feast-for-all-the-senses"
 },
 {
+"k": "Review",
+"o": "Talkin' Broadway",
+"h": "The Dead, 1904",
+"u": "https://www.talkinbroadway.com/page/ob/12_01_26.html"
+},
+{
 "k": "Feature",
 "o": "Playbill",
 "h": "Photos: Step Inside the Return of The Dead, 1904 Off-Broadway",
@@ -12580,7 +12592,15 @@
 "n": "Dec 9 9:30 PM; Dec 12 7:00 PM; Dec 16 7:00 PM; Dec 17 9:30 PM; Dec 19 3:00 PM; Dec 20 7:00 PM",
 "c": "T",
 "q": "Other",
-"g": "The Tank"
+"g": "The Tank",
+"a": [
+{
+"k": "Feature",
+"o": "The Knockturnal",
+"h": "‘Santa Is an A**hole’ Turns Christmas Into a Dark Comedy",
+"u": "https://theknockturnal.com/santa-is-an-ahole-turns-christmas-into-a-dark-comedy/"
+}
+]
 },
 {
 "k": "t",
@@ -12797,6 +12817,12 @@
 "o": "Slippedisc",
 "h": "An adversarial new opera where the audience become lawyers",
 "u": "https://slippedisc.com/2026/12/an-adversarial-new-opera-where-the-audience-become-lawyers/"
+},
+{
+"k": "Review",
+"o": "Berkshire Fine Arts",
+"h": "Allegra and The Cello",
+"u": "https://berkshirefinearts.com/12-14-2026_allegra-and-the-cello.htm"
 }
 ]
 },
@@ -15534,6 +15560,12 @@
 "o": "Culturebot",
 "h": "TOTALLY GROSS",
 "u": "https://www.culturebot.org/2026/04/103929/totally-gross/"
+},
+{
+"k": "Review (earlier run)",
+"o": "The Front Row Center (La MaMa, 2026)",
+"h": "Spider Rabbit",
+"u": "https://thefrontrowcenter.com/2026/03/spider-rabbit/"
 }
 ]
 },
@@ -15982,6 +16014,12 @@
 "o": "Stir (Vancouver)",
 "h": "Review: Circa's Wolf kicks acrobatics into artful hyperspeed",
 "u": "https://www.createastir.ca/articles/wolf-review-the-cultch-york-theatre"
+},
+{
+"k": "Review (earlier run)",
+"o": "Times Union (Jacob's Pillow)",
+"h": "Review: Circa's 'Wolf' turns circus into soaring art",
+"u": "https://www.timesunion.com/theater/article/circa-wolf-review-jacobs-pillow-22357351.php"
 }
 ]
 },
@@ -15996,7 +16034,15 @@
 "n": "7:30 PM each performance; Jan 13 followed by Artists on Artists conversation (Raja Feather Kelly & Andrew Schneider, ~8:50 PM, HERE ticket required)",
 "c": "T",
 "q": "Q1",
-"g": "New York Live Arts – Live Arts Theater"
+"g": "New York Live Arts – Live Arts Theater",
+"a": [
+{
+"k": "Review (earlier run)",
+"o": "The Berkshire Edge (Jacob's Pillow)",
+"h": "DANCE REVIEW: Andrew Schneider at Jacob’s Pillow’s Doris Duke Theatre",
+"u": "https://theberkshireedge.com/dance-review-andrew-schneider-at-jacobs-pillows-doris-duke-theatre/"
+}
+]
 },
 {
 "k": "r",
@@ -16009,7 +16055,15 @@
 "n": "Tue–Sat 7:30 PM; Sun Jan 17 2:00 PM",
 "c": "T",
 "q": "Q3",
-"g": "Lincoln Center – Clark Studio Theater"
+"g": "Lincoln Center – Clark Studio Theater",
+"a": [
+{
+"k": "Review (earlier run)",
+"o": "BioBioChile (Santiago)",
+"h": "Crítica de Teatro: Obra \"Los huesos\" descubre las huellas musicales que esconden vida y muerte",
+"u": "https://www.biobiochile.cl/noticias/artes-y-cultura/teatro/2026/03/21/critica-de-teatro-obra-los-huesos-descubre-las-huellas-musicales-que-esconden-vida-y-muerte.shtml"
+}
+]
 },
 {
 "k": "t",
@@ -16125,6 +16179,12 @@
 "g": "Alice Tully Hall",
 "a": [
 {
+"k": "Review (earlier run)",
+"o": "The Dance Enthusiast (Triskelion Arts)",
+"h": "IMPRESSIONS: 2nd Best Dance Company Reimagines Sleeping Beauty in “Slumber” at Triskelion Arts",
+"u": "https://www.dance-enthusiast.com/features/impressions-reviews/view/2nd-Best-Dance-Company-Slumber-Triskelion-Arts"
+},
+{
 "k": "Preview",
 "o": "Time Out New York",
 "h": "This massive Lincoln Center dance festival returns next month and you can snag tickets for just $5",
@@ -16143,7 +16203,15 @@
 "n": "see ticket page",
 "c": "D",
 "q": "Q1",
-"g": "La MaMa"
+"g": "La MaMa",
+"a": [
+{
+"k": "Review (earlier run)",
+"o": "The Seattle Star (Seattle)",
+"h": "Yokai Yield Yokai: Anima Mundi",
+"u": "https://www.seattlestar.net/2026/02/yokai-yield-yokai-anima-mundi/"
+}
+]
 },
 {
 "k": "r",
@@ -16169,7 +16237,15 @@
 "n": "Maggie Siff weekdays (Jan 13–15, 19–22, 26–29); Lili Taylor weekends (Jan 16–17, 23–24, 30–31); evenings 7:30 PM, weekend matinees 2:00 PM",
 "c": "T",
 "q": "Q1",
-"g": "Polonsky Shakespeare Center"
+"g": "Polonsky Shakespeare Center",
+"a": [
+{
+"k": "Review (earlier run)",
+"o": "MPR News (Minneapolis)",
+"h": "Review: 'Honor, an Artist Lecture by Suzanne Bocanegra starring Lili Taylor' at the Walker",
+"u": "https://www.mprnews.org/story/2024/02/23/review-honor-an-artist-lecture-by-suzanne-bocanegra-starring-lili-taylor-at-the-walker"
+}
+]
 },
 {
 "k": "r",
@@ -16221,7 +16297,15 @@
 "k": "r",
 "s": "2027-01-13",
 "e": "2027-01-17",
-"n": "7:30 PM each performance"
+"n": "7:30 PM each performance",
+"a": [
+{
+"k": "Review (earlier run)",
+"o": "Columbus Underground (Columbus)",
+"h": "Opera Review: Ohio Premiere of Dazzling Operatic Adaptation of 'Old Man and the Sea'",
+"u": "https://columbusunderground.com/opera-review-ohio-premiere-of-dazzling-operatic-adaptation-of-old-man-and-the-sea-rs1/"
+}
+]
 },
 {
 "k": "r",
@@ -16484,7 +16568,21 @@
 "k": "r",
 "s": "2027-01-14",
 "e": "2027-01-17",
-"n": "Thu Jan 14 7:30 PM; Fri Jan 15 7:30 PM; Sat Jan 16 4:00 PM & 9:00 PM"
+"n": "Thu Jan 14 7:30 PM; Fri Jan 15 7:30 PM; Sat Jan 16 4:00 PM & 9:00 PM",
+"a": [
+{
+"k": "Review (earlier run)",
+"o": "Un Fauteuil Pour l'Orchestre (Paris)",
+"h": "Yoroboshi : The Weakling, texte et mise en scène de Satoko Ichihara, au T2G / Festival d’Automne",
+"u": "http://unfauteuilpourlorchestre.com/yoroboshi-the-weakling-texte-et-mise-en-scene-de-satoko-ichihara-au-t2g-festival-dautomne/"
+},
+{
+"k": "Review (earlier run)",
+"o": "Pleins Feux (Paris)",
+"h": "Yoroboshi: The Weakling : des pantins et des hommes",
+"u": "https://revuepleinsfeux.fr/yoroboshi-the-weakling-satoko-ichihara/"
+}
+]
 },
 {
 "k": "r",
@@ -16700,6 +16798,12 @@
 "o": "Buxton Advertiser (Buxton, UK)",
 "h": "Magic in the air as visually stunning The Sorcerer's Apprentice wows at Buxton Opera House",
 "u": "https://www.buxtonadvertiser.co.uk/news/people/magic-in-the-air-as-visually-stunning-the-sorcerers-apprentice-wows-at-buxton-opera-house-8661108"
+},
+{
+"k": "Review (earlier run)",
+"o": "The Stage (Buxton, UK)",
+"h": "The Sorcerer’s Apprentice at Buxton Opera House: nifty illusions",
+"u": "https://www.thestage.co.uk/reviews/the-sorcerers-apprentice-review-buxton-opera-house"
 }
 ]
 },

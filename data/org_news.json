@@ -1,5 +1,25 @@
 [
 {
+"d": "2026-12-17",
+"g": [
+"Carnegie Hall"
+],
+"k": "News",
+"o": "OperaWire",
+"h": "Christmas Night Opera Gala at Carnegie Hall Canceled",
+"u": "https://operawire.com/christmas-night-opera-gala-at-carnegie-hall-canceled/"
+},
+{
+"d": "2026-12-17",
+"g": [
+"Apollo Theater Foundation, Inc."
+],
+"k": "News",
+"o": "The New York Times",
+"h": "At the Apollo, a New Look and a New Chapter",
+"u": "https://www.nytimes.com/2026/12/17/nyregion/apollo-theater-renovation-harlem.html"
+},
+{
 "d": "2026-12-15",
 "g": [
 "Carnegie Hall"
@@ -8,6 +28,16 @@
 "o": "New York Classical Review",
 "h": "Lim’s Mozart series hits its belated stride at Carnegie Hall",
 "u": "https://newyorkclassicalreview.com/2026/12/lims-mozart-series-hits-its-belated-stride-at-carnegie-hall/"
+},
+{
+"d": "2026-12-15",
+"g": [
+"Paul Taylor Dance"
+],
+"k": "Review",
+"o": "The Brooklyn Rail",
+"h": "Joining Hands, Stepping Forward",
+"u": "https://brooklynrail.org/2026/12/dance/joining-hands-stepping-forward/"
 },
 {
 "d": "2026-12-14",
@@ -90,6 +120,16 @@
 "u": "https://seenandheard-international.com/2026/12/parlando-and-harpist-parker-ramsay-blend-history-and-music-in-an-illuminating-concert/"
 },
 {
+"d": "2026-12-12",
+"g": [
+"Pioneer Works"
+],
+"k": "News",
+"o": "TechCrunch",
+"h": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+"u": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/"
+},
+{
 "d": "2026-12-11",
 "g": [
 "Park Avenue Armory"
@@ -138,6 +178,16 @@
 "o": "Cultured",
 "h": "The Met's 28th Art & Artists Gala Raised a Record $5.3 Million in One Night",
 "u": "https://culturedmag.com/article/2026/12/10/parties-metropolitan-museum-of-art-artists-gala-2026/"
+},
+{
+"d": "2026-12-10",
+"g": [
+"Pioneer Works"
+],
+"k": "News",
+"o": "Hyperallergic",
+"h": "Pioneer Works Is Closed Until Further Notice",
+"u": "https://hyperallergic.com/pioneer-works-is-closed-until-further-notice/"
 },
 {
 "d": "2026-12-10",
@@ -539,6 +589,16 @@
 "o": "Resident Advisor",
 "h": "Palantir party at New York venue Pioneer Works prompts staff resignation",
 "u": "https://ra.co/news/86532"
+},
+{
+"d": "2026-12-04",
+"g": [
+"Pioneer Works"
+],
+"k": "News",
+"o": "Hyperallergic",
+"h": "Artists Withdraw Work From Pioneer Works in Protest of Palantir Party",
+"u": "https://hyperallergic.com/artists-withdraw-work-from-pioneer-works-in-protest-of-palantir-party/"
 },
 {
 "d": "2026-12-03",
@@ -2641,68 +2701,5 @@
 "o": "NPR",
 "h": "'Lincoln in the Bardo' takes a distinctly American grief to the Met stage",
 "u": "https://www.npr.org/2026/10/19/nx-s1-6003649/lincoln-bardo-metropolitan-opera-mazzoli-saunders"
-},
-{
-"d": "2026-10-18",
-"g": [
-"Metropolitan Opera"
-],
-"k": "News",
-"o": "AFP (via Malay Mail)",
-"h": "‘Opera for all’: Met Opera banks on giveaways and celebrity buzz to fill seats",
-"u": "https://malaymail.com/news/life/2026/10/18/opera-for-all-met-opera-banks-on-giveaways-and-celebrity-buzz-to-fill-seats/239578"
-},
-{
-"d": "2026-10-18",
-"g": [
-"Park Avenue Armory"
-],
-"k": "Review",
-"o": "Parterre Box",
-"h": "We’re not in Kansas anymore",
-"u": "https://parterre.com/2026/10/18/were-not-in-kansas-anymore/"
-},
-{
-"d": "2026-10-18",
-"g": [
-"Dance Theatre of Harlem, Inc."
-],
-"k": "Review",
-"o": "Rolling Out (Chicago)",
-"h": "Review: What made Dance Theatre of Harlem’s Chicago return spectacular?",
-"u": "https://rollingout.com/2026/10/18/dance-theatre-of-harlem-chicago-return/"
-},
-{
-"d": "2026-10-18",
-"g": [
-"Orpheus Chamber Orchestra, Inc.",
-"Carnegie Hall"
-],
-"k": "Review",
-"o": "New York Classical Review",
-"h": "Orpheus pleases with Mozart, Schumann and new work, all for free at Carnegie",
-"u": "https://newyorkclassicalreview.com/2026/10/orpheus-pleases-with-mozart-schumann-and-new-work-all-for-free-at-carnegie/"
-},
-{
-"d": "2026-10-18",
-"g": [
-"New York City Ballet"
-],
-"k": "Review",
-"o": "Bachtrack",
-"h": "Adrian Danchig-Waring bids farewell to New York City Ballet on his own terms",
-"u": "https://bachtrack.com/review-nycb-adrian-danchig-waring-farewell-four-temperaments-each-in-their-own-time-once-with-you-agon-lincoln-center-new-york-october-2026"
-},
-{
-"d": "2026-10-18",
-"g": [
-"Park Avenue Armory",
-"Manhattan School of Music",
-"Alarm Will Sound"
-],
-"k": "Review",
-"o": "Bachtrack",
-"h": "18 Musicians x 3: Steve Reich at the Park Avenue Armory",
-"u": "https://bachtrack.com/review-reich-music-18-musicians-staged-variations-park-avenue-armory-new-york-october-2026"
 }
 ]
