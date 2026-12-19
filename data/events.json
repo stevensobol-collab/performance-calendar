@@ -15429,6 +15429,12 @@
 "u": "https://www.dance-enthusiast.com/features/view/Netta-Yersushalmy-MOVEMENT-NYU-Skirball"
 },
 {
+"k": "Interview",
+"o": "Claudia Bauer (Substack)",
+"h": "Netta Yerushalmy",
+"u": "https://speakingofdance.substack.com/p/netta-yerushalmy"
+},
+{
 "k": "Preview",
 "o": "Time Out New York",
 "h": "This massive Lincoln Center dance festival returns next month and you can snag tickets for just $5",
@@ -15520,6 +15526,12 @@
 "o": "The Dance Enthusiast (NYU Skirball 2024)",
 "h": "IMPRESSIONS: Netta Yerushalmy's \"MOVEMENT\" at NYU Skirball",
 "u": "https://www.dance-enthusiast.com/features/view/Netta-Yersushalmy-MOVEMENT-NYU-Skirball"
+},
+{
+"k": "Interview",
+"o": "Claudia Bauer (Substack)",
+"h": "Netta Yerushalmy",
+"u": "https://speakingofdance.substack.com/p/netta-yerushalmy"
 },
 {
 "k": "Preview",
@@ -16634,7 +16646,15 @@
 "n": "",
 "c": "M",
 "q": "Q2",
-"g": "Chamber Music Society – Rose Studio"
+"g": "Chamber Music Society – Rose Studio",
+"a": [
+{
+"k": "Interview",
+"o": "Playbill",
+"h": "Gilles Vonsattel on Performing Beethoven's Sonatas at Chamber Music Society of Lincoln Center",
+"u": "https://playbill.com/article/gilles-vonsattel-on-performing-beethovens-sonatas-at-chamber-music-society-of-lincoln-center"
+}
+]
 },
 {
 "k": "t",
@@ -16720,7 +16740,15 @@
 "n": "Jan 15 – Feb 14; see ticket page",
 "c": "T",
 "q": "Q2",
-"g": "St. Ann's Warehouse"
+"g": "St. Ann's Warehouse",
+"a": [
+{
+"k": "Feature",
+"o": "Don Shewey (Substack)",
+"h": "Culture Vulture: Wooster Group panel at Martin Segal Center",
+"u": "https://donshewey.substack.com/p/culture-vulture-wooster-group-panel"
+}
+]
 },
 {
 "k": "r",
@@ -16897,7 +16925,15 @@
 "n": "",
 "c": "M",
 "q": "Q2",
-"g": "Chamber Music Society – Rose Studio"
+"g": "Chamber Music Society – Rose Studio",
+"a": [
+{
+"k": "Interview",
+"o": "Playbill",
+"h": "Gilles Vonsattel on Performing Beethoven's Sonatas at Chamber Music Society of Lincoln Center",
+"u": "https://playbill.com/article/gilles-vonsattel-on-performing-beethovens-sonatas-at-chamber-music-society-of-lincoln-center"
+}
+]
 },
 {
 "k": "t",
