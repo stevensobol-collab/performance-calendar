@@ -1,5 +1,30 @@
 [
 {
+"d": "2026-12-19",
+"g": [
+"Death of Classical"
+],
+"k": "Review",
+"o": "Seen and Heard International",
+"h": "Who stops for Hans Christian Andersen’s little match girl?",
+"u": "https://seenandheard-international.com/2026/12/who-stops-for-hans-christian-andersens-little-match-girl/"
+},
+{
+"d": "2026-12-19",
+"g": [
+"Park Avenue Armory",
+"New York Philharmonic",
+"Juilliard School",
+"Carnegie Hall",
+"Metropolitan Opera",
+"Alarm Will Sound"
+],
+"k": "Feature",
+"o": "New York Classical Review",
+"h": "Top Ten Performances of 2026",
+"u": "https://newyorkclassicalreview.com/2026/12/top-ten-performances-of-2026/"
+},
+{
 "d": "2026-12-18",
 "g": [
 "Apollo Theater Foundation, Inc."
@@ -8,6 +33,16 @@
 "o": "TheGrio",
 "h": "Showtime: Apollo Theater ready for grand reopening after $80 million renovation",
 "u": "https://thegrio.com/2026/12/18/apollo-theater-80-million-renovations/"
+},
+{
+"d": "2026-12-18",
+"g": [
+"Brooklyn Academy of Music"
+],
+"k": "News",
+"o": "Playbill",
+"h": "Kyle Sircus, Steven Showalter Join Brooklyn Academy of Music Leadership Team",
+"u": "https://playbill.com/article/kyle-sircus-steven-showalter-join-brooklyn-academy-of-music-leadership-team"
 },
 {
 "d": "2026-12-18",
@@ -1198,6 +1233,16 @@
 "o": "New York Theatre Guide",
 "h": "St. Ann's Warehouse sets spring 2027 season",
 "u": "https://www.newyorktheatreguide.com/theatre-news/news/st-anns-warehouse-sets-spring-2027-season"
+},
+{
+"d": "2026-11-17",
+"g": [
+"Snug Harbor Cultural Center"
+],
+"k": "News",
+"o": "Staten Island Advance (silive.com)",
+"h": "She brings a bold vision for Snug Harbor: Laurie Cumbo named new president and CEO of the North Shore cultural center",
+"u": "https://www.silive.com/news/2026/11/she-brings-a-bold-vision-for-snug-harbor-laurie-cumbo-named-new-president-and-ceo-of-the-north-shore-cultural-center.html"
 },
 {
 "d": "2026-11-17",
@@ -2565,85 +2610,5 @@
 "o": "New York Theatre Guide",
 "h": "'The Curious Case of Benjamin Button' Off-Broadway review — classic short story gets a folksy musical twist",
 "u": "https://www.newyorktheatreguide.com/reviews/the-curious-case-of-benjamin-button-off-broadway-review"
-},
-{
-"d": "2026-10-20",
-"g": [
-"Metropolitan Opera"
-],
-"k": "Review",
-"o": "The New York Times",
-"h": "‘Lincoln in the Bardo’ Review: From Book to Opera at the Met",
-"u": "https://www.nytimes.com/2026/10/20/arts/music/lincoln-in-the-bardo-met-opera-review.html"
-},
-{
-"d": "2026-10-20",
-"g": [
-"Metropolitan Opera"
-],
-"k": "Review",
-"o": "BroadwayWorld",
-"h": "Review: Mazzoli/Vavrek LINCOLN Is Alive and Well at Met World Premiere under Nezet-Seguin",
-"u": "https://www.broadwayworld.com/bwwopera/article/Review-MazzoliVavrek-LINCOLN-Is-Alive-and-Well-at-Met-World-Premiere-under-Nezet-Seguin-20261020"
-},
-{
-"d": "2026-10-20",
-"g": [
-"Dance Theatre of Harlem, Inc."
-],
-"k": "Review",
-"o": "BroadwayWorld",
-"h": "Review: Dance Theatre of Harlem's FIREBIRD at The Auditorium",
-"u": "https://www.broadwayworld.com/chicago/article/Review-Dance-Theatre-of-Harlems-FIREBIRD-at-The-Auditorium-20261020"
-},
-{
-"d": "2026-10-20",
-"g": [
-"Metropolitan Opera"
-],
-"k": "Review",
-"o": "Bachtrack",
-"h": "Lincoln in the Bardo: a spectacularly spooky world premiere at the Met",
-"u": "https://bachtrack.com/review-mazzoli-lincoln-in-the-bardo-blain-cruz-mattei-metropolitan-opera-new-york-october-2026"
-},
-{
-"d": "2026-10-20",
-"g": [
-"New York Philharmonic"
-],
-"k": "Review",
-"o": "Bachtrack (Berlin)",
-"h": "Großes Schauspiel: Mahlers Fünfte mit Gustavo Dudamel und den New York Philharmonic",
-"u": "https://bachtrack.com/de_DE/kritik-mahler-leon-dudamel-new-york-philharmonic-philharmonie-berlin-oktober-2026"
-},
-{
-"d": "2026-10-20",
-"g": [
-"Metropolitan Opera"
-],
-"k": "News",
-"o": "The New York Times",
-"h": "Dua Lipa Among Famous Faces at Met Opera’s ‘Lincoln in the Bardo’ Premiere",
-"u": "https://www.nytimes.com/2026/10/20/style/met-opera-lincoln-bardo-premiere.html"
-},
-{
-"d": "2026-10-20",
-"g": [
-"Park Avenue Armory"
-],
-"k": "News",
-"o": "New York Theatre Guide",
-"h": "Daniel Kaluuya and more featured in Park Avenue Armory's 2027 season",
-"u": "https://www.newyorktheatreguide.com/theatre-news/news/daniel-kaluuya-and-more-featured-in-park-avenue-armorys-2027-season"
-},
-{
-"d": "2026-10-20",
-"g": [
-"Public Theater"
-],
-"k": "Feature",
-"o": "Time Out New York",
-"h": "Benjamin Button comes to another new life—as a musical",
-"u": "https://www.timeout.com/newyork/news/benjamin-button-comes-to-another-new-lifeas-a-musical-102026"
 }
 ]
