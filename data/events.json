@@ -16106,7 +16106,15 @@
 "n": "",
 "c": "O",
 "q": "Q1",
-"g": "Metropolitan Opera House"
+"g": "Metropolitan Opera House",
+"a": [
+{
+"k": "News",
+"o": "Parterre Box",
+"h": "Hanky panky",
+"u": "https://parterre.com/2026/12/15/hanky-panky/"
+}
+]
 },
 {
 "k": "t",
@@ -16348,6 +16356,12 @@
 "o": "The Seattle Star (Seattle)",
 "h": "Yokai Yield Yokai: Anima Mundi",
 "u": "https://www.seattlestar.net/2026/02/yokai-yield-yokai-anima-mundi/"
+},
+{
+"k": "Feature",
+"o": "Marcie Sillman (Substack)",
+"h": "It's The Process, Stupid!",
+"u": "https://marciesillman.substack.com/p/its-the-process-stupid"
 }
 ]
 },
@@ -16887,7 +16901,15 @@
 "n": "Fri Jan 15 8:00 PM; Sat Jan 16 4:30 PM & 8:00 PM",
 "c": "D",
 "q": "Q1",
-"g": "New York Live Arts – Live Arts Theater"
+"g": "New York Live Arts – Live Arts Theater",
+"a": [
+{
+"k": "Interview",
+"o": "Monaco Life",
+"h": "Interview: Raja Feather Kelly on creating culture, finding community and making his own rules",
+"u": "https://monacolife.net/interview-raja-feather-kelly-on-creating-culture-finding-community-and-making-his-own-rules/"
+}
+]
 },
 {
 "k": "r",
@@ -17177,7 +17199,15 @@
 "n": "",
 "c": "O",
 "q": "Q1",
-"g": "Metropolitan Opera House"
+"g": "Metropolitan Opera House",
+"a": [
+{
+"k": "News",
+"o": "Parterre Box",
+"h": "Hanky panky",
+"u": "https://parterre.com/2026/12/15/hanky-panky/"
+}
+]
 },
 {
 "k": "t",
@@ -17533,6 +17563,12 @@
 "g": "Alice Tully Hall",
 "a": [
 {
+"k": "Interview",
+"o": "Dance Art Journal",
+"h": "Shamel Pitts on new work Marks of RED",
+"u": "https://danceartjournal.com/2026/03/25/shamel-pitts-on-new-work-marks-of-red/"
+},
+{
 "k": "Feature",
 "o": "Dance Magazine",
 "h": "Shamel Pitts Imagines—and Creates—New Futures for Dance",
@@ -17559,6 +17595,12 @@
 "n": "",
 "g": "Lincoln Center – other spaces",
 "a": [
+{
+"k": "Interview",
+"o": "Dance Art Journal",
+"h": "Shamel Pitts on new work Marks of RED",
+"u": "https://danceartjournal.com/2026/03/25/shamel-pitts-on-new-work-marks-of-red/"
+},
 {
 "k": "Feature",
 "o": "Dance Magazine",
@@ -17679,6 +17721,12 @@
 "g": "Alice Tully Hall",
 "a": [
 {
+"k": "Interview",
+"o": "Dance Art Journal",
+"h": "Shamel Pitts on new work Marks of RED",
+"u": "https://danceartjournal.com/2026/03/25/shamel-pitts-on-new-work-marks-of-red/"
+},
+{
 "k": "Feature",
 "o": "Dance Magazine",
 "h": "Shamel Pitts Imagines—and Creates—New Futures for Dance",
@@ -17705,6 +17753,12 @@
 "n": "",
 "g": "Lincoln Center – other spaces",
 "a": [
+{
+"k": "Interview",
+"o": "Dance Art Journal",
+"h": "Shamel Pitts on new work Marks of RED",
+"u": "https://danceartjournal.com/2026/03/25/shamel-pitts-on-new-work-marks-of-red/"
+},
 {
 "k": "Feature",
 "o": "Dance Magazine",
@@ -17743,7 +17797,15 @@
 "n": "see ticket page",
 "c": "D",
 "q": "Q2",
-"g": "David H. Koch Theater"
+"g": "David H. Koch Theater",
+"a": [
+{
+"k": "Preview",
+"o": "Dance Magazine",
+"h": "2026–27 Season Preview: 23 Shows Marked on Our Contributors' Calendars",
+"u": "https://dancemagazine.com/dance-season-preview-2026-2027/"
+}
+]
 },
 {
 "k": "r",
@@ -17899,7 +17961,15 @@
 "n": "",
 "c": "O",
 "q": "Q1",
-"g": "Metropolitan Opera House"
+"g": "Metropolitan Opera House",
+"a": [
+{
+"k": "News",
+"o": "Parterre Box",
+"h": "Hanky panky",
+"u": "https://parterre.com/2026/12/15/hanky-panky/"
+}
+]
 },
 {
 "k": "t",
@@ -18654,7 +18724,15 @@
 "n": "",
 "c": "O",
 "q": "Q1",
-"g": "Metropolitan Opera House"
+"g": "Metropolitan Opera House",
+"a": [
+{
+"k": "News",
+"o": "Parterre Box",
+"h": "Hanky panky",
+"u": "https://parterre.com/2026/12/15/hanky-panky/"
+}
+]
 },
 {
 "k": "t",
@@ -18967,7 +19045,15 @@
 "n": "",
 "c": "O",
 "q": "Q1",
-"g": "Metropolitan Opera House"
+"g": "Metropolitan Opera House",
+"a": [
+{
+"k": "News",
+"o": "Parterre Box",
+"h": "Hanky panky",
+"u": "https://parterre.com/2026/12/15/hanky-panky/"
+}
+]
 },
 {
 "k": "r",
@@ -19593,7 +19679,15 @@
 "n": "",
 "c": "O",
 "q": "Q1",
-"g": "Metropolitan Opera House"
+"g": "Metropolitan Opera House",
+"a": [
+{
+"k": "News",
+"o": "Parterre Box",
+"h": "Hanky panky",
+"u": "https://parterre.com/2026/12/15/hanky-panky/"
+}
+]
 },
 {
 "k": "t",
@@ -29209,7 +29303,15 @@
 "n": "",
 "c": "O",
 "q": "Q1",
-"g": "Metropolitan Opera House"
+"g": "Metropolitan Opera House",
+"a": [
+{
+"k": "News",
+"o": "Parterre Box",
+"h": "Hanky panky",
+"u": "https://parterre.com/2026/12/15/hanky-panky/"
+}
+]
 },
 {
 "k": "t",
@@ -30276,7 +30378,15 @@
 "n": "",
 "c": "O",
 "q": "Q1",
-"g": "Metropolitan Opera House"
+"g": "Metropolitan Opera House",
+"a": [
+{
+"k": "News",
+"o": "Parterre Box",
+"h": "Hanky panky",
+"u": "https://parterre.com/2026/12/15/hanky-panky/"
+}
+]
 },
 {
 "k": "t",
@@ -30640,7 +30750,15 @@
 "n": "",
 "c": "O",
 "q": "Q1",
-"g": "Metropolitan Opera House"
+"g": "Metropolitan Opera House",
+"a": [
+{
+"k": "News",
+"o": "Parterre Box",
+"h": "Hanky panky",
+"u": "https://parterre.com/2026/12/15/hanky-panky/"
+}
+]
 },
 {
 "k": "t",
@@ -31311,7 +31429,15 @@
 "n": "",
 "c": "O",
 "q": "Q1",
-"g": "Metropolitan Opera House"
+"g": "Metropolitan Opera House",
+"a": [
+{
+"k": "News",
+"o": "Parterre Box",
+"h": "Hanky panky",
+"u": "https://parterre.com/2026/12/15/hanky-panky/"
+}
+]
 },
 {
 "k": "t",
@@ -31871,7 +31997,15 @@
 "n": "",
 "c": "O",
 "q": "Q1",
-"g": "Metropolitan Opera House"
+"g": "Metropolitan Opera House",
+"a": [
+{
+"k": "News",
+"o": "Parterre Box",
+"h": "Hanky panky",
+"u": "https://parterre.com/2026/12/15/hanky-panky/"
+}
+]
 },
 {
 "o": "New York Philharmonic",
@@ -32688,7 +32822,15 @@
 "n": "",
 "c": "O",
 "q": "Q1",
-"g": "Metropolitan Opera House"
+"g": "Metropolitan Opera House",
+"a": [
+{
+"k": "News",
+"o": "Parterre Box",
+"h": "Hanky panky",
+"u": "https://parterre.com/2026/12/15/hanky-panky/"
+}
+]
 },
 {
 "k": "t",
