@@ -181,6 +181,17 @@
 {
 "d": "2026-12-17",
 "g": [
+"Orpheus Chamber Orchestra, Inc.",
+"92nd Street Y"
+],
+"k": "Review",
+"o": "Bachtrack",
+"h": "Orpheus and McGill deliver luminous Mozart at New York's 92nd Street Y",
+"u": "https://bachtrack.com/review-mcgill-orpheus-chamber-orchestra-92ny-new-york-december-2026"
+},
+{
+"d": "2026-12-17",
+"g": [
 "Park Avenue Armory"
 ],
 "k": "Review",
@@ -279,6 +290,16 @@
 "o": "New York Stage Review",
 "h": "Wild Rose: Country Jukebox Musical Will Make You Kick Up Your Heels",
 "u": "https://nystagereview.com/2026/12/14/wild-rose-country-jukebox-musical-will-make-you-kick-up-your-heels/"
+},
+{
+"d": "2026-12-14",
+"g": [
+"Chamber Music Society of Lincoln Center, Inc."
+],
+"k": "Review",
+"o": "Third Coast Review (Chicago)",
+"h": "Review: Chamber Music Society of Lincoln Center Continues Its Mastery of the Brandenburg Concertos at Harris Theater",
+"u": "https://thirdcoastreview.com/music/2026/12/14/review-cms-brandenburgs-26"
 },
 {
 "d": "2026-12-14",
@@ -2550,46 +2571,5 @@
 "o": "Bachtrack",
 "h": "Paquita and Petite Mort find lasting appeal at American Ballet Theatre",
 "u": "https://bachtrack.com/review-american-ballet-theatre-paquita-petite-mort-petal-lincoln-center-new-york-october-2026"
-},
-{
-"d": "2026-10-23",
-"g": [
-"Roundabout Theatre Company, Inc."
-],
-"k": "Review",
-"o": "Exeunt NYC",
-"h": "Review: The Imaginary Invalid at Todd Haimes Theatre",
-"u": "https://exeuntnyc.com/reviews/review-the-imaginary-invalid-at-todd-haimes-theatre/"
-},
-{
-"d": "2026-10-23",
-"g": [
-"Metropolitan Opera"
-],
-"k": "Review",
-"o": "I Care If You Listen",
-"h": "Review: \"Lincoln in the Bardo\" at The Metropolitan Opera",
-"u": "https://icareifyoulisten.com/2026/10/review-lincoln-in-the-bardo-at-the-metropolitan-opera/"
-},
-{
-"d": "2026-10-23",
-"g": [
-"Carnegie Hall",
-"Bang on a Can"
-],
-"k": "Review",
-"o": "New York Classical Review",
-"h": "Carnegie serves up exhilarating Steve Reich feast, with no slowing down at 90",
-"u": "https://newyorkclassicalreview.com/2026/10/carnegie-serves-up-exhilarating-steve-reich-feast-with-no-slowing-down-at-90/"
-},
-{
-"d": "2026-10-23",
-"g": [
-"Metropolitan Opera"
-],
-"k": "Review",
-"o": "Parterre Box",
-"h": "A little slice of death",
-"u": "https://parterre.com/2026/10/23/a-little-slice-of-death/"
 }
 ]
