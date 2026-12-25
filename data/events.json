@@ -14144,6 +14144,12 @@
 "u": "https://stageandcinema.com/2026/12/19/les-ballets-trockadero-de-monte-carlo-joyce-theater-review/"
 },
 {
+"k": "Review",
+"o": "DanceView Times",
+"h": "Serious Fun",
+"u": "https://www.danceviewtimes.net/serious-fun/"
+},
+{
 "k": "Feature",
 "o": "Dance Magazine",
 "h": "After a History-Making 31 Years, Robert Carter Bids Farewell to the Trocks",
@@ -15320,6 +15326,18 @@
 "g": "Metropolitan Opera House",
 "a": [
 {
+"k": "Feature",
+"o": "Playbill",
+"h": "Puccini's 'Girl of the Golden West' Returns to the Metropolitan Opera",
+"u": "https://playbill.com/article/puccinis-girl-of-the-golden-west-returns-to-the-metropolitan-opera"
+},
+{
+"k": "Feature",
+"o": "Playbill",
+"h": "Get a 1st Look at La Fanciulla del West at the Metropolitan Opera",
+"u": "https://playbill.com/article/get-a-1st-look-at-la-fanciulla-del-west-at-the-metropolitan-opera"
+},
+{
 "k": "Preview",
 "o": "The Epoch Times",
 "h": "High Notes and Decrescendos: More Great Opera at the Met",
@@ -15493,10 +15511,22 @@
 "g": "Metropolitan Opera House",
 "a": [
 {
+"k": "Feature",
+"o": "Playbill",
+"h": "Puccini's 'Girl of the Golden West' Returns to the Metropolitan Opera",
+"u": "https://playbill.com/article/puccinis-girl-of-the-golden-west-returns-to-the-metropolitan-opera"
+},
+{
 "k": "Preview",
 "o": "The Epoch Times",
 "h": "High Notes and Decrescendos: More Great Opera at the Met",
 "u": "https://www.theepochtimes.com/bright/high-notes-and-decrescendos-more-great-opera-at-the-met-6068296"
+},
+{
+"k": "Preview",
+"o": "Parterre Box",
+"h": "Next season I'm excited for La fanciulla del West",
+"u": "https://parterre.com/2026/09/01/next-season-im-excited-for-la-fanciulla-del-west/"
 }
 ]
 },
@@ -15710,7 +15740,21 @@
 "n": "opens Jan 17; performances through Mar 7",
 "c": "T",
 "q": "Q3",
-"g": "New York City Center"
+"g": "New York City Center",
+"a": [
+{
+"k": "News",
+"o": "Playbill",
+"h": "Patti LuPone Will Return to the New York Stage in Full Gallop",
+"u": "https://playbill.com/article/patti-lupone-will-return-to-the-new-york-stage-in-full-gallop"
+},
+{
+"k": "News",
+"o": "New York Theatre Guide",
+"h": "Patti LuPone to perform Off-Broadway solo show 'Full Gallop' this winter",
+"u": "https://www.newyorktheatreguide.com/theatre-news/news/patti-lupone-to-perform-off-broadway-solo-show-full-gallop-this-winter"
+}
+]
 },
 {
 "k": "r",
@@ -15766,10 +15810,22 @@
 "g": "Metropolitan Opera House",
 "a": [
 {
+"k": "Feature",
+"o": "Playbill",
+"h": "Puccini's 'Girl of the Golden West' Returns to the Metropolitan Opera",
+"u": "https://playbill.com/article/puccinis-girl-of-the-golden-west-returns-to-the-metropolitan-opera"
+},
+{
 "k": "Preview",
 "o": "The Epoch Times",
 "h": "High Notes and Decrescendos: More Great Opera at the Met",
 "u": "https://www.theepochtimes.com/bright/high-notes-and-decrescendos-more-great-opera-at-the-met-6068296"
+},
+{
+"k": "Preview",
+"o": "Parterre Box",
+"h": "Next season I'm excited for La fanciulla del West",
+"u": "https://parterre.com/2026/09/01/next-season-im-excited-for-la-fanciulla-del-west/"
 }
 ]
 },
@@ -16218,6 +16274,12 @@
 "o": "Times Union (Jacob's Pillow)",
 "h": "Review: Circa's 'Wolf' turns circus into soaring art",
 "u": "https://www.timesunion.com/theater/article/circa-wolf-review-jacobs-pillow-22357351.php"
+},
+{
+"k": "Review (earlier run)",
+"o": "The Guardian (Edinburgh)",
+"h": "Circa: Wolf review – snarling, sexy circus show is wildly entertaining",
+"u": "https://www.theguardian.com/stage/2025/aug/10/circa-wolf-review-sunderbelly-circus-hub-on-the-meadows-edinburgh"
 }
 ]
 },
@@ -16577,10 +16639,22 @@
 "g": "Metropolitan Opera House",
 "a": [
 {
+"k": "Feature",
+"o": "Playbill",
+"h": "Puccini's 'Girl of the Golden West' Returns to the Metropolitan Opera",
+"u": "https://playbill.com/article/puccinis-girl-of-the-golden-west-returns-to-the-metropolitan-opera"
+},
+{
 "k": "Preview",
 "o": "The Epoch Times",
 "h": "High Notes and Decrescendos: More Great Opera at the Met",
 "u": "https://www.theepochtimes.com/bright/high-notes-and-decrescendos-more-great-opera-at-the-met-6068296"
+},
+{
+"k": "Preview",
+"o": "Parterre Box",
+"h": "Next season I'm excited for La fanciulla del West",
+"u": "https://parterre.com/2026/09/01/next-season-im-excited-for-la-fanciulla-del-west/"
 }
 ]
 },
@@ -17465,10 +17539,22 @@
 "g": "Metropolitan Opera House",
 "a": [
 {
+"k": "Feature",
+"o": "Playbill",
+"h": "Puccini's 'Girl of the Golden West' Returns to the Metropolitan Opera",
+"u": "https://playbill.com/article/puccinis-girl-of-the-golden-west-returns-to-the-metropolitan-opera"
+},
+{
 "k": "Preview",
 "o": "The Epoch Times",
 "h": "High Notes and Decrescendos: More Great Opera at the Met",
 "u": "https://www.theepochtimes.com/bright/high-notes-and-decrescendos-more-great-opera-at-the-met-6068296"
+},
+{
+"k": "Preview",
+"o": "Parterre Box",
+"h": "Next season I'm excited for La fanciulla del West",
+"u": "https://parterre.com/2026/09/01/next-season-im-excited-for-la-fanciulla-del-west/"
 }
 ]
 },
@@ -17927,10 +18013,22 @@
 "g": "Metropolitan Opera House",
 "a": [
 {
+"k": "Feature",
+"o": "Playbill",
+"h": "Puccini's 'Girl of the Golden West' Returns to the Metropolitan Opera",
+"u": "https://playbill.com/article/puccinis-girl-of-the-golden-west-returns-to-the-metropolitan-opera"
+},
+{
 "k": "Preview",
 "o": "The Epoch Times",
 "h": "High Notes and Decrescendos: More Great Opera at the Met",
 "u": "https://www.theepochtimes.com/bright/high-notes-and-decrescendos-more-great-opera-at-the-met-6068296"
+},
+{
+"k": "Preview",
+"o": "Parterre Box",
+"h": "Next season I'm excited for La fanciulla del West",
+"u": "https://parterre.com/2026/09/01/next-season-im-excited-for-la-fanciulla-del-west/"
 }
 ]
 },
@@ -18645,10 +18743,22 @@
 "g": "Metropolitan Opera House",
 "a": [
 {
+"k": "Feature",
+"o": "Playbill",
+"h": "Puccini's 'Girl of the Golden West' Returns to the Metropolitan Opera",
+"u": "https://playbill.com/article/puccinis-girl-of-the-golden-west-returns-to-the-metropolitan-opera"
+},
+{
 "k": "Preview",
 "o": "The Epoch Times",
 "h": "High Notes and Decrescendos: More Great Opera at the Met",
 "u": "https://www.theepochtimes.com/bright/high-notes-and-decrescendos-more-great-opera-at-the-met-6068296"
+},
+{
+"k": "Preview",
+"o": "Parterre Box",
+"h": "Next season I'm excited for La fanciulla del West",
+"u": "https://parterre.com/2026/09/01/next-season-im-excited-for-la-fanciulla-del-west/"
 }
 ]
 },
@@ -19292,10 +19402,22 @@
 "g": "Metropolitan Opera House",
 "a": [
 {
+"k": "Feature",
+"o": "Playbill",
+"h": "Puccini's 'Girl of the Golden West' Returns to the Metropolitan Opera",
+"u": "https://playbill.com/article/puccinis-girl-of-the-golden-west-returns-to-the-metropolitan-opera"
+},
+{
 "k": "Preview",
 "o": "The Epoch Times",
 "h": "High Notes and Decrescendos: More Great Opera at the Met",
 "u": "https://www.theepochtimes.com/bright/high-notes-and-decrescendos-more-great-opera-at-the-met-6068296"
+},
+{
+"k": "Preview",
+"o": "Parterre Box",
+"h": "Next season I'm excited for La fanciulla del West",
+"u": "https://parterre.com/2026/09/01/next-season-im-excited-for-la-fanciulla-del-west/"
 }
 ]
 },
@@ -20025,10 +20147,22 @@
 "g": "Metropolitan Opera House",
 "a": [
 {
+"k": "Feature",
+"o": "Playbill",
+"h": "Puccini's 'Girl of the Golden West' Returns to the Metropolitan Opera",
+"u": "https://playbill.com/article/puccinis-girl-of-the-golden-west-returns-to-the-metropolitan-opera"
+},
+{
 "k": "Preview",
 "o": "The Epoch Times",
 "h": "High Notes and Decrescendos: More Great Opera at the Met",
 "u": "https://www.theepochtimes.com/bright/high-notes-and-decrescendos-more-great-opera-at-the-met-6068296"
+},
+{
+"k": "Preview",
+"o": "Parterre Box",
+"h": "Next season I'm excited for La fanciulla del West",
+"u": "https://parterre.com/2026/09/01/next-season-im-excited-for-la-fanciulla-del-west/"
 }
 ]
 },

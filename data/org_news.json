@@ -20,6 +20,31 @@
 "u": "https://nitelifeexchange.com/it-was-a-cool-yule-with-the-jazz-at-lincoln-center-orchestra-in-big-band-holidays"
 },
 {
+"d": "2026-12-23",
+"g": [
+"Apollo Theater Foundation, Inc."
+],
+"k": "News",
+"o": "Secret NYC",
+"h": "After an 18-month hiatus, Harlem's Apollo Theater reveals its $80 million renovation before live shows return in spring 2027",
+"u": "https://secretnyc.co/apollo-theater-harlem-80-million-renovation-reopening/"
+},
+{
+"d": "2026-12-23",
+"g": [
+"Public Theater",
+"Roundabout Theatre Company, Inc.",
+"Vivian Beaumont Theater, Inc.",
+"Brooklyn Academy of Music",
+"Second Stage Theatre",
+"Home for Contemporary Theatre (HERE)"
+],
+"k": "Feature",
+"o": "New York Theater",
+"h": "10 Big Theater Stories of 2026",
+"u": "https://newyorktheater.me/2026/12/23/10-big-theater-stories-of-2026/"
+},
+{
 "d": "2026-12-22",
 "g": [
 "Carnegie Hall"
@@ -231,6 +256,20 @@
 {
 "d": "2026-12-17",
 "g": [
+"Irish Repertory Theatre",
+"Vivian Beaumont Theater, Inc.",
+"Roundabout Theatre Company, Inc.",
+"Playwrights Horizons, Inc.",
+"Public Theater"
+],
+"k": "Feature",
+"o": "TheaterMania",
+"h": "The 5 Best Off-Broadway Shows of 2026",
+"u": "https://www.theatermania.com/news/the-5-best-off-broadway-shows-of-2026_1862306/"
+},
+{
+"d": "2026-12-17",
+"g": [
 "Orpheus Chamber Orchestra, Inc.",
 "92nd Street Y"
 ],
@@ -248,6 +287,16 @@
 "o": "This Week in New York",
 "h": "MARINA ABRAMOVIĆ’S PRESENT (AND PAST): BALKAN EROTIC EPIC AT PARK AVE. ARMORY",
 "u": "https://twi-ny.com/2026/12/17/marina-abramovic-balkan-erotic-epic-park-ave-armory/"
+},
+{
+"d": "2026-12-17",
+"g": [
+"Carnegie Hall"
+],
+"k": "Review",
+"o": "Bachtrack",
+"h": "Handel resounds with Erin Morley and Jakub Józef Orliński at Carnegie Hall",
+"u": "https://bachtrack.com/review-handel-morley-orlinski-new-york-baroque-inc-carnegie-hall-december-2026"
 },
 {
 "d": "2026-12-17",
@@ -370,6 +419,19 @@
 "o": "New York Theater",
 "h": "The Heart Review",
 "u": "https://newyorktheater.me/2026/12/13/the-heart-review/"
+},
+{
+"d": "2026-12-13",
+"g": [
+"Joyce Theater Foundation, Inc.",
+"New York City Ballet",
+"American Ballet Theatre",
+"Asia Society"
+],
+"k": "Feature",
+"o": "Marina Harss (Substack)",
+"h": "Dance in 2026: A few of my favorite things",
+"u": "https://marinaharss.substack.com/p/dance-in-2026-a-few-of-my-favorite"
 },
 {
 "d": "2026-12-13",
@@ -580,6 +642,16 @@
 "o": "TheaterMania",
 "h": "Review: Balkan Erotic Epic, Marina Abramović’s Grand Fertility Rite",
 "u": "https://www.theatermania.com/news/review-balkan-erotic-epic-marina-abramovics-grand-fertility-rite_1861614/"
+},
+{
+"d": "2026-12-09",
+"g": [
+"Pioneer Works"
+],
+"k": "News",
+"o": "DJ Mag",
+"h": "Pioneer Works faces artist boycott after renting venue out for Palantir party",
+"u": "https://djmag.com/news/pioneer-works-faces-artist-boycott-after-renting-venue-out-palantir-party"
 },
 {
 "d": "2026-12-09",
@@ -825,12 +897,32 @@
 {
 "d": "2026-12-07",
 "g": [
+"Pioneer Works"
+],
+"k": "News",
+"o": "Stereogum",
+"h": "Cleo Reed, Kelly Moran, & More Artists Protest Pioneer Works After Palantir Party",
+"u": "https://stereogum.com/2529835/cleo-reed-kelly-moran-more-artists-protest-pioneer-works-after-palantir-party/news"
+},
+{
+"d": "2026-12-07",
+"g": [
 "Apollo Theater Foundation, Inc."
 ],
 "k": "News",
 "o": "AllHipHop",
 "h": "Apollo Theater Gives Harlem A First Look Inside With DJ Battles Outside",
 "u": "https://allhiphop.com/news/apollo-theater-gives-harlem-a-first-look-inside-with-dj-battles-outside"
+},
+{
+"d": "2026-12-06",
+"g": [
+"Pioneer Works"
+],
+"k": "News",
+"o": "Complex",
+"h": "Pioneer Works Loses Multiple Gigs and Book Fair After Hosting Palantir's Holiday Party",
+"u": "https://www.complex.com/pop-culture/a/markelibert/pioneer-works-palantir-party-fallout"
 },
 {
 "d": "2026-12-06",
@@ -2611,25 +2703,5 @@
 "o": "The New York Times",
 "h": "How Does Abe Lincoln Sound? In ‘Lincoln in the Bardo,’ Ugly, Honest, Cathartic",
 "u": "https://www.nytimes.com/2026/10/26/arts/music/lincoln-in-the-bardo-mazzoli-portait-of-lincoln-in-sound.html"
-},
-{
-"d": "2026-10-25",
-"g": [
-"Roundabout Theatre Company, Inc."
-],
-"k": "Review",
-"o": "amNY",
-"h": "‘The Imaginary Invalid’ has a prescription for everything but laughter",
-"u": "https://www.amny.com/news/the-imaginary-invalid-prescription-not-laughter/"
-},
-{
-"d": "2026-10-25",
-"g": [
-"American Ballet Theatre"
-],
-"k": "Review",
-"o": "Bachtrack",
-"h": "Paquita and Petite Mort find lasting appeal at American Ballet Theatre",
-"u": "https://bachtrack.com/review-american-ballet-theatre-paquita-petite-mort-petal-lincoln-center-new-york-october-2026"
 }
 ]
