@@ -55,6 +55,31 @@
 "u": "https://seenandheard-international.com/2026/12/everything-flows-conrad-taos-meditative-turn-at-carnegie-hall/"
 },
 {
+"d": "2026-12-22",
+"g": [
+"New York City Ballet",
+"New York Live Arts",
+"Brooklyn Academy of Music",
+"Joyce Theater Foundation, Inc."
+],
+"k": "Feature",
+"o": "Fjord Review",
+"h": "Best of Dance 2026 Part Two",
+"u": "https://fjordreview.com/blogs/all/best-of-dance-2026-part-two"
+},
+{
+"d": "2026-12-22",
+"g": [
+"New York City Ballet",
+"American Ballet Theatre",
+"Joyce Theater Foundation, Inc."
+],
+"k": "Feature",
+"o": "Fjord Review",
+"h": "Best of Dance 2026",
+"u": "https://fjordreview.com/blogs/all/best-of-dance-2026"
+},
+{
 "d": "2026-12-21",
 "g": [
 "Apollo Theater Foundation, Inc."
@@ -339,6 +364,18 @@
 "o": "New York Classical Review",
 "h": "The stars come out with MasterVoices for a Handel feast at Carnegie",
 "u": "https://newyorkclassicalreview.com/2026/12/the-stars-come-out-with-mastervoices-for-a-handel-feast-at-carnegie/"
+},
+{
+"d": "2026-12-16",
+"g": [
+"Public Theater",
+"Roundabout Theatre Company, Inc.",
+"New York City Center"
+],
+"k": "Feature",
+"o": "New York Theatre Guide",
+"h": "The best theatre of 2026",
+"u": "https://www.newyorktheatreguide.com/theatre-news/news/the-best-theatre-of-2026"
 },
 {
 "d": "2026-12-16",
@@ -2683,25 +2720,5 @@
 "o": "Spark Hamptons",
 "h": "The Apollo Brought Harlem to the Hamptons for a Weekend, and the Marquee Money Followed",
 "u": "https://sparkhamptons.com/2026/10/27/the-apollo-brought-harlem-to-the-hamptons-for-a-weekend-and-the-marquee-money-followed/hamptons"
-},
-{
-"d": "2026-10-26",
-"g": [
-"New 42nd Street"
-],
-"k": "News",
-"o": "Broadway News",
-"h": "New 42 and TDF partner to expand theater access program for New York City Housing Authority residents",
-"u": "https://www.broadwaynews.com/new-42-and-tdf-partner-to-expand-theater-access-program-for-new-york-city-housing-authority-residents/"
-},
-{
-"d": "2026-10-26",
-"g": [
-"Metropolitan Opera"
-],
-"k": "Feature",
-"o": "The New York Times",
-"h": "How Does Abe Lincoln Sound? In ‘Lincoln in the Bardo,’ Ugly, Honest, Cathartic",
-"u": "https://www.nytimes.com/2026/10/26/arts/music/lincoln-in-the-bardo-mazzoli-portait-of-lincoln-in-sound.html"
 }
 ]
