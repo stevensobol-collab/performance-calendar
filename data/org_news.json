@@ -32,6 +32,16 @@
 {
 "d": "2026-12-23",
 "g": [
+"BAAD! Bronx Academy of Arts and Dance"
+],
+"k": "Feature",
+"o": "Bronx Times",
+"h": "Bronx artist Nicco Diaz makes directorial debut with BAAD!'s 'Los Nutcrackers'",
+"u": "https://www.bxtimes.com/nicco-diaz-makes-director-debut-los-nutcrackers/"
+},
+{
+"d": "2026-12-23",
+"g": [
 "Apollo Theater Foundation, Inc."
 ],
 "k": "News",
@@ -108,6 +118,16 @@
 "o": "Galerie",
 "h": "New York City’s Historic Apollo Theater Shines Anew Following a Masterful Refresh",
 "u": "https://galeriemagazine.com/new-york-citys-historic-apollo-theater-shines-anew-following-a-masterful-refresh/"
+},
+{
+"d": "2026-12-21",
+"g": [
+"Les Ballets Trockadero"
+],
+"k": "Review",
+"o": "Bachtrack",
+"h": "Embodying beauty: Les Ballets Trockadero de Monte Carlo at New York's Joyce Theater",
+"u": "https://bachtrack.com/review-les-ballets-trockadero-de-monte-carlo-program-b-joyce-theater-new-york-december-2026"
 },
 {
 "d": "2026-12-20",
@@ -489,6 +509,16 @@
 "o": "Marina Harss (Substack)",
 "h": "Dance in 2026: A few of my favorite things",
 "u": "https://marinaharss.substack.com/p/dance-in-2026-a-few-of-my-favorite"
+},
+{
+"d": "2026-12-13",
+"g": [
+"Beth Morrison Projects"
+],
+"k": "News",
+"o": "OperaWire",
+"h": "Beth Morrison Projects Receives Major Grant from Perenchio Foundation",
+"u": "https://operawire.com/beth-morrison-projects-receives-major-grant-from-perenchio-foundation/"
 },
 {
 "d": "2026-12-13",
@@ -2701,45 +2731,5 @@
 "o": "New York Theatre Guide",
 "h": "'A Few Good Men' Broadway review — Aaron Sorkin's military drama returns to the stand",
 "u": "https://www.newyorktheatreguide.com/reviews/a-few-good-men-broadway-review-tom-blyth-bradley-whitford"
-},
-{
-"d": "2026-10-28",
-"g": [
-"Playwrights Horizons, Inc."
-],
-"k": "Review",
-"o": "The Brooklyn Rail",
-"h": "Plumbing the Manosphere in Degenerates, The Holes, and Downstate",
-"u": "https://brooklynrail.org/2026/11/theater/plumbing-the-manosphere-in-degenerates-the-holes-and-downstate/"
-},
-{
-"d": "2026-10-28",
-"g": [
-"Joyce Theater Foundation, Inc."
-],
-"k": "Review",
-"o": "The Brooklyn Rail",
-"h": "Phoenix from the Flame",
-"u": "https://brooklynrail.org/2026/11/dance/phoenix-from-the-flame/"
-},
-{
-"d": "2026-10-28",
-"g": [
-"New York Live Arts"
-],
-"k": "Review",
-"o": "The Brooklyn Rail",
-"h": "Curriculum V: Space/Circle/Wave and so on…",
-"u": "https://brooklynrail.org/2026/11/dance/curriculum-v-space-circle-wave-and-so-on/"
-},
-{
-"d": "2026-10-28",
-"g": [
-"American Ballet Theatre"
-],
-"k": "Review",
-"o": "Bachtrack",
-"h": "Ashton anchors triple bill at ABT's An Elegy and a Dream",
-"u": "https://bachtrack.com/review-american-ballet-theatre-trio-elegiaque-flight-the-dream-lincoln-center-new-york-october-2026"
 }
 ]
