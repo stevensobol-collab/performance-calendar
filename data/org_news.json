@@ -384,6 +384,16 @@
 {
 "d": "2026-12-18",
 "g": [
+"Alarm Will Sound"
+],
+"k": "News",
+"o": "KBIA",
+"h": "Mizzou music professor to perform on 'Saturday Night Live' tomorrow with his ensemble",
+"u": "https://www.kbia.org/missouri-news-network/2026-12-18/mizzou-music-professor-to-perform-on-saturday-night-live-tomorrow-with-his-ensemble"
+},
+{
+"d": "2026-12-18",
+"g": [
 "Carnegie Hall"
 ],
 "k": "Review",
@@ -2701,55 +2711,5 @@
 "o": "Irish Echo",
 "h": "Governor Hochul at the Irish Arts Center",
 "u": "https://www.irishecho.com/2026/11/governor-hochul-at-the-irish-arts-center"
-},
-{
-"d": "2026-11-02",
-"g": [
-"Orpheus Chamber Orchestra, Inc."
-],
-"k": "Feature",
-"o": "Santa Barbara Independent",
-"h": "Orpheus Chamber Orchestra Opens CAMA Season",
-"u": "https://www.independent.com/2026/11/02/orpheus-chamber-orchestra-opens-cama-season/"
-},
-{
-"d": "2026-11-02",
-"g": [
-"Metropolitan Opera"
-],
-"k": "Review",
-"o": "New York Stage Review",
-"h": "Lincoln in the Bardo: Tragedy Plus Comedy Equals Compelling Opera",
-"u": "https://nystagereview.com/2026/11/02/lincoln-in-the-bardo-tragedy-and-comedy-equal-compelling-opera/"
-},
-{
-"d": "2026-11-02",
-"g": [
-"Irish Arts Center"
-],
-"k": "News",
-"o": "Patch",
-"h": "Irish Arts Center Gets $2M To Redevelop Its Original Hell's Kitchen Home",
-"u": "https://patch.com/new-york/midtown-nyc/irish-arts-center-gets-2m-redevelop-its-original-hell-s-kitchen-home"
-},
-{
-"d": "2026-11-02",
-"g": [
-"Playwrights Horizons, Inc."
-],
-"k": "News",
-"o": "Playbill",
-"h": "Degenerates Will Get an Encore at Playwrights Horizons",
-"u": "https://playbill.com/article/degenerates-will-get-an-encore-at-playwrights-horizons"
-},
-{
-"d": "2026-11-02",
-"g": [
-"Roundabout Theatre Company, Inc."
-],
-"k": "Interview",
-"o": "WAMC (The Roundtable)",
-"h": "Ava Lalezarzadeh is starring in the play 'The Imaginary Invalid' at The Roundabout Theatre through 11/22",
-"u": "https://wamc.org/podcast/the-roundtable/2026-11-02/ava-lalezarzadeh-is-starring-in-the-play-the-imaginary-invalid-at-the-roundabout-theatre-through-11-22"
 }
 ]

@@ -15392,6 +15392,18 @@
 "g": "Metropolitan Opera House",
 "a": [
 {
+"k": "Review",
+"o": "The New York Times",
+"h": "Review: Puccini’s ‘Fanciulla,’ Newly Staged at the Met Opera",
+"u": "https://www.nytimes.com/2027/01/01/arts/music/la-fanciulla-del-west-puccini-met-opera-review.html"
+},
+{
+"k": "Review",
+"o": "Bachtrack",
+"h": "Golden voices shine in a boxed-in La fanciulla del West at the Metropolitan Opera",
+"u": "https://bachtrack.com/review-fanciulla-del-west-jones-mikneviciute-baek-maltman-metropolitan-opera-new-york-december-2026"
+},
+{
 "k": "Feature",
 "o": "Playbill",
 "h": "Puccini's 'Girl of the Golden West' Returns to the Metropolitan Opera",
@@ -15588,6 +15600,18 @@
 "q": "Q1",
 "g": "Metropolitan Opera House",
 "a": [
+{
+"k": "Review",
+"o": "The New York Times",
+"h": "Review: Puccini’s ‘Fanciulla,’ Newly Staged at the Met Opera",
+"u": "https://www.nytimes.com/2027/01/01/arts/music/la-fanciulla-del-west-puccini-met-opera-review.html"
+},
+{
+"k": "Review",
+"o": "New York Classical Review",
+"h": "Soprano brings steel and warmth to Puccini’s ‘Fanciulla” in Met debut",
+"u": "https://newyorkclassicalreview.com/2027/01/soprano-brings-steel-and-warmth-to-puccinis-fanciulla-in-met-debut/"
+},
 {
 "k": "Feature",
 "o": "Playbill",
@@ -15887,6 +15911,18 @@
 "q": "Q1",
 "g": "Metropolitan Opera House",
 "a": [
+{
+"k": "Review",
+"o": "The New York Times",
+"h": "Review: Puccini’s ‘Fanciulla,’ Newly Staged at the Met Opera",
+"u": "https://www.nytimes.com/2027/01/01/arts/music/la-fanciulla-del-west-puccini-met-opera-review.html"
+},
+{
+"k": "Review",
+"o": "New York Classical Review",
+"h": "Soprano brings steel and warmth to Puccini’s ‘Fanciulla” in Met debut",
+"u": "https://newyorkclassicalreview.com/2027/01/soprano-brings-steel-and-warmth-to-puccinis-fanciulla-in-met-debut/"
+},
 {
 "k": "Feature",
 "o": "Playbill",
@@ -16717,6 +16753,18 @@
 "g": "Metropolitan Opera House",
 "a": [
 {
+"k": "Review",
+"o": "The New York Times",
+"h": "Review: Puccini’s ‘Fanciulla,’ Newly Staged at the Met Opera",
+"u": "https://www.nytimes.com/2027/01/01/arts/music/la-fanciulla-del-west-puccini-met-opera-review.html"
+},
+{
+"k": "Review",
+"o": "New York Classical Review",
+"h": "Soprano brings steel and warmth to Puccini’s ‘Fanciulla” in Met debut",
+"u": "https://newyorkclassicalreview.com/2027/01/soprano-brings-steel-and-warmth-to-puccinis-fanciulla-in-met-debut/"
+},
+{
 "k": "Feature",
 "o": "Playbill",
 "h": "Puccini's 'Girl of the Golden West' Returns to the Metropolitan Opera",
@@ -17142,7 +17190,15 @@
 "n": "Jan 15, 19, 21, 22, 23 8:30 PM; Jan 16, 17, 20 4:00 PM",
 "c": "O",
 "q": "Q4",
-"g": "HERE Arts Center"
+"g": "HERE Arts Center",
+"a": [
+{
+"k": "Interview",
+"o": "TheaterScene.net",
+"h": "Looking at You: Rob Handel, Kamala Sankaram and Kristin Marting on Bringing Back Their Opera About Surveillance",
+"u": "https://www.theaterscene.net/interviews/looking-at-you-rob-handel-kamala-sankaram-kristin-marting-interview/jack-quinn/"
+}
+]
 },
 {
 "k": "r",
@@ -17625,6 +17681,18 @@
 "g": "Metropolitan Opera House",
 "a": [
 {
+"k": "Review",
+"o": "The New York Times",
+"h": "Review: Puccini’s ‘Fanciulla,’ Newly Staged at the Met Opera",
+"u": "https://www.nytimes.com/2027/01/01/arts/music/la-fanciulla-del-west-puccini-met-opera-review.html"
+},
+{
+"k": "Review",
+"o": "New York Classical Review",
+"h": "Soprano brings steel and warmth to Puccini’s ‘Fanciulla” in Met debut",
+"u": "https://newyorkclassicalreview.com/2027/01/soprano-brings-steel-and-warmth-to-puccinis-fanciulla-in-met-debut/"
+},
+{
 "k": "Feature",
 "o": "Playbill",
 "h": "Puccini's 'Girl of the Golden West' Returns to the Metropolitan Opera",
@@ -17944,7 +18012,15 @@
 "n": "Free; tickets first-come first-served from 8 AM in the opera house lobby",
 "c": "M",
 "q": "Q2",
-"g": "BAM"
+"g": "BAM",
+"a": [
+{
+"k": "Preview",
+"o": "BK Reader",
+"h": "BAM to Host 41st Annual Tribute to Martin Luther King Jr.",
+"u": "https://www.bkreader.com/arts-entertainment/bam-to-host-41st-annual-tribute-to-martin-luther-king-jr-13174862"
+}
+]
 },
 {
 "k": "t",
@@ -18098,6 +18174,18 @@
 "q": "Q1",
 "g": "Metropolitan Opera House",
 "a": [
+{
+"k": "Review",
+"o": "The New York Times",
+"h": "Review: Puccini’s ‘Fanciulla,’ Newly Staged at the Met Opera",
+"u": "https://www.nytimes.com/2027/01/01/arts/music/la-fanciulla-del-west-puccini-met-opera-review.html"
+},
+{
+"k": "Review",
+"o": "New York Classical Review",
+"h": "Soprano brings steel and warmth to Puccini’s ‘Fanciulla” in Met debut",
+"u": "https://newyorkclassicalreview.com/2027/01/soprano-brings-steel-and-warmth-to-puccinis-fanciulla-in-met-debut/"
+},
 {
 "k": "Feature",
 "o": "Playbill",
@@ -18837,6 +18925,18 @@
 "g": "Metropolitan Opera House",
 "a": [
 {
+"k": "Review",
+"o": "The New York Times",
+"h": "Review: Puccini’s ‘Fanciulla,’ Newly Staged at the Met Opera",
+"u": "https://www.nytimes.com/2027/01/01/arts/music/la-fanciulla-del-west-puccini-met-opera-review.html"
+},
+{
+"k": "Review",
+"o": "New York Classical Review",
+"h": "Soprano brings steel and warmth to Puccini’s ‘Fanciulla” in Met debut",
+"u": "https://newyorkclassicalreview.com/2027/01/soprano-brings-steel-and-warmth-to-puccinis-fanciulla-in-met-debut/"
+},
+{
 "k": "Feature",
 "o": "Playbill",
 "h": "Puccini's 'Girl of the Golden West' Returns to the Metropolitan Opera",
@@ -19495,6 +19595,18 @@
 "q": "Q1",
 "g": "Metropolitan Opera House",
 "a": [
+{
+"k": "Review",
+"o": "The New York Times",
+"h": "Review: Puccini’s ‘Fanciulla,’ Newly Staged at the Met Opera",
+"u": "https://www.nytimes.com/2027/01/01/arts/music/la-fanciulla-del-west-puccini-met-opera-review.html"
+},
+{
+"k": "Review",
+"o": "New York Classical Review",
+"h": "Soprano brings steel and warmth to Puccini’s ‘Fanciulla” in Met debut",
+"u": "https://newyorkclassicalreview.com/2027/01/soprano-brings-steel-and-warmth-to-puccinis-fanciulla-in-met-debut/"
+},
 {
 "k": "Feature",
 "o": "Playbill",
@@ -20240,6 +20352,18 @@
 "q": "Q1",
 "g": "Metropolitan Opera House",
 "a": [
+{
+"k": "Review",
+"o": "The New York Times",
+"h": "Review: Puccini’s ‘Fanciulla,’ Newly Staged at the Met Opera",
+"u": "https://www.nytimes.com/2027/01/01/arts/music/la-fanciulla-del-west-puccini-met-opera-review.html"
+},
+{
+"k": "Review",
+"o": "New York Classical Review",
+"h": "Soprano brings steel and warmth to Puccini’s ‘Fanciulla” in Met debut",
+"u": "https://newyorkclassicalreview.com/2027/01/soprano-brings-steel-and-warmth-to-puccinis-fanciulla-in-met-debut/"
+},
 {
 "k": "Feature",
 "o": "Playbill",
